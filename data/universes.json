@@ -1,1 +1,40 @@
-{"universes":[{"id":"40k","slug":"warhammer-40000","nombre":"Warhammer 40,000","eslogan":"En el cuadrigesimal primer milenio, la galaxia entera arde.","periodo":"M41-42","descripcion":"El Imperio de la Humanidad.","tono":["grimdark"],"acento":"#c8a24a","conceptos_clave":["Emperador"],"facciones_destacadas":[],"puerta_de_entrada":"Ciencia ficcion oscura.","estadisticas":{"facciones":0,"libros":0}},{"id":"aos","slug":"age-of-sigmar","nombre":"Age of Sigmar","eslogan":"Los Reinos Mortales resisten.","periodo":"Era de Sigmar","descripcion":"Tras la destruccion del Mundo Que Fue.","tono":["fantasia"],"acento":"#6ab7ff","conceptos_clave":["Sigmar"],"facciones_destacadas":[],"puerta_de_entrada":"Fantasia clasica.","estadisticas":{"facciones":0,"libros":0}}]}
+{
+  "universes": [
+    {
+      "id": "40k",
+      "slug": "warhammer-40000",
+      "nombre": "Warhammer 40,000",
+      "alias": "Warhammer 40K",
+      "eslogan": "En el cuadrigesimal primer milenio, la galaxia entera arde.",
+      "periodo": "M41-42",
+      "descripcion": "El Imperio de la Humanidad.",
+      "tono": [
+        "grimdark"
+      ],
+      "acento": "#c8a24a",
+      "conceptos_clave": [
+        "Emperador"
+      ],
+      "facciones_destacadas": [],
+      "puerta_de_entrada": "Ciencia ficcion oscura."
+    },
+    {
+      "id": "aos",
+      "slug": "age-of-sigmar",
+      "nombre": "Age of Sigmar",
+      "alias": "Age of Sigmar",
+      "eslogan": "Los Reinos Mortales resisten.",
+      "periodo": "Era de Sigmar",
+      "descripcion": "Tras la destruccion del Mundo Que Fue.",
+      "tono": [
+        "fantasia"
+      ],
+      "acento": "#6ab7ff",
+      "conceptos_clave": [
+        "Sigmar"
+      ],
+      "facciones_destacadas": [],
+      "puerta_de_entrada": "Fantasia clasica."
+    }
+  ]
+}

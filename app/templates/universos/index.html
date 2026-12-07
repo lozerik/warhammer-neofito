@@ -12,7 +12,7 @@
         <h2>{{ u.nombre }}</h2>
         <p class="universe-tagline">{{ u.eslogan }}</p>
         <p>{{ u.descripcion }}</p>
-        <span class="universe-period">{{ u.periodo }}</span>
+        <span class="universe-period">{{ u.periodo }} · {{ u.estadisticas.facciones }} facciones · {{ u.estadisticas.libros }} libros</span>
       </a>
     {% endfor %}
   </div>

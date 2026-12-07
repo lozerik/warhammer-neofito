@@ -32,8 +32,26 @@ def _norm(text):
 
 
 # ---------------------------------------------------------------- universos
+# Valores de "universo" de los libros que cuentan para cada universo: la Herejía
+# de Horus es el pasado de 40K y Warhammer Fantasy (el Mundo que Fue) el de AoS.
+_LIBROS_POR_UNIVERSO = {"40k": {"40k", "heresy"}, "aos": {"aos", "fantasy"}}
+
+
 def get_universes():
-    return _load("universes.json")["universes"]
+    """Universos con sus estadísticas calculadas al vuelo a partir de los JSON,
+    para que nunca se queden desfasadas al añadir facciones o libros."""
+    matrices = [f for f in get_all_factions_raw() if not f.get("parent")]
+    libros = _load("books.json")["libros"]
+    out = []
+    for u in _load("universes.json")["universes"]:
+        tipos = _LIBROS_POR_UNIVERSO.get(u["id"], {u["id"]})
+        estadisticas = {
+            "facciones": sum(1 for f in matrices if f.get("universo") == u["id"]),
+            "libros": sum(1 for b in libros if b.get("universo") in tipos),
+        }
+        # Copia: no se modifica el dict en caché de _load_json.
+        out.append({**u, "estadisticas": estadisticas})
+    return out
 
 
 def get_universe(uid):

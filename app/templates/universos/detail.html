@@ -9,6 +9,7 @@
   <p class="universe-tagline">{{ universe.eslogan }}</p>
   <p class="section-sub">{{ universe.descripcion }}</p>
   <p class="universe-period">Ambientación: {{ universe.periodo }}</p>
+  <p class="universe-period">{{ universe.estadisticas.facciones }} facciones jugables · {{ universe.estadisticas.libros }} libros en la guía</p>
   <ul class="concept-list">{% for c in universe.conceptos_clave %}<li>{{ c }}</li>{% endfor %}</ul>
 </section>
 <section class="section section-alt">

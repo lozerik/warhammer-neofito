@@ -116,3 +116,21 @@ def test_contacto_email_invalido(app, client):
     r = client.post("/contacto", data=data)
     assert "no parece válido" in r.get_data(as_text=True)
     assert _mensajes(app) == 0
+
+
+# ---------------------------------------------------------------- universos
+def test_estadisticas_de_universos_se_calculan(app):
+    from app.data_loader import get_universes
+
+    with app.app_context():
+        stats = {u["id"]: u["estadisticas"] for u in get_universes()}
+    matrices = [f for f in _load("factions.json")["facciones"] if not f.get("parent")]
+    assert stats["40k"]["facciones"] == sum(1 for f in matrices if f["universo"] == "40k")
+    assert stats["aos"]["facciones"] == sum(1 for f in matrices if f["universo"] == "aos")
+    assert stats["40k"]["libros"] > 0 and stats["aos"]["libros"] > 0
+
+
+def test_pagina_de_universo_muestra_cifras_y_alias(client):
+    html = client.get("/universos/warhammer-40000").get_data(as_text=True)
+    assert "Facciones de Warhammer 40K" in html
+    assert "facciones jugables" in html
