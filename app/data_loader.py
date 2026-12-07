@@ -1,15 +1,15 @@
-﻿"""Capa de acceso a datos: carga JSON con caché, resuelve subfacciones,
+"""Capa de acceso a datos: carga JSON con caché, resuelve subfacciones,
 filtra facciones/libros y calcula el resultado del quiz (top-3 con %)."""
 import json
 import unicodedata
-from functools import lru_cache
+from functools import cache
 from pathlib import Path
 
 from flask import current_app
 
 
 # ---------------------------------------------------------------- carga base
-@lru_cache(maxsize=None)
+@cache
 def _load_json(abs_path):
     with open(abs_path, encoding="utf-8") as fh:
         return json.load(fh)

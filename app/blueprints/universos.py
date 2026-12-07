@@ -1,5 +1,7 @@
-﻿from flask import Blueprint, render_template, abort
-from ..data_loader import get_universes, get_universe, get_other_games, get_factions
+from flask import Blueprint, abort, render_template
+
+from ..data_loader import get_factions, get_other_games, get_universe, get_universes
+
 universos_bp = Blueprint("universos", __name__, url_prefix="/universos")
 @universos_bp.route("/")
 def index():
@@ -7,5 +9,6 @@ def index():
 @universos_bp.route("/<slug>")
 def detail(slug):
     universe = get_universe(slug)
-    if universe is None: abort(404)
+    if universe is None:
+        abort(404)
     return render_template("universos/detail.html", universe=universe, factions=get_factions(universo=universe["id"]))

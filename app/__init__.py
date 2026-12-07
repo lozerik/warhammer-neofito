@@ -1,15 +1,23 @@
-﻿"""App factory."""
+"""App factory."""
 import os
-from flask import Flask, render_template
-from flask import abort
+from datetime import datetime
 from pathlib import Path
 
+from dotenv import load_dotenv
+from flask import Flask, render_template
+
+from .data_loader import get_universes, preload_all
 from .extensions import db
-from .data_loader import preload_all
+from .utils import slugify, t
+
+_BASE = Path(__file__).resolve().parent.parent
 
 
 def create_app(config_name=None):
-    _BASE = Path(__file__).resolve().parent.parent
+    # Carga .env también al arrancar con `python run.py` (el comando `flask`
+    # ya lo hacía solo). No pisa variables que ya estén definidas.
+    load_dotenv(_BASE / ".env")
+
     app = Flask(
         __name__,
         static_folder=str(_BASE / "static"),
@@ -17,10 +25,16 @@ def create_app(config_name=None):
     )
 
     if config_name is None:
-        config_name = os.environ.get("FLASK_ENV", "default")
+        # APP_ENV es el nombre nuevo; FLASK_ENV se sigue aceptando por
+        # compatibilidad con .env antiguos (Flask 3 ya no lo usa).
+        config_name = os.environ.get("APP_ENV") or os.environ.get("FLASK_ENV") or "default"
     from config import configs
     app.config.from_object(configs.get(config_name, configs["default"]))
 
+    if config_name == "production" and not os.environ.get("SECRET_KEY"):
+        raise RuntimeError("En producción hay que definir SECRET_KEY en el entorno o en .env")
+
+    (_BASE / "instance").mkdir(exist_ok=True)
     db.init_app(app)
 
     # IMPORTANTE: preload_all debe estar DENTRO del contexto de la app
@@ -29,27 +43,18 @@ def create_app(config_name=None):
         preload_all()
 
     from .blueprints.core import core_bp
-    from .blueprints.universos import universos_bp
+    from .blueprints.cronologia import cronologia_bp
+    from .blueprints.empezar import empezar_bp
     from .blueprints.facciones import facciones_bp
+    from .blueprints.glosario import glosario_bp
+    from .blueprints.killteam import killteam_bp
     from .blueprints.libros import libros_bp
     from .blueprints.quiz import quiz_bp
-    from .blueprints.cronologia import cronologia_bp
-    from .blueprints.glosario import glosario_bp
-    from .blueprints.empezar import empezar_bp
-    from .blueprints.killteam import killteam_bp
+    from .blueprints.universos import universos_bp
 
-
-
-
-    app.register_blueprint(core_bp)
-    app.register_blueprint(universos_bp)
-    app.register_blueprint(facciones_bp)
-    app.register_blueprint(libros_bp)
-    app.register_blueprint(quiz_bp)
-    app.register_blueprint(cronologia_bp)
-    app.register_blueprint(glosario_bp)
-    app.register_blueprint(empezar_bp)
-    app.register_blueprint(killteam_bp)
+    for bp in (core_bp, universos_bp, facciones_bp, libros_bp, quiz_bp,
+               cronologia_bp, glosario_bp, empezar_bp, killteam_bp):
+        app.register_blueprint(bp)
 
     @app.errorhandler(404)
     def not_found(err):
@@ -61,14 +66,11 @@ def create_app(config_name=None):
 
     @app.context_processor
     def inject_globals():
-        from datetime import datetime
-        from .data_loader import get_universes
         return {
             "anio": datetime.now().year,
             "universes_nav": get_universes(),
         }
 
-    from .utils import t, slugify
     app.jinja_env.globals.update(t=t, slugify=slugify)
 
     return app

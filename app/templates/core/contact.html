@@ -9,7 +9,9 @@
     <div class="alert alert-success" role="status">Gracias por tu mensaje. Lo leeremos tan pronto como podamos.</div>
   {% else %}
     <p class="section-sub">¿Ves un error, falta una facción o quieres proponer algo? Escríbenos.</p>
+    {% if errors.form %}<div class="alert form-error" role="alert">{{ errors.form }}</div>{% endif %}
     <form method="post" action="{{ url_for('core.contact') }}" class="form" novalidate>
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
       <div class="form-field"><label for="nombre">Nombre</label>
         <input type="text" id="nombre" name="nombre" required value="{{ request.form.get('nombre','') }}">
         {% if errors.nombre %}<p class="form-error">{{ errors.nombre }}</p>{% endif %}</div>

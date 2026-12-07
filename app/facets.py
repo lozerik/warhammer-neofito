@@ -4,8 +4,14 @@ Para cada categoría devuelve cuántos resultados habría si se aplicaran TODOS
 los filtros activos EXCEPTO el de esa categoría (comportamiento estándar de
 faceted search: permite ver cuántas opciones seguirían disponibles).
 """
-from .data_loader import (get_factions, get_books, _faction_tagset, _norm,
-                          _MAPA_GRUPO, get_faction_options)
+from .data_loader import (
+    _MAPA_GRUPO,
+    _faction_tagset,
+    _norm,
+    get_books,
+    get_faction_options,
+    get_factions,
+)
 
 _ESTILOS = {"melee", "disparo", "aguante", "magia", "horda", "elite", "rapido", "tramas"}
 

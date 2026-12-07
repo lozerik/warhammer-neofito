@@ -1,5 +1,5 @@
-﻿"""Rutas del glosario con filtros por universo, letra y categoría."""
-from flask import Blueprint, render_template, jsonify, request, abort
+"""Rutas del glosario con filtros por universo, letra y categoría."""
+from flask import Blueprint, abort, jsonify, render_template, request
 
 from ..data_loader import get_glossary, get_glossary_map
 

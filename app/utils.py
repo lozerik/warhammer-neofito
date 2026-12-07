@@ -1,4 +1,5 @@
-﻿from unicodedata import normalize
+from unicodedata import normalize
+
 _TRANSLATIONS = {
     "es": {"nav.inicio": "Inicio", "nav.universos": "Universos", "nav.facciones": "Facciones",
            "nav.libros": "Libros", "nav.quiz": "Quiz", "nav.empezar": "Empezar", "nav.glosario": "Glosario",

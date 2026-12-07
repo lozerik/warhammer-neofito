@@ -1,7 +1,12 @@
-﻿"""Rutas de facciones: listado, ficha y API de faceted search."""
-from flask import Blueprint, render_template, abort, jsonify, request
+"""Rutas de facciones: listado, ficha y API de faceted search."""
+from flask import Blueprint, abort, jsonify, render_template, request
 
-from ..data_loader import get_factions, resolve_faction, get_faction_stats, get_faction_options
+from ..data_loader import (
+    get_faction_options,
+    get_faction_stats,
+    get_factions,
+    resolve_faction,
+)
 from ..facets import compute_faction_facets
 
 facciones_bp = Blueprint("facciones", __name__, url_prefix="/facciones")

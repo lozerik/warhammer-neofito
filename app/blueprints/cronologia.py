@@ -1,7 +1,7 @@
-﻿"""Rutas de la cronología separada por universos."""
-from flask import Blueprint, render_template, jsonify, request
+"""Rutas de la cronología separada por universos."""
+from flask import Blueprint, jsonify, render_template
 
-from ..data_loader import get_timeline, get_all_factions_raw
+from ..data_loader import get_all_factions_raw, get_timeline
 
 cronologia_bp = Blueprint("cronologia", __name__, url_prefix="/cronologia")
 

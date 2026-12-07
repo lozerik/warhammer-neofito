@@ -3,11 +3,16 @@ Si el greedy falla, usa la respuesta de q11 (atajo estético) para desempatrar.
 Uso: pytest tests/test_quiz_balance.py -v
 """
 import random
+
 import pytest
 
 from app import create_app
-from app.data_loader import (_faction_tagset, get_all_factions_raw, get_quiz,
-                             compute_quiz_result)
+from app.data_loader import (
+    _faction_tagset,
+    compute_quiz_result,
+    get_all_factions_raw,
+    get_quiz,
+)
 
 
 @pytest.fixture(scope="module")

@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 140
+extend-exclude = ["scripts", "upgrade_final.py", "check_data.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]

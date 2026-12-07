@@ -18,6 +18,6 @@
   <h2 class="section-title">Sinopsis</h2><p>{{ book.sinopsis }}</p>
   <h2 class="section-title">Por dónde empezar</h2><p>{{ book.donde_empezar }}</p>
   {% if book.facciones %}<h2 class="section-title">Facciones vinculadas</h2>
-    <div class="tag-row">{% for slug in book.facciones %}{{ faction_link(slug, slug.replace('-',' ').title()) }}{% endfor %}</div>{% endif %}
+    <div class="tag-row">{% for slug in book.facciones %}{% if slug in facciones %}{{ faction_link(slug, facciones[slug]) }}{% else %}<span class="chip-link">{{ slug.replace('-',' ').title() }}</span>{% endif %}{% endfor %}</div>{% endif %}
 </section>
 {% endblock %}

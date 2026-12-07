@@ -1,5 +1,5 @@
 """Rutas de la sección Kill Team."""
-from flask import Blueprint, render_template, jsonify
+from flask import Blueprint, jsonify, render_template
 
 from ..data_loader import _load
 

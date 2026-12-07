@@ -1,4 +1,4 @@
-﻿"""Ruta de la guía 'Cómo empezar': asistente ramificado con plan personalizado."""
+"""Ruta de la guía 'Cómo empezar': asistente ramificado con plan personalizado."""
 from flask import Blueprint, render_template
 
 from ..data_loader import _load
