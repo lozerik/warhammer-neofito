@@ -4,6 +4,10 @@ Web hecha con Flask para introducirse en Warhammer 40.000 y Age of Sigmar: facci
 
 Proyecto fan no oficial. Warhammer es propiedad de Games Workshop Ltd.
 
+## Licencia
+
+El código está bajo licencia MIT, los textos de la guía (`data/*.json`) bajo CC BY-NC-SA 4.0 y las fuentes bajo SIL OFL 1.1. Los detalles y el aviso completo sobre las marcas de Games Workshop están en [LICENSE](LICENSE).
+
 ## Puesta en marcha
 
 ```powershell

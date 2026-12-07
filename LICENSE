@@ -1,0 +1,59 @@
+Guía del Neófito de Warhammer — Licencias
+==========================================
+
+Este repositorio combina material con licencias distintas:
+
+1. Código fuente (todo lo que no esté en los puntos 2 y 3): licencia MIT,
+   cuyo texto completo aparece al final de este archivo.
+
+2. Textos originales de la guía (los contenidos de data/*.json: descripciones,
+   historias de facciones, resúmenes de libros, glosario, cronología, etc.):
+   Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional
+   (CC BY-NC-SA 4.0). Puedes copiarlos y adaptarlos citando la fuente, sin fines
+   comerciales y compartiendo el resultado con esta misma licencia.
+   Texto legal: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
+
+3. Fuentes tipográficas de static/fonts/ (Cinzel e Inter): SIL Open Font
+   License 1.1, de sus respectivos autores. Ver static/fonts/OFL-*.txt.
+
+
+Aviso sobre Games Workshop
+--------------------------
+
+Este es un proyecto fan no oficial, sin ninguna relación con Games Workshop Ltd.
+ni respaldado por ella.
+
+Warhammer, Warhammer 40,000, Warhammer Age of Sigmar, The Horus Heresy,
+Kill Team, Black Library, Games Workshop, y todos los nombres, personajes,
+facciones, lugares, ilustraciones y logotipos asociados son ® o ™ de
+Games Workshop Limited en el Reino Unido y otros países. Se mencionan
+únicamente con fines informativos y de divulgación, sin intención de
+infringir sus derechos. Los títulos de los libros citados pertenecen a sus
+autores y a Black Library.
+
+Las licencias de los puntos 1 y 2 cubren solo el código y los textos
+originales de este proyecto, no la propiedad intelectual de Games Workshop.
+
+
+MIT License
+-----------
+
+Copyright (c) 2026 lozerik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
