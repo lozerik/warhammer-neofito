@@ -33,12 +33,33 @@ def test_todas_las_fichas_responden(client):
     assert not fallos
 
 
+def _enlaces_rotos(client, urls):
+    """Enlaces /facciones/<slug> o /glosario/<slug> de esas páginas que no responden 200."""
+    rotos = []
+    for url in urls:
+        html = client.get(url).get_data(as_text=True)
+        for destino in set(re.findall(r'href="(/(?:facciones|glosario)/[^"/?#]+)"', html)):
+            if client.get(destino).status_code != 200:
+                rotos.append((url, destino))
+    return rotos
+
+
 def test_libros_no_enlazan_a_fichas_inexistentes(client):
-    """Cualquier enlace /facciones/<slug> de una ficha de libro debe existir."""
-    for b in _load("books.json")["libros"]:
-        html = client.get(f"/libros/{b['slug']}").get_data(as_text=True)
-        for slug in re.findall(r'href="/facciones/([^"/?#]+)"', html):
-            assert client.get(f"/facciones/{slug}").status_code == 200, (b["slug"], slug)
+    urls = [f"/libros/{b['slug']}" for b in _load("books.json")["libros"]]
+    assert not _enlaces_rotos(client, urls)
+
+
+def test_facciones_no_enlazan_a_fichas_inexistentes(client):
+    """Relacionadas y subfacciones sin ficha deben salir como texto, no como enlace."""
+    urls = [f"/facciones/{f['slug']}" for f in _load("factions.json")["facciones"]]
+    assert not _enlaces_rotos(client, urls)
+
+
+def test_cronologia_enlaza_facciones_y_terminos(client):
+    html = client.get("/cronologia/").get_data(as_text=True)
+    assert 'href="/facciones/word-bearers"' in html
+    assert 'href="/glosario/emperador"' in html
+    assert not _enlaces_rotos(client, ["/cronologia/"])
 
 
 # ---------------------------------------------------------------- quiz

@@ -6,6 +6,11 @@
 {% block meta %}{{ meta(fac.nombre + ' — ' + fac.lema, fac.lore, request.path) }}{% endblock %}
 {% block styles %}<style>:root{--faction-accent:{{ fac.color.accent }};}</style>{% endblock %}
 
+{# Enlace si la facción tiene ficha; si no, solo el nombre (evita enlaces a páginas 404). #}
+{% macro faction_chip(slug) -%}
+  {% if slug in nombres %}{{ faction_link(slug, nombres[slug]) }}{% else %}<span class="chip-link">{{ slug.replace('-',' ').title() }}</span>{% endif %}
+{%- endmacro %}
+
 {% block content %}
 <section class="faction-hero" style="--accent: {{ fac.color.accent }}; background-image: {{ fac.color.gradiente }}">
   <div class="faction-hero-content">
@@ -53,11 +58,11 @@
 
 {% if fac.relacionadas %}
 <section class="section section-alt"><h2 class="section-title">Facciones relacionadas</h2>
-  <div class="tag-row">{% for slug in fac.relacionadas %}{{ faction_link(slug, slug.replace('-',' ').title()) }}{% endfor %}</div></section>
+  <div class="tag-row">{% for slug in fac.relacionadas %}{{ faction_chip(slug) }}{% endfor %}</div></section>
 {% endif %}
 
 {% if fac.subfacciones %}
 <section class="section"><h2 class="section-title">Subfacciones</h2>
-  <div class="tag-row">{% for slug in fac.subfacciones %}{{ faction_link(slug, slug.replace('-',' ').title()) }}{% endfor %}</div></section>
+  <div class="tag-row">{% for slug in fac.subfacciones %}{{ faction_chip(slug) }}{% endfor %}</div></section>
 {% endif %}
 {% endblock %}

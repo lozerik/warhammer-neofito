@@ -68,3 +68,32 @@ def test_rutas_de_lectura_apuntan_a_libros_existentes():
     rotos = [(r["id"], s) for r in load("reading-routes.json")["rutas"]
              for s in r["libros"] if s not in libros]
     assert not rotos
+
+
+# ---------------------------------------------------------------- referencias cruzadas
+def _eventos():
+    for linea in load("timeline.json")["lineas"]:
+        for era in linea["eras"]:
+            for ev in era["eventos"]:
+                yield linea["id"], ev
+
+
+def test_libros_citan_facciones_existentes():
+    slugs = _fac_slugs()
+    rotos = [(b["slug"], s) for b in load("books.json")["libros"]
+             for s in b.get("facciones", []) if s not in slugs]
+    assert not rotos, f"Libros que citan facciones sin ficha: {rotos}"
+
+
+def test_cronologia_cita_facciones_existentes():
+    slugs = _fac_slugs()
+    rotos = [(linea, ev["id"], s) for linea, ev in _eventos()
+             for s in ev.get("facciones", []) if s not in slugs]
+    assert not rotos, f"Eventos que citan facciones sin ficha: {rotos}"
+
+
+def test_cronologia_cita_terminos_del_glosario():
+    glosario = {t["slug"] for t in load("glossary.json")["terminos"]}
+    rotos = [(linea, ev["id"], s) for linea, ev in _eventos()
+             for s in ev.get("terminos", []) if s not in glosario]
+    assert not rotos, f"Eventos que citan términos inexistentes: {rotos}"

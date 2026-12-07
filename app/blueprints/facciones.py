@@ -2,6 +2,7 @@
 from flask import Blueprint, abort, jsonify, render_template, request
 
 from ..data_loader import (
+    get_all_factions_raw,
     get_faction_options,
     get_faction_stats,
     get_factions,
@@ -52,4 +53,6 @@ def detail(slug):
     fac = resolve_faction(slug)
     if fac is None:
         abort(404)
-    return render_template("facciones/detail.html", fac=fac)
+    # Nombre de cada facción con ficha: lo que no esté aquí se muestra como texto, sin enlace.
+    nombres = {f["slug"]: f["nombre"] for f in get_all_factions_raw()}
+    return render_template("facciones/detail.html", fac=fac, nombres=nombres)

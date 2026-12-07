@@ -149,12 +149,12 @@
       "orden_en_saga": 19,
       "facciones": [
         "space-marines",
-        "chaos-space-marines",
         "ultramarines",
-        "iron-warriors"
+        "chaos-space-marines",
+        "word-bearers"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Calth recibe una visita de los Iron Warriors. Es una trampa que redefine lo que significa perder una Legión en horas.",
+      "sinopsis": "Los Ultramarines se reúnen en Calth con sus hermanos Word Bearers para preparar una campaña. Lo que parece una cita rutinaria es el inicio de una traición calculada al minuto.",
       "donde_empezar": "Autocontenida, una de las mejores de la saga.",
       "tags": [
         "traición",
@@ -174,7 +174,8 @@
       "facciones": [
         "chaos-space-marines",
         "world-eaters",
-        "space-wolves"
+        "word-bearers",
+        "ultramarines"
       ],
       "nivel": "veterano",
       "sinopsis": "Angron y los Devoradores de Mundos descienden sobre Nuceria. Un libro brutal, ruidoso y doloroso.",
@@ -436,7 +437,7 @@
       "orden_en_saga": 1,
       "facciones": [
         "aeldari",
-        "ulthwe"
+        "alaitoc"
       ],
       "nivel": "intermedio",
       "sinopsis": "La trilogía del Camino: tres Aeldari de un mundo astronave prueban las sendas de su cultura.",

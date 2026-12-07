@@ -30,7 +30,11 @@
         "gradiente": "linear-gradient(160deg,#0a1020,#2e5cb8)"
       },
       "relacionadas": [],
-      "subfacciones": [],
+      "subfacciones": [
+        "ultramarines",
+        "blood-angels",
+        "space-wolves"
+      ],
       "empezar": {
         "libros": [
           "Horus Rising"
@@ -53,6 +57,54 @@
           ]
         }
       }
+    },
+    {
+      "slug": "ultramarines",
+      "nombre": "Ultramarines",
+      "parent": "space-marines",
+      "lema": "«¡Valor y honor!»",
+      "lore": "La XIII Legión de Roboute Guilliman, señores del reino de Ultramar. Su primarca escribió el Codex Astartes, y por eso son el modelo de Capítulo disciplinado que siguen casi todos los demás.",
+      "color": {
+        "accent": "#3d6fd6",
+        "accent2": "#c8a24a"
+      },
+      "distintivo": "El Capítulo «de manual»: disciplina, estrategia y lealtad absoluta al Codex.",
+      "relacionadas": [
+        "space-marines",
+        "word-bearers"
+      ]
+    },
+    {
+      "slug": "blood-angels",
+      "nombre": "Blood Angels",
+      "parent": "space-marines",
+      "lema": "«¡Por Sanguinius y el Emperador!»",
+      "lore": "Hijos del angelical Sanguinius, del desértico mundo de Baal. Nobles y artistas, cargan con una maldición genética: la Sed Roja y la Rabia Negra, que pueden convertirlos en bestias sedientas de sangre.",
+      "color": {
+        "accent": "#c22a2a",
+        "accent2": "#c8a24a"
+      },
+      "distintivo": "Nobleza trágica: belleza y furia contenida a duras penas.",
+      "relacionadas": [
+        "space-marines",
+        "tiranidos"
+      ]
+    },
+    {
+      "slug": "space-wolves",
+      "nombre": "Space Wolves",
+      "parent": "space-marines",
+      "lema": "«¡Por Russ y el Padre de Todo!»",
+      "lore": "La VI Legión de Leman Russ, guerreros del gélido mundo de Fenris. Se organizan en Grandes Compañías y siguen sus propias tradiciones antes que el Codex Astartes; feroces en combate y leales hasta el final.",
+      "color": {
+        "accent": "#7f9bb3",
+        "accent2": "#d4a83a"
+      },
+      "distintivo": "Sagas, runas y colmillos: los vikingos del Imperio que no siguen el Codex.",
+      "relacionadas": [
+        "space-marines",
+        "thousand-sons"
+      ]
     },
     {
       "slug": "stormcast-eternals",
@@ -2098,7 +2150,8 @@
         "word-bearers",
         "night-lords",
         "iron-warriors",
-        "alpha-legion"
+        "alpha-legion",
+        "sons-of-horus"
       ],
       "empezar": {
         "libros": [
@@ -2126,6 +2179,52 @@
           ]
         }
       }
+    },
+    {
+      "slug": "word-bearers",
+      "nombre": "Word Bearers",
+      "parent": "chaos-space-marines",
+      "lema": "La fe que traicionó al Emperador",
+      "lore": "La XVII Legión de Lorgar, que adoró al Emperador como a un dios hasta que él mismo la humilló por ello. Buscaron entonces dioses que sí quisieran ser adorados: fueron los primeros en servir al Caos.",
+      "color": {
+        "accent": "#b23a3a",
+        "accent2": "#b08d57"
+      },
+      "distintivo": "Sacerdotes guerreros: la Legión más devota del Caos.",
+      "relacionadas": [
+        "chaos-space-marines",
+        "ultramarines"
+      ]
+    },
+    {
+      "slug": "iron-warriors",
+      "nombre": "Iron Warriors",
+      "parent": "chaos-space-marines",
+      "lema": "«Hierro por dentro, hierro por fuera»",
+      "lore": "La IV Legión de Perturabo, maestros del asedio y la artillería. Resentidos tras siglos de misiones ingratas, se unieron a Horus; hoy fortifican y arrasan mundos con frialdad de ingenieros.",
+      "color": {
+        "accent": "#9a9c9f",
+        "accent2": "#d1a91f"
+      },
+      "distintivo": "Asedios, fortalezas y máquinas: la guerra como ciencia.",
+      "relacionadas": [
+        "chaos-space-marines"
+      ]
+    },
+    {
+      "slug": "sons-of-horus",
+      "nombre": "Sons of Horus (Black Legion)",
+      "parent": "chaos-space-marines",
+      "lema": "«¡Lupercal!»",
+      "lore": "La XVI Legión, la del propio Horus, que encabezó la Herejía. Tras la derrota y la muerte de su primarca, Abaddon el Saqueador la refundó como la Legión Negra, que hoy dirige las Cruzadas Negras contra el Imperio.",
+      "color": {
+        "accent": "#4f9a86",
+        "accent2": "#c8a24a"
+      },
+      "distintivo": "De Hijos de Horus a Legión Negra: el núcleo de los ejércitos de Abaddon.",
+      "relacionadas": [
+        "chaos-space-marines"
+      ]
     },
     {
       "slug": "death-guard",
@@ -2626,6 +2725,37 @@
       }
     },
     {
+      "slug": "ulthwe",
+      "nombre": "Ulthwé",
+      "parent": "aeldari",
+      "lema": "Ulthwé la Condenada",
+      "lore": "Un mundo astronave que orbita junto al Ojo del Terror. Tiene más videntes que ningún otro, entre ellos el célebre Eldrad Ulthran, y combate al Caos guiado por sus visiones del futuro.",
+      "color": {
+        "accent": "#cfc39c",
+        "accent2": "#4a4a4a"
+      },
+      "distintivo": "Videntes y brujos que leen el futuro al borde del Ojo del Terror.",
+      "relacionadas": [
+        "aeldari",
+        "ynnari"
+      ]
+    },
+    {
+      "slug": "alaitoc",
+      "nombre": "Alaitoc",
+      "parent": "aeldari",
+      "lema": "Guardianes del borde de la galaxia",
+      "lore": "Un mundo astronave muy estricto con la Senda: muchos de sus aeldari la abandonan y se hacen Rangers, exploradores solitarios que vigilan la periferia de la galaxia y vuelven a casa cuando hay guerra.",
+      "color": {
+        "accent": "#4f7fc4",
+        "accent2": "#e3c04a"
+      },
+      "distintivo": "Rangers y francotiradores: la disciplina de la Senda llevada al extremo.",
+      "relacionadas": [
+        "aeldari"
+      ]
+    },
+    {
       "slug": "drukhari",
       "nombre": "Drukhari",
       "lema": "El dolor es un arte; sé nuestro lienzo",
@@ -2945,6 +3075,21 @@
           ]
         }
       }
+    },
+    {
+      "slug": "farsight-enclaves",
+      "nombre": "Farsight Enclaves",
+      "parent": "tau-empire",
+      "lema": "El Bien Supremo, a su manera",
+      "lore": "Los t'au que siguieron al comandante O'Shovah, «Farsight», cuando rompió con el Imperio T'au. Viven al otro lado de la Barrera de Damocles y prefieren el combate cuerpo a cuerpo con armaduras de batalla.",
+      "color": {
+        "accent": "#c8453b",
+        "accent2": "#e8e4da"
+      },
+      "distintivo": "Los t'au rebeldes: armaduras de batalla y espadas en lugar de disparos a distancia.",
+      "relacionadas": [
+        "tau-empire"
+      ]
     },
     {
       "slug": "tiranidos",

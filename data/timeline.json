@@ -13,37 +13,37 @@
          ]},
         {"id":"gran-cruzada","nombre":"La Gran Cruzada","periodo":"M30","color":"#e6c15c",
          "eventos":[
-           {"id":"unificacion","titulo":"Unificación de Terra","fecha":"M30.0","resumen":"El Emperador surge de las sombras y unifica Terra bajo su mando, preparando el regreso a las estrellas.","facciones":["imperium","custodes"],"libros":"The Master of Mankind","spoiler":false},
-           {"id":"primarcas","titulo":"Dispersión y hallazgo de los Primarcas","fecha":"M30.1","resumen":"Los veinte hijos del Emperador son dispersados por el Caos y luego reencontrados uno a uno en sus Legiones.","facciones":["primarcas","legiones"],"libros":"Tales of the Heresy","spoiler":true},
-           {"id":"cruzada","titulo":"La Gran Cruzada","fecha":"M30.5-M31","resumen":"Doscientos años de campañas para reunificar la galaxia. El Emperador y sus Primarcas conquistan millón de mundos.","facciones":["imperium","legiones","space-marines"],"libros":"Horus Rising","spoiler":false},
+           {"id":"unificacion","titulo":"Unificación de Terra","fecha":"M30.0","resumen":"El Emperador surge de las sombras y unifica Terra bajo su mando, preparando el regreso a las estrellas.","facciones":["adeptus-custodes"],"terminos":["imperium"],"libros":"The Master of Mankind","spoiler":false},
+           {"id":"primarcas","titulo":"Dispersión y hallazgo de los Primarcas","fecha":"M30.1","resumen":"Los veinte hijos del Emperador son dispersados por el Caos y luego reencontrados uno a uno en sus Legiones.","facciones":[],"terminos":["primarcas","legiones"],"libros":"Tales of the Heresy","spoiler":true},
+           {"id":"cruzada","titulo":"La Gran Cruzada","fecha":"M30.5-M31","resumen":"Doscientos años de campañas para reunificar la galaxia. El Emperador y sus Primarcas conquistan millón de mundos.","facciones":["space-marines"],"terminos":["imperium","legiones"],"libros":"Horus Rising","spoiler":false},
            {"id":"monarchia","titulo":"Humillación de Monarchia","fecha":"M30.7","resumen":"El Emperador castiga a los Word Bearers por adorarlo. Lorgar, humillado, empieza a buscar dioses verdaderos.","facciones":["word-bearers"],"libros":"The First Heretic","spoiler":true},
            {"id":"davinar","titulo":"Concilio de Davin","fecha":"M30.9","resumen":"Horus es herido en Davin y convencido por sacerdotes del Caos. Comienza a planear su traición.","facciones":["chaos-space-marines","sons-of-horus"],"libros":"Horus Rising","spoiler":true}
          ]},
         {"id":"herejia","nombre":"La Herejía de Horus","periodo":"M31","color":"#c04a4a",
          "eventos":[
            {"id":"traicion","titulo":"Traición de Istvaan","fecha":"M31.0","resumen":"Horus purga a sus propios leales en Istvaan III. Comienza formalmente la guerra civil galáctica.","facciones":["chaos-space-marines","space-marines"],"libros":"Horus Rising / False Gods","spoiler":true},
-           {"id":"calth","titulo":"Masacre de Calth","fecha":"M31.1","resumen":"Los Iron Warriors atacan por sorpresa a los Ultramarines en Calth. Una Legión entera pierde una guerra en horas.","facciones":["ultramarines","iron-warriors"],"libros":"Know No Fear","spoiler":true},
+           {"id":"calth","titulo":"Masacre de Calth","fecha":"M31.1","resumen":"Los Word Bearers atacan por sorpresa a los Ultramarines en Calth. Es el comienzo de la Cruzada de la Sombra contra Ultramar.","facciones":["ultramarines","word-bearers"],"libros":"Know No Fear","spoiler":true},
            {"id":"signus","titulo":"Caída de Signus","fecha":"M31.2","resumen":"Los Blood Angels son atraídos a una trampa demoníaca. Sanguinius enfrenta al Ka'Bandha.","facciones":["blood-angels","chaos-daemons"],"libros":"Fear to Tread","spoiler":true},
            {"id":"prospero","titulo":"Quema de Prospero","fecha":"M31.3","resumen":"Los Space Wolves destruyen el mundo de los Thousand Sons. Magnus huye a Tzeentch.","facciones":["thousand-sons","space-wolves"],"libros":"A Thousand Sons","spoiler":true},
-           {"id":"terra","titulo":"Sitio de Terra","fecha":"M31.9","resumen":"Las legiones traidoras asedian el Palacio Imperial. El Emperador se enfrenta a Horus en su nave insignia.","facciones":["imperium","chaos-space-marines","custodes","space-marines"],"libros":"The Solar War / The End and the Death","spoiler":true},
-           {"id":"muerte-horus","titulo":"Muerte de Horus","fecha":"M31.9","resumen":"El Emperador mata a Horus pero queda mortalmente herido. Es entronizado en el Trono Dorado.","facciones":["emperador","horus"],"libros":"The End and the Death","spoiler":true}
+           {"id":"terra","titulo":"Sitio de Terra","fecha":"M31.9","resumen":"Las legiones traidoras asedian el Palacio Imperial. El Emperador se enfrenta a Horus en su nave insignia.","facciones":["chaos-space-marines","adeptus-custodes","space-marines"],"terminos":["imperium"],"libros":"The Solar War / The End and the Death","spoiler":true},
+           {"id":"muerte-horus","titulo":"Muerte de Horus","fecha":"M31.9","resumen":"El Emperador mata a Horus pero queda mortalmente herido. Es entronizado en el Trono Dorado.","facciones":[],"terminos":["emperador","horus"],"libros":"The End and the Death","spoiler":true}
          ]},
         {"id":"era-imperio","nombre":"Era del Imperio","periodo":"M32–M41","color":"#6b7f3e",
          "eventos":[
            {"id":"codex","titulo":"Codex Astartes","fecha":"M31-M32","resumen":"Guilliman disuelve las Legiones en Capítulos de 1.000 Marines para evitar otra Herejía.","facciones":["space-marines"],"libros":"The Primarchs","spoiler":false},
-           {"id":"cisma","titulo":"Cisma del Renegado","fecha":"M32","resumen":"Goge Vandire y la Ecclesiarquía caen en una era de tiranía. Las Hermanas de Batalla nacen tras la rebelión.","facciones":["adepta-sororitas","eclesiarchy"],"libros":"Warhammer 40,000: Dark Imperium","spoiler":false},
+           {"id":"cisma","titulo":"Cisma del Renegado","fecha":"M32","resumen":"Goge Vandire y la Ecclesiarquía caen en una era de tiranía. Las Hermanas de Batalla nacen tras la rebelión.","facciones":["adepta-sororitas"],"terminos":["eclesiarchy"],"libros":"Warhammer 40,000: Dark Imperium","spoiler":false},
            {"id":"necron-awakening","titulo":"Primeros despertares Necrón","fecha":"M35-M40","resumen":"Tumbas Necron empiezan a despertar por toda la galaxia. El Imperio ignora la amenaza.","facciones":["necrones"],"libros":"The Infinite and the Divine","spoiler":false},
            {"id":"nacimiento-slaanesh","titulo":"La Caída de los Aeldari","fecha":"M30 (retrospectiva)","resumen":"Los excesos del imperio Aeldari dan nacimiento a Slaanesh y destruyen su civilización.","facciones":["aeldari","drukhari"],"libros":"Path of the Eldar","spoiler":true},
            {"id":"leviathan","titulo":"Invasión Leviathan","fecha":"M41.999","resumen":"La Flota Enjambre Leviathan ataca desde el este. Los Blood Angels defienden Baal al borde de la extinción.","facciones":["tiranidos","blood-angels"],"libros":"The Devastation of Baal","spoiler":true}
          ]},
         {"id":"era-indomitus","nombre":"Era Indomitus","periodo":"M42","color":"#9c6b9e",
          "eventos":[
-           {"id":"gran-grieta","titulo":"Apertura de la Cicatrix Maledictum","fecha":"M42.0","resumen":"La Gran Grieta parte la galaxia en dos. El Imperium Tenebris queda aislado.","facciones":["imperium","caos"],"libros":"Dark Imperium","spoiler":true},
+           {"id":"gran-grieta","titulo":"Apertura de la Cicatrix Maledictum","fecha":"M42.0","resumen":"La Gran Grieta parte la galaxia en dos. El Imperium Tenebris queda aislado.","facciones":[],"terminos":["imperium","caos"],"libros":"Dark Imperium","spoiler":true},
            {"id":"resurreccion","titulo":"Resurrección de Guilliman","fecha":"M42.0","resumen":"Los Aeldari de Yvraine devuelven a Roboute Guilliman a la vida. Se convierte en Lord Comandante.","facciones":["ultramarines","ynnari"],"libros":"Dark Imperium","spoiler":true},
-           {"id":"cruzada-indomitus","titulo":"Cruzada Indomitus","fecha":"M42","resumen":"Guilliman lanza una campaña para reconquistar el Imperium Tenebris con los nuevos Primaris.","facciones":["space-marines","imperium"],"libros":"Dark Imperium / Plague War","spoiler":true},
+           {"id":"cruzada-indomitus","titulo":"Cruzada Indomitus","fecha":"M42","resumen":"Guilliman lanza una campaña para reconquistar el Imperium Tenebris con los nuevos Primaris.","facciones":["space-marines"],"terminos":["imperium"],"libros":"Dark Imperium / Plague War","spoiler":true},
            {"id":"primaris","titulo":"Introducción de los Primaris","fecha":"M42","resumen":"Los Space Marines Primaris, mejorados genéticamente, se despliegan por todos los Capítulos leales.","facciones":["space-marines"],"libros":"Dark Imperium","spoiler":false},
-           {"id":"pariah-nexus","titulo":"Pariah Nexus","fecha":"M42","resumen":"El Imperio despliega una red de balizas que silencia el Warp, aislando regiones enteras de la disformidad.","facciones":["imperium","adeptus-mechanicus"],"libros":"Pariah: Lord of the Silence","spoiler":true},
-           {"id":"armageddon","titulo":"Guerras del Armaedón","fecha":"M42 actual","resumen":"Conflictos en curso contra el Caos, Tiránidos, Necrones y xenos. La galaxia arde en todos los frentes.","facciones":["imperium","caos","tiranidos","necrones"],"libros":"Codex de edición actual","spoiler":false}
+           {"id":"pariah-nexus","titulo":"Pariah Nexus","fecha":"M42","resumen":"El Imperio despliega una red de balizas que silencia el Warp, aislando regiones enteras de la disformidad.","facciones":["adeptus-mechanicus"],"terminos":["imperium"],"libros":"Pariah: Lord of the Silence","spoiler":true},
+           {"id":"armageddon","titulo":"Guerras del Armaedón","fecha":"M42 actual","resumen":"Conflictos en curso contra el Caos, Tiránidos, Necrones y xenos. La galaxia arde en todos los frentes.","facciones":["tiranidos","necrones"],"terminos":["imperium","caos"],"libros":"Codex de edición actual","spoiler":false}
          ]}
       ]
     },
@@ -77,14 +77,14 @@
         {"id":"era-sigmar","nombre":"Era de Sigmar","periodo":"Actual","color":"#6ab7ff",
          "eventos":[
            {"id":"guerra-almas","titulo":"Guerra de las Almas","fecha":"Reciente","resumen":"Nagash y sus legiones de muertos luchan por todas las almas de Shyish contra los Stormcast.","facciones":["stormcast-eternals","nighthaunt","soulblight-gravelords"],"libros":"Soul Wars","spoiler":true},
-           {"id":"nagash-regresa","titulo":"Regreso de Nagash","fecha":"Reciente","resumen":"Nagash se manifiesta físicamente y reclama ser el único dios legítimo de todos los Reinos.","facciones":["nagash","ossiarch-bonereapers","soulblight-gravelords"],"libros":"Soul Wars","spoiler":true}
+           {"id":"nagash-regresa","titulo":"Regreso de Nagash","fecha":"Reciente","resumen":"Nagash se manifiesta físicamente y reclama ser el único dios legítimo de todos los Reinos.","facciones":["ossiarch-bonereapers","soulblight-gravelords"],"terminos":["nagash"],"libros":"Soul Wars","spoiler":true}
          ]},
         {"id":"ciclo-almas","nombre":"Ciclo de las Almas","periodo":"Actual","color":"#8a2a2a",
          "eventos":[
-           {"id":"edicto-nagash","titulo":"Edicto de Nagash","fecha":"Actual","resumen":"Nagash ordena que todas las almas le pertenezcan. Las almas no reclamadas regresan como Nighthaunt.","facciones":["nagash","nighthaunt"],"libros":"Soul Wars","spoiler":true},
+           {"id":"edicto-nagash","titulo":"Edicto de Nagash","fecha":"Actual","resumen":"Nagash ordena que todas las almas le pertenezcan. Las almas no reclamadas regresan como Nighthaunt.","facciones":["nighthaunt"],"terminos":["nagash"],"libros":"Soul Wars","spoiler":true},
            {"id":"necroquake","titulo":"Necroterremoto","fecha":"Actual","resumen":"Una ola de muerte se extiende por los Reinos. Los no-muertos despiertan en masa en todos los territorios.","facciones":["nighthaunt","soulblight-gravelords","ossiarch-bonereapers"],"libros":"Soul Wars / Broken Realms","spoiler":true},
            {"id":"kragnos","titulo":"Despertar de Kragnos","fecha":"Actual","resumen":"Kragnos, el Fin de las Eras, despierta y busca destruir toda civilización que encuentre.","facciones":["blades-of-khorne","gloomspite-gitz","orruk-warclans"],"libros":"Broken Realms","spoiler":true},
-           {"id":"ciclo-almas-actual","titulo":"Estado actual","fecha":"Presente","resumen":"Los Reinos Mortales siguen en guerra abierta. Sigmar, Nagash y los Dioses Oscuros continúan su conflicto.","facciones":["stormcast-eternals","nagash","slaves-to-darkness"],"libros":"Battletomes de la edición actual","spoiler":false}
+           {"id":"ciclo-almas-actual","titulo":"Estado actual","fecha":"Presente","resumen":"Los Reinos Mortales siguen en guerra abierta. Sigmar, Nagash y los Dioses Oscuros continúan su conflicto.","facciones":["stormcast-eternals","slaves-to-darkness"],"terminos":["nagash"],"libros":"Battletomes de la edición actual","spoiler":false}
          ]}
       ]
     }

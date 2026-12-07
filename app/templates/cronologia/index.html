@@ -46,7 +46,7 @@
         </header>
         <div class="tl-era-events" {{ '' if loop.first else 'hidden' }}>
           {% for ev in era.eventos %}
-          <div class="tl-event" data-spoiler="{{ ev.spoiler|lower }}" data-facciones="{{ ev.facciones|join(',') }}">
+          <div class="tl-event" data-spoiler="{{ ev.spoiler|lower }}" data-facciones="{{ con_matrices(ev.facciones)|join(',') }}">
             <div class="tl-event-date">{{ ev.fecha }}</div>
             <div class="tl-event-body">
               <h3 class="tl-event-title">{{ ev.titulo }}{% if ev.spoiler %}<span class="spoiler-tag">SPOILER</span>{% endif %}</h3>
@@ -57,6 +57,13 @@
                   {% if slug in facciones %}
                     <a href="{{ url_for('facciones.detail', slug=slug) }}" class="badge badge--fac">{{ facciones[slug] }}</a>
                   {% endif %}
+                {% endfor %}
+              </div>
+              {% endif %}
+              {% if ev.terminos %}
+              <div class="tl-event-facs">
+                {% for slug in ev.terminos if slug in terminos %}
+                  <a href="{{ url_for('glosario.detail', slug=slug) }}" class="badge">{{ terminos[slug] }}</a>
                 {% endfor %}
               </div>
               {% endif %}
