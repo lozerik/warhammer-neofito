@@ -219,3 +219,36 @@ def test_fuentes_locales_se_sirven(client):
         r = client.get(f"/static/fonts/{archivo}")
         assert r.status_code == 200 and r.data[:4] == b"wOF2", archivo
         r.close()
+
+
+# ---------------------------------------------------------------- SEO
+def _urls_sitemap(client):
+    import xml.etree.ElementTree as ET
+
+    r = client.get("/sitemap.xml")
+    assert r.status_code == 200 and r.mimetype == "application/xml"
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    return [loc.text for loc in ET.fromstring(r.data).findall("s:url/s:loc", ns)]
+
+
+def test_sitemap_incluye_todas_las_fichas(client):
+    rutas = {u.replace("http://localhost", "") for u in _urls_sitemap(client)}
+    esperadas = {f"/facciones/{f['slug']}" for f in _load("factions.json")["facciones"]}
+    esperadas |= {f"/libros/{b['slug']}" for b in _load("books.json")["libros"]}
+    esperadas |= {f"/glosario/{t['slug']}" for t in _load("glossary.json")["terminos"]}
+    assert not esperadas - rutas
+
+
+def test_todas_las_urls_del_sitemap_responden(client):
+    urls = _urls_sitemap(client)
+    assert len(urls) == len(set(urls)), "URLs duplicadas en el sitemap"
+    fallos = [u for u in urls if client.get(u.replace("http://localhost", "")).status_code != 200]
+    assert not fallos
+
+
+def test_robots_apunta_al_sitemap_y_excluye_las_api(client):
+    r = client.get("/robots.txt")
+    texto = r.get_data(as_text=True)
+    assert r.mimetype == "text/plain"
+    assert "Sitemap: http://localhost/sitemap.xml" in texto
+    assert "Disallow: /facciones/api" in texto

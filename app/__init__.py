@@ -58,10 +58,11 @@ def create_app(config_name=None):
     from .blueprints.killteam import killteam_bp
     from .blueprints.libros import libros_bp
     from .blueprints.quiz import quiz_bp
+    from .blueprints.seo import seo_bp
     from .blueprints.universos import universos_bp
 
     for bp in (core_bp, universos_bp, facciones_bp, libros_bp, quiz_bp,
-               cronologia_bp, glosario_bp, empezar_bp, killteam_bp):
+               cronologia_bp, glosario_bp, empezar_bp, killteam_bp, seo_bp):
         app.register_blueprint(bp)
 
     @app.errorhandler(404)
