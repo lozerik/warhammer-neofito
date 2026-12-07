@@ -1,0 +1,477 @@
+{
+  "id": "cual-es-tu-faccion",
+  "titulo": "¿Qué facción es la tuya?",
+  "intro": "Diez preguntas sobre cómo juegas, qué estética y tono te gustan, tus valores, tu tiempo y tu presupuesto. Al final verás tu facción principal y dos alternativas con su porcentaje de afinidad.",
+  "como_funciona": "Cada respuesta reparte puntos entre varias etiquetas (no una sola facción). El motor suma los puntos de tus respuestas sobre el perfil de cada facción y ordena por afinidad.",
+  "vocabulario": [
+    "orden",
+    "caos",
+    "xenos",
+    "muerte",
+    "destruccion",
+    "40k",
+    "aos",
+    "principiante",
+    "medio",
+    "avanzado",
+    "melee",
+    "disparo",
+    "aguante",
+    "magia",
+    "horda",
+    "elite",
+    "rapido",
+    "tramas",
+    "heroico",
+    "sombrio",
+    "humor",
+    "tecnologico",
+    "majestuoso",
+    "tragico",
+    "horror",
+    "salvaje",
+    "elegante",
+    "misterioso",
+    "economico",
+    "premium"
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "texto": "¿Qué universo te llama más?",
+      "respuestas": [
+        {
+          "texto": "Warhammer 40,000: ciencia ficción oscura y guerra eterna",
+          "pesos": {
+            "40k": 3
+          }
+        },
+        {
+          "texto": "Age of Sigmar: fantasía épica, magia y dioses",
+          "pesos": {
+            "aos": 3
+          }
+        },
+        {
+          "texto": "Me da igual: quiero algo que me enganche",
+          "pesos": {
+            "40k": 1,
+            "aos": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "texto": "¿Con qué bando te identificas?",
+      "respuestas": [
+        {
+          "texto": "Defensores de la civilización y el deber",
+          "pesos": {
+            "orden": 3,
+            "heroico": 1
+          }
+        },
+        {
+          "texto": "Los poderes oscuros y la ambición",
+          "pesos": {
+            "caos": 3,
+            "sombrio": 1
+          }
+        },
+        {
+          "texto": "Una especie ajena con su propio código",
+          "pesos": {
+            "xenos": 3
+          }
+        },
+        {
+          "texto": "Los muertos y lo inevitable",
+          "pesos": {
+            "muerte": 3,
+            "sombrio": 1
+          }
+        },
+        {
+          "texto": "Los que solo quieren ver el mundo arder",
+          "pesos": {
+            "destruccion": 3,
+            "salvaje": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "texto": "¿Cómo te gusta ganar en la mesa?",
+      "respuestas": [
+        {
+          "texto": "Al asalto: cuerpo a cuerpo y sin miedo",
+          "pesos": {
+            "melee": 3,
+            "salvaje": 1
+          }
+        },
+        {
+          "texto": "A tiros: controlar la distancia y el fuego",
+          "pesos": {
+            "disparo": 3,
+            "tecnologico": 1
+          }
+        },
+        {
+          "texto": "Resistiendo: que ellos se rompan contra mí",
+          "pesos": {
+            "aguante": 3
+          }
+        },
+        {
+          "texto": "Con magia y trucos que rompen las reglas",
+          "pesos": {
+            "magia": 3,
+            "tramas": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "texto": "¿Qué tamaño de ejército te imaginas?",
+      "respuestas": [
+        {
+          "texto": "Pocas miniaturas, cada una una estrella",
+          "pesos": {
+            "elite": 3,
+            "poco_tiempo": 1
+          }
+        },
+        {
+          "texto": "Una marea imparable de miniaturas",
+          "pesos": {
+            "horda": 3,
+            "mucho_tiempo": 1
+          }
+        },
+        {
+          "texto": "Algo intermedio y equilibrado",
+          "pesos": {
+            "aguante": 1,
+            "elite": 1,
+            "horda": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "texto": "¿Qué complejidad de reglas buscas al empezar?",
+      "respuestas": [
+        {
+          "texto": "Sencillas: quiero jugar ya sin leer mucho",
+          "pesos": {
+            "principiante": 3
+          }
+        },
+        {
+          "texto": "Media: un poco de profundidad está bien",
+          "pesos": {
+            "medio": 3
+          }
+        },
+        {
+          "texto": "Alta: me gustan los sistemas con chicha",
+          "pesos": {
+            "avanzado": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "texto": "¿Qué tono de historia prefieres?",
+      "respuestas": [
+        {
+          "texto": "Heroico y esperanzador contra la oscuridad",
+          "pesos": {
+            "heroico": 3
+          }
+        },
+        {
+          "texto": "Grimdark: solo hay guerra y polvo",
+          "pesos": {
+            "sombrio": 3,
+            "tragico": 1
+          }
+        },
+        {
+          "texto": "Con humor negro y absurdo",
+          "pesos": {
+            "humor": 3
+          }
+        },
+        {
+          "texto": "Trágico y melancólico",
+          "pesos": {
+            "tragico": 3
+          }
+        },
+        {
+          "texto": "Grandioso y mítico",
+          "pesos": {
+            "majestuoso": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "texto": "¿Qué estética te entra por los ojos?",
+      "respuestas": [
+        {
+          "texto": "Máquinas, metal y tecnología",
+          "pesos": {
+            "tecnologico": 3
+          }
+        },
+        {
+          "texto": "Armaduras doradas y heráldica noble",
+          "pesos": {
+            "majestuoso": 3,
+            "orden": 1
+          }
+        },
+        {
+          "texto": "Horror corporal y podredumbre",
+          "pesos": {
+            "horror": 3
+          }
+        },
+        {
+          "texto": "Elegancia esbelta y letal",
+          "pesos": {
+            "elegante": 3,
+            "rapido": 1
+          }
+        },
+        {
+          "texto": "Bestias salvajes y furia",
+          "pesos": {
+            "salvaje": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "texto": "¿Cuánto tiempo podrás dedicarle a la semana?",
+      "respuestas": [
+        {
+          "texto": "Poco: partidas y pintura rápidas",
+          "pesos": {
+            "poco_tiempo": 3,
+            "elite": 1
+          }
+        },
+        {
+          "texto": "Medio: una tarde tranquila",
+          "pesos": {
+            "medio": 1,
+            "aguante": 1
+          }
+        },
+        {
+          "texto": "Mucho: pintar y jugar a menudo",
+          "pesos": {
+            "mucho_tiempo": 3,
+            "horda": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "texto": "¿Cuál es tu presupuesto inicial?",
+      "respuestas": [
+        {
+          "texto": "Ajustado: lo más barato posible",
+          "pesos": {
+            "economico": 3,
+            "horda": 1
+          }
+        },
+        {
+          "texto": "Medio: invierto con cabeza",
+          "pesos": {
+            "medio": 2
+          }
+        },
+        {
+          "texto": "Amplio: quiero empezar a lo grande",
+          "pesos": {
+            "premium": 3,
+            "elite": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "texto": "¿Qué valor te define como jugador?",
+      "respuestas": [
+        {
+          "texto": "El honor y proteger a los míos",
+          "pesos": {
+            "orden": 2,
+            "heroico": 2
+          }
+        },
+        {
+          "texto": "La libertad de hacer lo que quiera",
+          "pesos": {
+            "caos": 2,
+            "salvaje": 1
+          }
+        },
+        {
+          "texto": "La curiosidad y el conocimiento",
+          "pesos": {
+            "magia": 2,
+            "misterioso": 2,
+            "tecnologico": 1
+          }
+        },
+        {
+          "texto": "La supervivencia a cualquier precio",
+          "pesos": {
+            "aguante": 2,
+            "xenos": 1,
+            "muerte": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "texto": "Si tuvieras que elegir una imagen específica para tu ejército, ¿cuál te representa?",
+      "respuestas": [
+        {
+          "texto": "Regimientos humanos defendiendo una ciudad fortificada",
+          "pesos": {
+            "unico-cities-of-sigmar": 6,
+            "astra-militarum": 2,
+            "orden": 1
+          }
+        },
+        {
+          "texto": "Lagartos ancestrales canalizando magia cósmica",
+          "pesos": {
+            "unico-seraphon": 6,
+            "magia": 1
+          }
+        },
+        {
+          "texto": "Guerreros esbeltos de armaduras ornamentadas que convierten la guerra en arte",
+          "pesos": {
+            "unico-emperors-children": 6,
+            "exceso": 1
+          }
+        },
+        {
+          "texto": "Acróbatas enmascarados que danzan entre disparos imposibles",
+          "pesos": {
+            "unico-harlequins": 6,
+            "teatral": 1,
+            "rapido": 1
+          }
+        },
+        {
+          "texto": "Drones tácticos y armaduras de crisis disparando en perfecta sincronía",
+          "pesos": {
+            "unico-tau-empire": 6,
+            "drones": 1,
+            "tecnologico": 1
+          }
+        },
+        {
+          "texto": "Legiones de metal eterno reparándose solas bajo una luz verdosa",
+          "pesos": {
+            "unico-necrones": 6,
+            "metal": 1,
+            "tecnologico": 1
+          }
+        },
+        {
+          "texto": "Héroes dorados que caen del cielo como estrellas",
+          "pesos": {
+            "unico-stormcast-eternals": 6,
+            "celestial": 1,
+            "orden": 1
+          }
+        },
+        {
+          "texto": "Hordas de orkos gritando WAAAGH! con chatarra brillante",
+          "pesos": {
+            "unico-orkos": 6,
+            "waaagh": 1,
+            "humor": 1
+          }
+        },
+        {
+          "texto": "Enjambre biológico devorando todo a su paso",
+          "pesos": {
+            "unico-tiranidos": 6,
+            "biomasa": 1,
+            "horror": 1
+          }
+        },
+        {
+          "texto": "Caballeros blindados de casas nobles pilotando máquinas colosales",
+          "pesos": {
+            "unico-imperial-knights": 6,
+            "gigante": 1,
+            "premium": 1
+          }
+        },
+        {
+          "texto": "Inquisidores y sus séquitos en misiones de espionaje galáctico",
+          "pesos": {
+            "unico-inquisicion": 6,
+            "secreto": 1
+          }
+        },
+        {
+          "texto": "Hombres-rata paranoicos con máquinas enloquecidas",
+          "pesos": {
+            "unico-skaven": 6,
+            "rata": 1,
+            "humor": 1
+          }
+        },
+        {
+          "texto": "Brujas elfas de armaduras oscuras en rituales de sangre",
+          "pesos": {
+            "unico-daughters-of-khaine": 6,
+            "sangre": 1,
+            "ritual": 1
+          }
+        },
+        {
+          "texto": "Elfos marinos que cabalgan mareas y roban almas",
+          "pesos": {
+            "unico-idoneth-deepkin": 6,
+            "oceano": 1,
+            "magia": 1
+          }
+        },
+        {
+          "texto": "Espectros flotantes que atraviesan muros y congelan el aire",
+          "pesos": {
+            "unico-nighthaunt": 6,
+            "espectro": 1,
+            "muerte": 1
+          }
+        }
+      ]
+    }
+  ]
+}

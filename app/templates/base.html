@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0c10">
+  {% block meta %}{% endblock %}
+  <title>{% block title %}Guía del Neófito de Warhammer{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/extras.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/immersive.css') }}">
+  {% block styles %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="{{ url_for('core.home') }}" class="brand" aria-label="Inicio — Guía del Neófito">
+        <span class="brand-mark" aria-hidden="true">⚔</span>
+        <span class="brand-text">Guía del Neófito</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Navegación principal">
+        <a href="{{ url_for('core.home') }}">{{ t('nav.inicio') }}</a>
+        <a href="{{ url_for('universos.index') }}">{{ t('nav.universos') }}</a>
+        <a href="{{ url_for('facciones.index') }}">{{ t('nav.facciones') }}</a>
+        <a href="{{ url_for('killteam.index') }}">Kill Team</a>
+        <a href="{{ url_for('libros.index') }}">{{ t('nav.libros') }}</a>
+        <a href="{{ url_for('quiz.index') }}">{{ t('nav.quiz') }}</a>
+        <a href="{{ url_for('empezar.index') }}">{{ t('nav.empezar') }}</a>
+        <a href="{{ url_for('cronologia.index') }}">Cronología</a>
+        <a href="{{ url_for('glosario.index') }}">{{ t('nav.glosario') }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-disclaimer">{{ t('footer.disclaimer') }}</p>
+      <p class="footer-meta">Los datos de precios y productos son orientativos. &copy; {{ anio }} — Hecho por y para neófitos.</p>
+      <nav class="footer-nav" aria-label="Navegación de pie">
+        <a href="{{ url_for('core.contact') }}">{{ t('nav.contacto') }}</a>
+        <a href="{{ url_for('glosario.index') }}">Glosario</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="disclaimer-bar" id="disclaimerBar" hidden role="region" aria-label="Aviso de proyecto fan">
+    <p>⚠️ Proyecto fan <strong>no oficial</strong>. Warhammer y todas sus marcas son propiedad de Games Workshop Ltd. Sin afiliación ni respaldo. Los precios son orientativos.</p>
+    <button type="button" class="btn btn-primary" data-accept>Entendido</button>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/storage.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/ambient.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/motion.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/cine.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/video.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

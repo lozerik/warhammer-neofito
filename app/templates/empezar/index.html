@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+
+{% block title %}Cómo empezar — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta('Cómo empezar en Warhammer: tu plan personalizado', 'Asistente ramificado que genera un plan de 30 días según tu experiencia, tiempo, presupuesto y espacio.', request.path) }}{% endblock %}
+
+{% block content %}
+<script type="application/json" id="sgData">{{ sg | tojson }}</script>
+
+<section class="section section-narrow">
+  <h1 class="page-title">{{ sg.titulo }}</h1>
+  <p class="section-sub">{{ sg.intro }}</p>
+
+  <div class="sg-saved" id="sgSaved" hidden>
+    <p>Ya tienes un plan guardado de una visita anterior.</p>
+    <div class="card-actions">
+      <button type="button" class="btn btn-primary" id="sgViewSaved">Ver mi plan</button>
+      <button type="button" class="btn btn-ghost" id="sgRedo">Empezar de nuevo</button>
+    </div>
+  </div>
+
+  <div class="sg-wizard" id="sgWizard">
+    <div class="quiz-progress" aria-hidden="true"><div class="quiz-progress-fill" id="sgProgressFill"></div></div>
+    <p class="quiz-progress-text" id="sgProgressText" role="status" aria-live="polite"></p>
+    <div id="sgQuestion"></div>
+    <div class="quiz-nav">
+      <button type="button" class="btn btn-ghost" id="sgPrev">← Atrás</button>
+      <span class="sg-step-hint" id="sgHint"></span>
+    </div>
+  </div>
+
+  <div class="sg-result" id="sgResult" hidden></div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="{{ url_for('static', filename='js/starter.js') }}" defer></script>
+{% endblock %}

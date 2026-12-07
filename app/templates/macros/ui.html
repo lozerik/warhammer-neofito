@@ -1,0 +1,34 @@
+{# Componentes UI reutilizables. #}
+{% macro difficulty(dificultad) %}
+  {% set niveles = {'principiante':('Principiante','badge--easy'),'medio':('Intermedio','badge--medium'),'avanzado':('Avanzado','badge--hard')} %}
+  {% set label, cls = niveles.get(dificultad, (dificultad, 'badge--medium')) %}
+  <span class="badge {{ cls }}">{{ label }}</span>
+{% endmacro %}
+
+{% macro badge(texto, cls='') %}<span class="badge {{ cls }}">{{ texto }}</span>{% endmacro %}
+
+{% macro universe_badge(universo) %}
+  {% if universo == '40k' %}<span class="badge badge--40k">Warhammer 40K</span>
+  {% elif universo == 'aos' %}<span class="badge badge--aos">Age of Sigmar</span>
+  {% elif universo == 'heresy' %}<span class="badge badge--heresy">Herejía de Horus</span>
+  {% elif universo == 'fantasy' %}<span class="badge badge--fantasy">Fantasy</span>
+  {% endif %}
+{% endmacro %}
+
+{% macro fav_button(slug) %}
+  <button class="btn-fav" data-fav="{{ slug }}" aria-pressed="false" aria-label="Marcar como favorita">
+    <span class="fav-icon" aria-hidden="true">★</span>
+  </button>
+{% endmacro %}
+
+{% macro compare_button(slug) %}
+  <button class="btn-compare" data-compare="{{ slug }}" aria-pressed="false" aria-label="Añadir al comparador">⇄ Comparar</button>
+{% endmacro %}
+
+{% macro reading_button(slug) %}
+  <button class="btn-reading" data-reading="{{ slug }}" aria-pressed="false">＋ Añadir a mi lista</button>
+{% endmacro %}
+
+{% macro faction_link(slug, nombre) %}
+  <a href="{{ url_for('facciones.detail', slug=slug) }}" class="chip-link">{{ nombre }}</a>
+{% endmacro %}

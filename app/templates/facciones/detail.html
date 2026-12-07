@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/ui.html' import difficulty, universe_badge, fav_button, compare_button, faction_link %}
+
+{% block title %}{{ fac.nombre }} — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta(fac.nombre + ' — ' + fac.lema, fac.lore, request.path) }}{% endblock %}
+{% block styles %}<style>:root{--faction-accent:{{ fac.color.accent }};}</style>{% endblock %}
+
+{% block content %}
+<section class="faction-hero" style="--accent: {{ fac.color.accent }}; background-image: {{ fac.color.gradiente }}">
+  <div class="faction-hero-content">
+    <h1 class="page-title">{{ fac.nombre }}</h1>
+    <p class="faction-motto">{{ fac.lema }}</p>
+    <div class="card-meta" style="justify-content:center">
+      {{ universe_badge(fac.universo) }} {{ difficulty(fac.dificultad) }}
+      {% if fac.grupo %}<span class="badge badge--group">{{ fac.grupo }}</span>{% endif %}
+    </div>
+    <div class="card-actions" style="justify-content:center">{{ fav_button(fac.slug) }} {{ compare_button(fac.slug) }}</div>
+  </div>
+</section>
+
+{% if fac.es_subfaccion %}
+  <p class="subfaction-note">Subfacción de {{ faction_link(fac.matriz.slug, fac.matriz.nombre) }}. {% if fac.distintivo %}{{ fac.distintivo }}{% endif %}</p>
+{% endif %}
+
+<section class="section"><h2 class="section-title">Historia</h2><p class="faction-lore">{{ fac.lore }}</p></section>
+
+<section class="section section-alt">
+  <h2 class="section-title">Cómo se juega</h2>
+  <p>{{ fac.estilo_juego }}</p>
+  {% if fac.tono %}<div class="tag-row">{% for t in fac.tono %}<span class="badge">{{ t }}</span>{% endfor %}</div>{% endif %}
+</section>
+
+{% if fac.empezar %}
+<section class="section" id="como-empezar">
+  <h2 class="section-title">Cómo empezar con {{ fac.nombre }}</h2>
+  <div class="grid grid-2">
+    <div class="panel"><h3>Libros recomendados</h3><ul>{% for l in fac.empezar.libros %}<li>{{ l }}</li>{% endfor %}</ul></div>
+    <div class="panel"><h3>Producto de inicio</h3><p>{{ fac.empezar.producto }}</p>
+      {% if fac.empezar.presupuesto %}
+        <p class="budget">Presupuesto orientativo: <strong>{{ fac.empezar.presupuesto.min }}–{{ fac.empezar.presupuesto.max }} {{ fac.empezar.presupuesto.moneda }}</strong></p>
+        <ul class="budget-tips">{% for c in fac.empezar.presupuesto.consejos %}<li>{{ c }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+    <div class="panel"><h3>Videojuegos</h3><ul>{% for v in fac.empezar.videojuegos %}<li>{{ v }}</li>{% endfor %}</ul></div>
+    <div class="panel"><h3>Ruta de pintura</h3>
+      {% if fac.empezar.pintura %}<p><strong>Esquema:</strong> {{ fac.empezar.pintura.esquema }}</p><p><strong>Primer modelo:</strong> {{ fac.empezar.pintura.primer_modelo }}</p>{% endif %}
+      {% if fac.empezar.media %}<p><strong>También:</strong> {{ fac.empezar.media|join(' · ') }}</p>{% endif %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if fac.relacionadas %}
+<section class="section section-alt"><h2 class="section-title">Facciones relacionadas</h2>
+  <div class="tag-row">{% for slug in fac.relacionadas %}{{ faction_link(slug, slug.replace('-',' ').title()) }}{% endfor %}</div></section>
+{% endif %}
+
+{% if fac.subfacciones %}
+<section class="section"><h2 class="section-title">Subfacciones</h2>
+  <div class="tag-row">{% for slug in fac.subfacciones %}{{ faction_link(slug, slug.replace('-',' ').title()) }}{% endfor %}</div></section>
+{% endif %}
+{% endblock %}

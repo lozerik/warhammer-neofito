@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}404 — Página perdida en la Disformidad{% endblock %}
+{% block content %}
+<section class="section section-narrow error-page">
+  <p class="error-code">404</p>
+  <h1 class="page-title">Perdido en la Disformidad</h1>
+  <p class="section-sub">La página que buscas ha caído en el Ojo del Terror.</p>
+  <div class="hero-cta">
+    <a href="{{ url_for('core.home') }}" class="btn btn-primary">Volver al inicio</a>
+    <a href="{{ url_for('facciones.index') }}" class="btn btn-ghost">Ver facciones</a>
+  </div>
+</section>
+{% endblock %}

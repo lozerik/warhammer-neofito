@@ -1,0 +1,80 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/video.html' import embed as video_embed %}
+{{ video_embed('l0hD3KBwoiA', 'Warhammer 40,000 — Tráiler') }}
+{% block title %}Guía del Neófito de Warhammer — Empieza aquí{% endblock %}
+{% block meta %}{{ meta('Guía del Neófito de Warhammer', 'La puerta de entrada al hobby de Warhammer para quien nunca ha tocado una miniatura.', request.path) }}{% endblock %}
+
+{% block content %}
+<section class="hero hero-cine" data-parallax>
+  <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+  <div class="hero-layer hero-layer--fog" aria-hidden="true"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">La galaxia arde.<br><span>Tú decides de qué lado.</span></h1>
+    <p class="hero-sub">Una guía clara para entrar en Warhammer sin perderte: facciones, libros, Kill Team, rutas y un quiz para encontrar tu bando.</p>
+    <div class="hero-cta">
+      <a href="{{ url_for('quiz.index') }}" class="btn btn-primary btn-lg">Hacer el quiz</a>
+      <a href="{{ url_for('empezar.index') }}" class="btn btn-ghost btn-lg">Mi plan para empezar</a>
+    </div>
+  </div>
+</section>
+
+{# OPCIONAL: descomenta y pega el ID de un video oficial de Warhammer TV
+   (cópialo de https://www.youtube.com/watch?v=ID) para mostrarlo en la home. #}
+{#
+<section class="section">
+  <h2 class="section-title">Descubre el hobby en video</h2>
+  {{ video_embed('PEGAAQUI_EL_ID', 'Introducción oficial a Warhammer') }}
+</section>
+#}
+
+<section class="stats-bar" aria-label="Cifras de la guía">
+  <div class="stat" data-count="{{ stats.total }}"><span class="stat-num">0</span><span class="stat-label">Facciones</span></div>
+  <div class="stat" data-count="{{ stats.cuarenta_k }}"><span class="stat-num">0</span><span class="stat-label">En 40K</span></div>
+  <div class="stat" data-count="{{ stats.aos }}"><span class="stat-num">0</span><span class="stat-label">En AoS</span></div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Dos universos, una misma afición</h2>
+  <div class="grid grid-2">
+    {% for u in universes %}
+      <a href="{{ url_for('universos.detail', slug=u.slug) }}" class="universe-card" style="--accent: {{ u.acento }}">
+        <h3>{{ u.nombre }}</h3>
+        <p>{{ u.eslogan }}</p>
+        <span class="universe-period">{{ u.periodo }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <h2 class="section-title">Otras puertas de entrada</h2>
+  <div class="grid grid-3">
+    {% for g in other_games %}
+      <article class="game-card" style="--accent: {{ g.acento }}">
+        <h3>{{ g.nombre }}</h3>
+        <p class="game-type">{{ g.tipo }}</p>
+        <p>{{ g.descripcion }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta-banner">
+    <h2>¿No sabes qué facción es la tuya?</h2>
+    <p>Once preguntas, tres recomendaciones con porcentaje y un enlace directo a tu ficha.</p>
+    <a href="{{ url_for('quiz.index') }}" class="btn btn-primary btn-lg">Empezar el quiz</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Sumérgete en el universo</h2>
+  <p class="section-sub">Pulsa para reproducir. El video se carga bajo demanda desde YouTube.</p>
+  {{ video_embed('l0hD3KBwoiA', 'Warhammer 40,000 — Tráiler') }}
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/particles.js') }}" defer></script>
+{% endblock %}

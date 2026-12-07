@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/ui.html' import universe_badge, reading_button, faction_link %}
+{% block title %}{{ book.titulo }} — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta(book.titulo, book.sinopsis, request.path) }}{% endblock %}
+{% block content %}
+<section class="section section-narrow">
+  <div class="book-detail">
+    <div class="book-cover book-cover--big" aria-hidden="true"><span>{{ book.titulo[0] }}</span></div>
+    <div>
+      <h1 class="page-title">{{ book.titulo }}</h1>
+      <p class="book-author">por {{ book.autor }}</p>
+      <p class="book-saga">{{ book.saga }} {% if book.orden_en_saga %}· Nº {{ book.orden_en_saga }}{% endif %}</p>
+      <div class="card-meta">{{ universe_badge(book.universo) }} <span class="badge badge--level">Nivel: {{ book.nivel }}</span></div>
+      <div class="card-actions">{{ reading_button(book.slug) }}</div>
+    </div>
+  </div>
+  <h2 class="section-title">Sinopsis</h2><p>{{ book.sinopsis }}</p>
+  <h2 class="section-title">Por dónde empezar</h2><p>{{ book.donde_empezar }}</p>
+  {% if book.facciones %}<h2 class="section-title">Facciones vinculadas</h2>
+    <div class="tag-row">{% for slug in book.facciones %}{{ faction_link(slug, slug.replace('-',' ').title()) }}{% endfor %}</div>{% endif %}
+</section>
+{% endblock %}

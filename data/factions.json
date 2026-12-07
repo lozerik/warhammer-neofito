@@ -1,0 +1,3137 @@
+{
+  "version": "2026.10",
+  "facciones": [
+    {
+      "slug": "space-marines",
+      "nombre": "Space Marines",
+      "lema": "Solo en la muerte acaba el deber",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "Los Space Marines son el arma definitiva del Imperio.",
+      "estilo_juego": "Versatil y agresivo.",
+      "tono": [
+        "heroico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "disparo",
+        "elite",
+        "heroico",
+        "imperium",
+        "melee",
+        "orden",
+        "principiante",
+        "unico-space-marines"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#4f7dd1",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a1020,#2e5cb8)"
+      },
+      "relacionadas": [],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Horus Rising"
+        ],
+        "producto": "Combat Patrol",
+        "videojuegos": [
+          "Space Marine 2"
+        ],
+        "media": [],
+        "pintura": {
+          "esquema": "Azul Ultramarines",
+          "primer_modelo": "Intercesores"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 170,
+          "moneda": "EUR",
+          "consejos": [
+            "Compra en segunda mano"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "stormcast-eternals",
+      "nombre": "Stormcast Eternals",
+      "lema": "«La tormenta vuelve»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Forjados en Azyr a partir de las almas de héroes mortales caídos, los Stormcast Eternals son la tormenta con la que Sigmar contraataca. Caen del cielo como meteoros, luchan con la fuerza del rayo y, cuando mueren, regresan para ser reforjados. Cada resurrección les cuesta un pedazo de humanidad.",
+      "estilo_juego": "Élite versátil con teletransporte y refuerzos celestiales. La facción más equilibrada del juego.",
+      "tono": [
+        "heroico",
+        "majestuoso",
+        "celestial"
+      ],
+      "tags_quiz": [
+        "aos",
+        "celestial",
+        "elite",
+        "heroico",
+        "majestuoso",
+        "melee",
+        "orden",
+        "principiante",
+        "reforzado",
+        "unico-stormcast-eternals"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#6ab7ff",
+        "accent2": "#e6c15c",
+        "gradiente": "linear-gradient(160deg,#0a1220,#6ab7ff)"
+      },
+      "relacionadas": [
+        "cities-of-sigmar",
+        "fyreslayers",
+        "kharadron-overlords"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Soul Wars — Josh Reynolds"
+        ],
+        "producto": "Caja Skaventide (~150 €) o Combat Patrol: Stormcast Eternals (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III",
+          "Realms of Ruin",
+          "Storm Ground"
+        ],
+        "media": [
+          "Warhammer+: las cámaras de Sigmar"
+        ],
+        "pintura": {
+          "esquema": "Armado dorado con armadura de tu cámara: azul, rojo o negro",
+          "primer_modelo": "Escuadra de Liberators: 5 minis de piezas grandes"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 170,
+          "moneda": "€",
+          "consejos": [
+            "La caja Skaventide incluye rival (Skaven): ideal para dos jugadores"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "cities-of-sigmar",
+      "nombre": "Cities of Sigmar",
+      "lema": "«Las murallas aguantan porque nosotros aguantamos»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Las Ciudades de Sigmar son bastiones de humanidad y razón en reinos que los han olvidado. Albergan ejércitos de soldados mortales: infantería, artillería, caballería y la magia de los colegios trabajando juntos.",
+      "estilo_juego": "El ejército 'de regimientos' de AoS: sinergias por ciudad y mucha variedad. Puente natural con The Old World.",
+      "tono": [
+        "bélico",
+        "humano",
+        "resistente"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "belico",
+        "disparo",
+        "horda",
+        "humano",
+        "medio",
+        "orden",
+        "regimiento",
+        "resistente",
+        "unico-cities-of-sigmar"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#4a6785",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0d1218,#4a6785)"
+      },
+      "relacionadas": [
+        "stormcast-eternals",
+        "fyreslayers",
+        "kharadron-overlords"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de las Ciudades de Sigmar (Black Library)"
+        ],
+        "producto": "Combat Patrol: Cities of Sigmar (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III",
+          "Storm Ground"
+        ],
+        "media": [
+          "Warhammer+: las Ciudades Sacrosantas"
+        ],
+        "pintura": {
+          "esquema": "Uniformes de tu ciudad con heráldica propia",
+          "primer_modelo": "Regimiento de espadas y lanzas"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Minis compatibles con Fantasy antiguo: gangas en segunda mano"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sylvaneth",
+      "nombre": "Sylvaneth",
+      "lema": "«El bosque recuerda»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Los Sylvaneth son espíritus del bosque nacidos del canto de Alarielle. No protegen un bosque: son el bosque. Sus guerreros de corteza y savia marchan entre árboles que caminan.",
+      "estilo_juego": "Control de terreno y movimiento entre bosques. Táctica y distinta.",
+      "tono": [
+        "místico",
+        "orgánico",
+        "majestuoso"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "avanzado",
+        "bosque",
+        "espiritu",
+        "magia",
+        "majestuoso",
+        "mistico",
+        "orden",
+        "organico",
+        "unico-sylvaneth"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#6fae4e",
+        "accent2": "#4a3c28",
+        "gradiente": "linear-gradient(160deg,#0c1408,#6fae4e)"
+      },
+      "relacionadas": [
+        "stormcast-eternals",
+        "cities-of-sigmar"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Sylvaneth (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: Alarielle"
+        ],
+        "pintura": {
+          "esquema": "Madera y savia: marrones, verdes y toques dorados estacionales",
+          "primer_modelo": "Dryads: enjambre orgánico muy agradecido con lavaturas"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Estética única: naturaleza en guerra"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "daughters-of-khaine",
+      "nombre": "Daughters of Khaine",
+      "lema": "«La sangre es la oración»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Las Hijas de Khaine son las últimas elfas que mantienen vivo el culto del dios de la muerte. En batalla, son una marea de brujas, asesinas y guerreras que bailan entre la sangre ajena.",
+      "estilo_juego": "Cuerpo a cuerpo rápido y agresivo con sinergias de sangre: pegan fortísimo y se curan matando.",
+      "tono": [
+        "oscuro",
+        "ritual",
+        "veloz"
+      ],
+      "tags_quiz": [
+        "aos",
+        "medio",
+        "melee",
+        "orden",
+        "oscuro",
+        "rapido",
+        "ritual",
+        "sangre",
+        "unico-daughters-of-khaine",
+        "veloz"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#b52a55",
+        "accent2": "#14161a",
+        "gradiente": "linear-gradient(160deg,#18060e,#b52a55)"
+      },
+      "relacionadas": [
+        "idoneth-deepkin",
+        "lumineth-realm-lords"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Daughters of Khaine (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: el culto de Khaine"
+        ],
+        "pintura": {
+          "esquema": "Piel pálida, armaduras oscuras y sangre técnica en las armas",
+          "primer_modelo": "Witches: 10 minis dinámicas"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Juego agresivo muy satisfactorio"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "idoneth-deepkin",
+      "nombre": "Idoneth Deepkin",
+      "lema": "«El mar siempre cobra su deuda»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Los Idoneth viven en las profundidades de los océanos. Sus guerreros cabalgan mareas y bestias marinas, y su magia roba la vida de las almas para alimentar las olas.",
+      "estilo_juego": "Golpe y retirada: unidades que pegan, se van y vuelven cuando menos lo esperas.",
+      "tono": [
+        "elegante",
+        "extraño",
+        "marino"
+      ],
+      "tags_quiz": [
+        "aos",
+        "avanzado",
+        "disparo",
+        "elegante",
+        "extrano",
+        "magia",
+        "marino",
+        "oceano",
+        "orden",
+        "rapido",
+        "unico-idoneth-deepkin"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#2e8f9e",
+        "accent2": "#aab7c4",
+        "gradiente": "linear-gradient(160deg,#06141a,#2e8f9e)"
+      },
+      "relacionadas": [
+        "daughters-of-khaine",
+        "lumineth-realm-lords"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Idoneth Deepkin (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: los reinos bajo las olas"
+        ],
+        "pintura": {
+          "esquema": "Azules y verdes profundos con perlados",
+          "primer_modelo": "Namarti Thralls: escuadra base elegante"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Una de las estéticas más originales de Warhammer"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "fyreslayers",
+      "nombre": "Fyreslayers",
+      "lema": "«El oro se gana; la furia se cobra»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Los Fyreslayers son enanos que cambiaron a sus dioses por contratos: venden su furia al mejor postor. Sus cuerpos arden con runas de ur-gold fundidas en la piel.",
+      "estilo_juego": "Élite dura que mejora al recibir daño: pocas minis que pegan como camiones.",
+      "tono": [
+        "brutal",
+        "honor comercial"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "brutal",
+        "elite",
+        "honor comercial",
+        "medio",
+        "melee",
+        "orden",
+        "runas",
+        "unico-fyreslayers"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#d97a2e",
+        "accent2": "#8e2f2f",
+        "gradiente": "linear-gradient(160deg,#181008,#d97a2e)"
+      },
+      "relacionadas": [
+        "kharadron-overlords",
+        "cities-of-sigmar"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Fyreslayers (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: las logias y el ur-gold"
+        ],
+        "pintura": {
+          "esquema": "Piel cobriza, tatuajes naranjas brillantes y armaduras oscuras",
+          "primer_modelo": "Vulkite Berzerkers: 5 minis contundentes"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Ejército pequeño: se pinta rápido y se juega años"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "kharadron-overlords",
+      "nombre": "Kharadron Overlords",
+      "lema": "«Todo tiene un precio; nosotros lo fijamos»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Los Kharadron son enanos del cielo: gremios de comerciantes y corsarios que viven en ciudades flotantes y navegan los cielos en ironclads armados hasta el último cañón.",
+      "estilo_juego": "Disparo volador: unidades que vuelan, reposicionan y borran objetivos desde el aire.",
+      "tono": [
+        "steampunk",
+        "mercantil"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "disparo",
+        "medio",
+        "mercantil",
+        "orden",
+        "steampunk",
+        "tecnologico",
+        "unico-kharadron-overlords",
+        "volador"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#b08d57",
+        "accent2": "#4a6785",
+        "gradiente": "linear-gradient(160deg,#161006,#b08d57)"
+      },
+      "relacionadas": [
+        "fyreslayers",
+        "cities-of-sigmar"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Kharadron Overlords (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: las ciudades flotantes y el Código"
+        ],
+        "pintura": {
+          "esquema": "Abrigos de tu compañía + metal dorado en rifles",
+          "primer_modelo": "Skywardens: 10 minis con mucho carácter"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 155,
+          "moneda": "€",
+          "consejos": [
+            "Estética 'enanos voladores' única en el hobby"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "seraphon",
+      "nombre": "Seraphon",
+      "lema": "«El Gran Plan se cumple»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Creados por los Antiguos hace eones para poner orden en el mundo, los Seraphon despertaron cuando sus creadores desaparecieron. Ahora siguen el Gran Plan.",
+      "estilo_juego": "Magia y monstruos: uno de los ejércitos más variados, con invocaciones y bestias colosales.",
+      "tono": [
+        "primordial",
+        "místico"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "avanzado",
+        "disparo",
+        "lagarto",
+        "magia",
+        "mistico",
+        "orden",
+        "primordial",
+        "unico-seraphon"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#2f9e6e",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#06160e,#2f9e6e)"
+      },
+      "relacionadas": [
+        "stormcast-eternals",
+        "sylvaneth"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Seraphon (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Hombres Lagarto)"
+        ],
+        "media": [
+          "Warhammer+: el Gran Plan y los slanns"
+        ],
+        "pintura": {
+          "esquema": "Escamas verdes y azules con dorado ritual",
+          "primer_modelo": "Skinks: escuadras numerosas y baratas"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Herencia Fantasy: minis antiguas a precio de saldo"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "lumineth-realm-lords",
+      "nombre": "Lumineth Realm-lords",
+      "lema": "«La luz no perdona la sombra»",
+      "universo": "aos",
+      "grupo": "Orden",
+      "lore": "Los Lumineth son elfos que rozaron la perfección… y la destruyeron en una guerra civil nacida de su propio orgullo. Hoy reconstruyen sus reinos de mármol y luz.",
+      "estilo_juego": "Disparo de precisión y magia lunar/solar: ejército de calidad donde cada miniatura cuenta.",
+      "tono": [
+        "luminoso",
+        "elegante"
+      ],
+      "tags_quiz": [
+        "aos",
+        "avanzado",
+        "disparo",
+        "elegante",
+        "elite",
+        "luminoso",
+        "magia",
+        "orden",
+        "unico-lumineth-realm-lords"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#dfe6ee",
+        "accent2": "#6ab7ff",
+        "gradiente": "linear-gradient(160deg,#101418,#dfe6ee)"
+      },
+      "relacionadas": [
+        "daughters-of-khaine",
+        "idoneth-deepkin"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Reinos Mortales (Black Library)"
+        ],
+        "producto": "Combat Patrol: Lumineth Realm-lords (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: Hysh y sus dioses gemelos"
+        ],
+        "pintura": {
+          "esquema": "Blanco mármol con detalles dorados y azules",
+          "primer_modelo": "Vanari: escuadras de elfos luminosos"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "El ejército más luminoso de AoS. Pintar blanco es difícil: perfecto si quieres un reto"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "soulblight-gravelords",
+      "nombre": "Soulblight Gravelords",
+      "lema": "«La nobleza no muere; reina»",
+      "universo": "aos",
+      "grupo": "Muerte",
+      "lore": "Los Soulblight son la nobleza vampírica de Shyish: casas de muertos que gobiernan reinos de terror y cosechan almas para Nagash… o para sí mismas.",
+      "estilo_juego": "Horda de esqueletos que reviven + héroes vampiro letales: desgaste y presencia.",
+      "tono": [
+        "gótico",
+        "noble",
+        "vampírico"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "gotico",
+        "horda",
+        "melee",
+        "muerte",
+        "noble",
+        "principiante",
+        "unico-soulblight-gravelords",
+        "vampirico",
+        "vampiro"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#8a2a2a",
+        "accent2": "#14161a",
+        "gradiente": "linear-gradient(160deg,#140608,#8a2a2a)"
+      },
+      "relacionadas": [
+        "nighthaunt",
+        "flesh-eater-courts",
+        "ossiarch-bonereapers"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Shyish (Black Library)"
+        ],
+        "producto": "Combat Patrol: Soulblight Gravelords (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Condes Vampiro)"
+        ],
+        "media": [
+          "Warhammer+: las casas vampíricas de Shyish"
+        ],
+        "pintura": {
+          "esquema": "Hueso lavado, capas de tu casa y rojo sangre en detalles",
+          "primer_modelo": "Esqueletos: minis rápidas que se pintan casi solas con lavatura"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "La puerta de entrada a la Grand Alliance de la Muerte"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "nighthaunt",
+      "nombre": "Nighthaunt",
+      "lema": "«El frío que sientes somos nosotros»",
+      "universo": "aos",
+      "grupo": "Muerte",
+      "lore": "Los Nighthaunt son los muertos inquietos de la Era del Caos: almas atrapadas entre reinos que regresan como espectros hambrientos. No marchan: flotan y atraviesan muros.",
+      "estilo_juego": "Horda espectral que ignora el disparo débil y se mueve por toda la mesa.",
+      "tono": [
+        "espectral",
+        "inquietante"
+      ],
+      "tags_quiz": [
+        "aos",
+        "economico",
+        "espectral",
+        "espectro",
+        "horda",
+        "inquietante",
+        "muerte",
+        "principiante",
+        "rapido",
+        "unico-nighthaunt"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#7fe0c8",
+        "accent2": "#14161a",
+        "gradiente": "linear-gradient(160deg,#061412,#7fe0c8)"
+      },
+      "relacionadas": [
+        "soulblight-gravelords",
+        "ossiarch-bonereapers"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Shyish (Black Library)"
+        ],
+        "producto": "Combat Patrol: Nighthaunt (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III",
+          "Realms of Ruin"
+        ],
+        "media": [
+          "Warhammer+: el reino de Shyish"
+        ],
+        "pintura": {
+          "esquema": "El ejército más fácil de pintar del hobby: base negra + pincel seco verde espectral",
+          "primer_modelo": "Chainrasps: horda de fantasmas de una pieza"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Pintura rapidísima: ejército listo en un fin de semana"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "flesh-eater-courts",
+      "nombre": "Flesh-eater Courts",
+      "lema": "«El banquete es un derecho real»",
+      "universo": "aos",
+      "grupo": "Muerte",
+      "lore": "Las Cortes Caníbales son reinos de locura: mendigos que se creen reyes, cortes que son vertederos y banquetes que mejor no describir.",
+      "estilo_juego": "Enjambre de ghouls con héroes monstruosos: regeneración, número y golpes sucios.",
+      "tono": [
+        "grotesco",
+        "trágico",
+        "macabro"
+      ],
+      "tags_quiz": [
+        "aos",
+        "canibal",
+        "grotesco",
+        "horda",
+        "horror",
+        "macabro",
+        "medio",
+        "melee",
+        "muerte",
+        "tragico",
+        "unico-flesh-eater-courts"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#8e4444",
+        "accent2": "#b08d57",
+        "gradiente": "linear-gradient(160deg,#140808,#8e4444)"
+      },
+      "relacionadas": [
+        "soulblight-gravelords",
+        "nighthaunt"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Shyish (Black Library)"
+        ],
+        "producto": "Combat Patrol: Flesh-eater Courts (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: Ushoran y las cortes"
+        ],
+        "pintura": {
+          "esquema": "Piel pálida, sangre y harapos con 'joyas' doradas de mentira",
+          "primer_modelo": "Crypt Ghouls: horda barata y expresiva"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "La facción con más personalidad narrativa de la Muerte"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ossiarch-bonereapers",
+      "nombre": "Ossiarch Bonereapers",
+      "lema": "«El hueso se talla; la orden se cumple»",
+      "universo": "aos",
+      "grupo": "Muerte",
+      "lore": "Los Bonereapers son el ejército perfecto de Nagash: legiones de hueso tallado, disciplinadas y silenciosas, que cosechan huesos para crear más soldados.",
+      "estilo_juego": "Élite no-muerta ordenada: unidades duras, sinergias de formaciones y un estilo muy distinto al resto de la Muerte.",
+      "tono": [
+        "disciplinado",
+        "fúnebre"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "avanzado",
+        "disciplinado",
+        "elite",
+        "funebre",
+        "hueso",
+        "melee",
+        "muerte",
+        "unico-ossiarch-bonereapers"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#d9cfa8",
+        "accent2": "#14161a",
+        "gradiente": "linear-gradient(160deg,#14120a,#d9cfa8)"
+      },
+      "relacionadas": [
+        "soulblight-gravelords",
+        "nighthaunt"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Shyish (Black Library)"
+        ],
+        "producto": "Combat Patrol: Ossiarch Bonereapers (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III"
+        ],
+        "media": [
+          "Warhammer+: las legiones de hueso de Nagash"
+        ],
+        "pintura": {
+          "esquema": "Hueso pulido con detalles dorados y glifos",
+          "primer_modelo": "Mortek Guard: filas de esqueletos armados hasta los dientes"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 155,
+          "moneda": "€",
+          "consejos": [
+            "Estética de 'Egipto macabro' inconfundible"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "blades-of-khorne",
+      "nombre": "Blades of Khorne",
+      "lema": "«La sangre es la única oración»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Los Blades of Khorne son la guerra como sacramento: guerreros de bronce y sangre que solo rezan con hachas. Cuanta más sangre, más favor.",
+      "estilo_juego": "Melé pura y dura: cargas, contraataques y demonios de latón.",
+      "tono": [
+        "brutal",
+        "ritual"
+      ],
+      "tags_quiz": [
+        "aos",
+        "brutal",
+        "caos",
+        "horda",
+        "laton",
+        "medio",
+        "melee",
+        "ritual",
+        "salvaje",
+        "unico-blades-of-khorne"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#c0392b",
+        "accent2": "#b08d57",
+        "gradiente": "linear-gradient(160deg,#180605,#c0392b)"
+      },
+      "relacionadas": [
+        "maggotkin-of-nurgle",
+        "disciples-of-tzeentch",
+        "hedonites-of-slaanesh"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Realmgate Wars (Black Library)"
+        ],
+        "producto": "Combat Patrol: Blades of Khorne (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Khorne)"
+        ],
+        "media": [
+          "Warhammer+: el reino de bronce de Khorne"
+        ],
+        "pintura": {
+          "esquema": "Rojo sangre con latón dorado y cráneos",
+          "primer_modelo": "Bloodletters: 10 demonios de una pieza"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Reglas fáciles de entender: cargar y matar"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "disciples-of-tzeentch",
+      "nombre": "Disciples of Tzeentch",
+      "lema": "«El plan tiene planes»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Los Discípulos de Tzeentch son hechiceros, cultistas y horrores cambiantes que sirven al arquitecto del cambio. Nada en sus filas es lo que parece.",
+      "estilo_juego": "Magia abrumadora: más hechizos que ninguna otra facción.",
+      "tono": [
+        "místico",
+        "conspirativo"
+      ],
+      "tags_quiz": [
+        "aos",
+        "avanzado",
+        "cambio",
+        "caos",
+        "conspirativo",
+        "disparo",
+        "magia",
+        "mistico",
+        "tramas",
+        "unico-disciples-of-tzeentch"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#3f6e8c",
+        "accent2": "#b565c7",
+        "gradiente": "linear-gradient(160deg,#081018,#3f6e8c)"
+      },
+      "relacionadas": [
+        "blades-of-khorne",
+        "hedonites-of-slaanesh",
+        "maggotkin-of-nurgle"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Realmgate Wars (Black Library)"
+        ],
+        "producto": "Combat Patrol: Disciples of Tzeentch (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Tzeentch)"
+        ],
+        "media": [
+          "Warhammer+: los nueve señores del cambio"
+        ],
+        "pintura": {
+          "esquema": "Azules y rosas imposibles con ojos en todas partes",
+          "primer_modelo": "Pink Horrors: 10 demonios con mucha personalidad"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Versión AoS de los Thousand Sons, con más demonios"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "hedonites-of-slaanesh",
+      "nombre": "Hedonites of Slaanesh",
+      "lema": "«Todo exceso es sagrado»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Los Hedonites buscan la sensación perfecta y dejarían mundos enteros secos para conseguirla. Guerreros esbeltos que convierten la guerra en un festín.",
+      "estilo_juego": "Velocidad extrema: unidades que cruzan la mesa en un turno y eligen a quién matan primero.",
+      "tono": [
+        "excesivo",
+        "veloz",
+        "estético"
+      ],
+      "tags_quiz": [
+        "aos",
+        "avanzado",
+        "caos",
+        "elegante",
+        "estetico",
+        "excesivo",
+        "exceso",
+        "melee",
+        "rapido",
+        "unico-hedonites-of-slaanesh",
+        "veloz"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#b565c7",
+        "accent2": "#e6c15c",
+        "gradiente": "linear-gradient(160deg,#160a1c,#b565c7)"
+      },
+      "relacionadas": [
+        "blades-of-khorne",
+        "disciples-of-tzeentch",
+        "maggotkin-of-nurgle"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Realmgate Wars (Black Library)"
+        ],
+        "producto": "Combat Patrol: Hedonites of Slaanesh (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Slaanesh)"
+        ],
+        "media": [
+          "Warhammer+: las cortes hedonitas"
+        ],
+        "pintura": {
+          "esquema": "Rosas, morados y dorados con pieles pálidas",
+          "primer_modelo": "Myrmidesh Painbringers: escuadra elegante y dinámica"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Versión AoS de los Emperor's Children"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "maggotkin-of-nurgle",
+      "nombre": "Maggotkin of Nurgle",
+      "lema": "«La plaga es un regalo; compártela»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Los Maggotkin son la enfermedad como bendición: hordas de Nurgle que marchan entre nubes de moscas, podredumbre y risas.",
+      "estilo_juego": "El ejército más resistente de AoS: ignora daño, se cura solo y avanza sin prisa.",
+      "tono": [
+        "grotesco",
+        "jovial"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "caos",
+        "grotesco",
+        "horda",
+        "jovial",
+        "plaga",
+        "principiante",
+        "unico-maggotkin-of-nurgle"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#8a9a5b",
+        "accent2": "#7d3ba3",
+        "gradiente": "linear-gradient(160deg,#12160a,#8a9a5b)"
+      },
+      "relacionadas": [
+        "blades-of-khorne",
+        "disciples-of-tzeentch",
+        "hedonites-of-slaanesh"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de Realmgate Wars (Black Library)"
+        ],
+        "producto": "Combat Patrol: Maggotkin of Nurgle (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Nurgle)"
+        ],
+        "media": [
+          "Warhammer+: el jardín de Nurgle"
+        ],
+        "pintura": {
+          "esquema": "Verdes podridos con óxidos y moho; el estilo 'sucio' perdona todo",
+          "primer_modelo": "Pusgoyle Blightlords: 3 minis de piezas grandes"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Versión AoS de la Death Guard"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "slaves-to-darkness",
+      "nombre": "Slaves to Darkness",
+      "lema": "«Juramos antes de la historia; seguimos jurando»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Los Slaves to Darkness son bárbaros y bestias que juraron lealtad a los Dioses Oscuros antes de la historia. Marcados por el Caos, marchan desde los páramos en hordas.",
+      "estilo_juego": "El Caos 'clásico': guerreros mortales + demonios + monstruos. Enorme variedad.",
+      "tono": [
+        "bárbaro",
+        "épico oscuro"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "barbaro",
+        "caos",
+        "epico oscuro",
+        "medio",
+        "melee",
+        "salvaje",
+        "unico-slaves-to-darkness"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#4a4f5a",
+        "accent2": "#8e2f2f",
+        "gradiente": "linear-gradient(160deg,#0d0e12,#4a4f5a)"
+      },
+      "relacionadas": [
+        "beasts-of-chaos",
+        "blades-of-khorne",
+        "maggotkin-of-nurgle"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Realmslayer — Darius Hinks"
+        ],
+        "producto": "Combat Patrol: Slaves to Darkness (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Guerreros del Caos)"
+        ],
+        "media": [
+          "Warhammer+: las tribus de los páramos"
+        ],
+        "pintura": {
+          "esquema": "Armaduras oscuras con la marca y color de tu dios",
+          "primer_modelo": "Chaos Warriors: el clásico absoluto del Caos"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Muchísimas minis Fantasy compatibles en segunda mano"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "skaven",
+      "nombre": "Skaven",
+      "lema": "«Nadie nos ve. (¿Verdad que no?)»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Los Skaven son hombres-rata: cobardes, traicioneros, infinitos en número y convencidos de que nadie los ve. En Skaventide, la marea sale de todas las grietas a la vez.",
+      "estilo_juego": "Horda total: las listas más grandes del juego, con máquinas de guerra locas.",
+      "tono": [
+        "humorístico",
+        "caótico",
+        "paranoico"
+      ],
+      "tags_quiz": [
+        "aos",
+        "caos",
+        "caotico",
+        "disparo",
+        "economico",
+        "horda",
+        "humor",
+        "humoristico",
+        "paranoico",
+        "principiante",
+        "rata",
+        "tramas",
+        "unico-skaven"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#6f9a3d",
+        "accent2": "#7fe0c8",
+        "gradiente": "linear-gradient(160deg,#0d1408,#6f9a3d)"
+      },
+      "relacionadas": [
+        "gloomspite-gitz",
+        "slaves-to-darkness"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Gotrek y Felix (los relatos clásicos contra Skaven)"
+        ],
+        "producto": "Caja Skaventide (~150 €) o Combat Patrol: Skaven (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III",
+          "Vermintide 1 y 2",
+          "Realms of Ruin"
+        ],
+        "media": [
+          "Warhammer+: los trece clanes"
+        ],
+        "pintura": {
+          "esquema": "Pelaje marrón/gris con warpstone verde brillante",
+          "primer_modelo": "Clanrats: 20-40 ratas que se pintan en cadena sin aburrir"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "La facción protagonista del juego actual"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "beasts-of-chaos",
+      "nombre": "Beasts of Chaos",
+      "lema": "«Que caiga lo construido»",
+      "universo": "aos",
+      "grupo": "Caos",
+      "lore": "Las Bestias del Caos son la bestialidad hecha guerra: manadas de gors, minotauros y horrores que odian todo lo construido.",
+      "estilo_juego": "Cuerpo a cuerpo salvaje con emboscadas: pegar primero, pegar fuerte.",
+      "tono": [
+        "salvaje",
+        "primordial"
+      ],
+      "tags_quiz": [
+        "aos",
+        "avanzado",
+        "bestia",
+        "caos",
+        "horda",
+        "melee",
+        "primordial",
+        "salvaje",
+        "unico-beasts-of-chaos"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#7a5a3a",
+        "accent2": "#8e2f2f",
+        "gradiente": "linear-gradient(160deg,#14100a,#7a5a3a)"
+      },
+      "relacionadas": [
+        "slaves-to-darkness",
+        "blades-of-khorne"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Realmslayer — Darius Hinks"
+        ],
+        "producto": "Cajas de manada (~35-45 € cada una)",
+        "videojuegos": [
+          "Total War: Warhammer III (Hombres Bestia)"
+        ],
+        "media": [
+          "Warhammer+: las manadas de los bosques corruptos"
+        ],
+        "pintura": {
+          "esquema": "Pieles y pelajes en marrones con lavaduras",
+          "primer_modelo": "Manada de Gors: 10 bestias de montaje rápido"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 140,
+          "moneda": "€",
+          "consejos": [
+            "Bestias clásicas de Fantasy a precio de saldo"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "gloomspite-gitz",
+      "nombre": "Gloomspite Gitz",
+      "lema": "«La Luna Malvada sonríe»",
+      "universo": "aos",
+      "grupo": "Destrucción",
+      "lore": "Los Gloomspite Gitz son los bajos fondos de la Destrucción: goblins que viven donde la luz no llega, adoran a la Luna Malvada y tejen pactos con dioses araña.",
+      "estilo_juego": "Trucos y emboscadas: arañas, fungoides y goblins que salen de debajo de la mesa.",
+      "tono": [
+        "retorcido",
+        "divertido"
+      ],
+      "tags_quiz": [
+        "aos",
+        "destruccion",
+        "divertido",
+        "economico",
+        "horda",
+        "humor",
+        "luna",
+        "medio",
+        "retorcido",
+        "tramas",
+        "unico-gloomspite-gitz"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#7d6fbf",
+        "accent2": "#3e8e5a",
+        "gradiente": "linear-gradient(160deg,#0e0a18,#7d6fbf)"
+      },
+      "relacionadas": [
+        "skaven",
+        "orruk-warclans"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los reinos (Black Library)"
+        ],
+        "producto": "Combat Patrol: Gloomspite Gitz (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Nocturnos/Goblins)"
+        ],
+        "media": [
+          "Warhammer+: la Luna Malvada y sus fieles"
+        ],
+        "pintura": {
+          "esquema": "Piel verde oscura con morado lunar y setas de colores",
+          "primer_modelo": "Grots: 20-30 goblins pequeños y adorables"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "La facción con más 'personalidad' por miniatura"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "orruk-warclans",
+      "nombre": "Orruk Warclans",
+      "lema": "«¡WAAAGH! (con mejores dientes)»",
+      "universo": "aos",
+      "grupo": "Destrucción",
+      "lore": "Los Orruk Warclans son los pielesverdes de los reinos. Los Ironjawz viven para el WAAAGH! puro; los Kruleboyz prefieren la astucia pantanosa.",
+      "estilo_juego": "Melé contundente: los Ironjawz pegan como terremotos; los Kruleboyz ganan con trucos.",
+      "tono": [
+        "brutal",
+        "humorístico"
+      ],
+      "tags_quiz": [
+        "aos",
+        "brutal",
+        "destruccion",
+        "horda",
+        "humoristico",
+        "melee",
+        "principiante",
+        "salvaje",
+        "unico-orruk-warclans",
+        "waaagh"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#4e7a3a",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0d1408,#4e7a3a)"
+      },
+      "relacionadas": [
+        "gloomspite-gitz",
+        "ogor-mawtribes"
+      ],
+      "subfacciones": [
+        "ironjawz",
+        "kruleboyz"
+      ],
+      "empezar": {
+        "libros": [
+          "Antologías de los reinos (Black Library)"
+        ],
+        "producto": "Combat Patrol: Orruk Warclans (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Orcos y Goblins)"
+        ],
+        "media": [
+          "Warhammer+: el WAAAGH! en los reinos"
+        ],
+        "pintura": {
+          "esquema": "Piel verde con hierro oxidado y warpaint de tu clan",
+          "primer_modelo": "Orruk Ardboyz: 10 orruks de piezas grandes"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 155,
+          "moneda": "€",
+          "consejos": [
+            "La puerta de la Destrucción más directa"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ogor-mawtribes",
+      "nombre": "Ogor Mawtribes",
+      "lema": "«El Gran Vientre lo exige»",
+      "universo": "aos",
+      "grupo": "Destrucción",
+      "lore": "Los Ogors son el hambre con patas: tribus de gigantes que cruzan los reinos buscando el próximo festín. Su dios es el Gran Vientre.",
+      "estilo_juego": "Pocas minis muy gordas: cada ogro es un problema serio.",
+      "tono": [
+        "brutal",
+        "humorístico"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "brutal",
+        "destruccion",
+        "elite",
+        "hambre",
+        "humor",
+        "humoristico",
+        "medio",
+        "melee",
+        "unico-ogor-mawtribes"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#b06a3a",
+        "accent2": "#4a3c28",
+        "gradiente": "linear-gradient(160deg,#161008,#b06a3a)"
+      },
+      "relacionadas": [
+        "orruk-warclans",
+        "gloomspite-gitz"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Gotrek y Felix (los ogors clásicos)"
+        ],
+        "producto": "Combat Patrol: Ogor Mawtribes (~135 €)",
+        "videojuegos": [
+          "Total War: Warhammer III (Reinos Ogros)"
+        ],
+        "media": [
+          "Warhammer+: las tribus del hambre"
+        ],
+        "pintura": {
+          "esquema": "Pieles bronceadas, harapos y sangre",
+          "primer_modelo": "Maneaters: 3 ogros con muchísima personalidad"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Ejército pequeño y muy divertido de pintar"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "sons-of-behemat",
+      "nombre": "Sons of Behemat",
+      "lema": "«Nosotros éramos esto antes de vuestras ciudades»",
+      "universo": "aos",
+      "grupo": "Destrucción",
+      "lore": "Los Hijos de Behemat son los últimos gigantes verdaderos: montañas que caminan, cada una con nombre, rencor y un motivo para odiar la civilización.",
+      "estilo_juego": "Solo gigantes: una lista de 3 a 8 miniaturas enormes que pisan, aplastan y lanzan rocas.",
+      "tono": [
+        "colosal",
+        "primordial"
+      ],
+      "tags_quiz": [
+        "aguante",
+        "aos",
+        "avanzado",
+        "colosal",
+        "destruccion",
+        "elite",
+        "gigante",
+        "premium",
+        "primordial",
+        "unico-sons-of-behemat"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#c8a24a",
+        "accent2": "#a89f8e",
+        "gradiente": "linear-gradient(160deg,#161208,#c8a24a)"
+      },
+      "relacionadas": [
+        "ogor-mawtribes",
+        "orruk-warclans"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los reinos (Black Library)"
+        ],
+        "producto": "Cajas de gigantes (~45-60 € cada una); con 3 tienes ejército",
+        "videojuegos": [
+          "Total War: Warhammer III (gigantes y monstruos)"
+        ],
+        "media": [
+          "Warhammer+: Behemat y sus hijos"
+        ],
+        "pintura": {
+          "esquema": "Piel rocosa, musgo y botines gigantes",
+          "primer_modelo": "Un Mancrusher: una sola mini colosal"
+        },
+        "presupuesto": {
+          "min": 55,
+          "max": 200,
+          "moneda": "€",
+          "consejos": [
+            "El ejército más espectacular por miniatura del juego"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ironjawz",
+      "nombre": "Ironjawz",
+      "parent": "orruk-warclans",
+      "lema": "«Si no se dobla, se rompe»",
+      "lore": "El corazón del WAAAGH!: orruks enormes cubiertos de hierro que miden su valía por el tamaño del enemigo derribado.",
+      "color": {
+        "accent": "#4e7a3a",
+        "accent2": "#aab7c4"
+      },
+      "distintivo": "Hierro y músculo: la guerra frontal como religión.",
+      "relacionadas": [
+        "orruk-warclans"
+      ]
+    },
+    {
+      "slug": "kruleboyz",
+      "nombre": "Kruleboyz",
+      "parent": "orruk-warclans",
+      "lema": "«El veneno también cuenta»",
+      "lore": "La versión pantanosa del WAAAGH!: astucia, emboscadas, venenos y una maldad práctica que los Ironjawz desprecian… hasta que funciona.",
+      "color": {
+        "accent": "#3e5e2e",
+        "accent2": "#8a9a5b"
+      },
+      "distintivo": "Ciénaga y trampas: ganar sin honor también es ganar.",
+      "relacionadas": [
+        "orruk-warclans",
+        "gloomspite-gitz"
+      ]
+    },
+    {
+      "slug": "adeptus-custodes",
+      "nombre": "Adeptus Custodes",
+      "lema": "Somos la respuesta del Emperador",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "Diez mil guardianes dorados, creados uno a uno por el propio Emperador. Cada Custodio es una obra mañera diseñada para superar a cualquier Astartes. Solo juran lealtad al Trono Dorado.",
+      "estilo_juego": "Élite pura: pocas miniaturas, cada una letal y muy dura.",
+      "tono": [
+        "majestuoso",
+        "solemne"
+      ],
+      "tags_quiz": [
+        "40k",
+        "elite",
+        "imperium",
+        "majestuoso",
+        "medio",
+        "melee",
+        "orden",
+        "premium",
+        "solemne",
+        "unico-adeptus-custodes"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#e6c15c",
+        "accent2": "#8e2f2f",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#e6c15c)"
+      },
+      "relacionadas": [
+        "space-marines",
+        "adepta-sororitas",
+        "inquisicion"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "The Master of Mankind"
+        ],
+        "producto": "Combat Patrol: Adeptus Custodes (~135 €)",
+        "videojuegos": [
+          "Space Marine 2"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Dorado metálico con lavatura marrón",
+          "primer_modelo": "Custodian Guard"
+        },
+        "presupuesto": {
+          "min": 55,
+          "max": 190,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "adepta-sororitas",
+      "nombre": "Adepta Sororitas",
+      "lema": "La fe es mi escudo, la furia mi espada",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "Órdenes de guerreras sagradas que luchan con bólters, lanzallamas y una devoción que roza el fanatismo. Son la respuesta del Imperio a la herejía interna: fuego purificador.",
+      "estilo_juego": "Disparo a media distancia con unidades móviles y actos de fe.",
+      "tono": [
+        "heroico",
+        "gótico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "disparo",
+        "fe",
+        "gotico",
+        "heroico",
+        "horda",
+        "imperium",
+        "orden",
+        "principiante",
+        "unico-adepta-sororitas"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#d4a373",
+        "accent2": "#8e2f2f",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#d4a373)"
+      },
+      "relacionadas": [
+        "astra-militarum",
+        "inquisicion",
+        "space-marines"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Faith and Fire"
+        ],
+        "producto": "Combat Patrol: Adepta Sororitas (~135 €)",
+        "videojuegos": [
+          "Darktide",
+          "Battlesector"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Hueso con lavatura suave y rojo sangre",
+          "primer_modelo": "Hermanas de Batalla"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "astra-militarum",
+      "nombre": "Astra Militarum",
+      "lema": "El deber primero. La vida después",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "La Guardia Imperial no gana con héroes: gana con números. Billones de soldados con fusiles láser y una artillería capaz de borrar continentes. Cuando un regimiento cae, siempre hay otro.",
+      "estilo_juego": "Hordas de infantería y tanques: potencia de fuego masiva.",
+      "tono": [
+        "trágico",
+        "heroico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "disparo",
+        "economico",
+        "heroico",
+        "horda",
+        "imperium",
+        "orden",
+        "principiante",
+        "tanques",
+        "tragico",
+        "unico-astra-militarum"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#6b7f3e",
+        "accent2": "#4a3c28",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#6b7f3e)"
+      },
+      "relacionadas": [
+        "adepta-sororitas",
+        "inquisicion",
+        "imperial-knights"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Gaunt's Ghosts: Primer y Único",
+          "Ciaphas Cain: Por el Emperador"
+        ],
+        "producto": "Combat Patrol: Astra Militarum (~135 €)",
+        "videojuegos": [
+          "Darktide",
+          "Dawn of War II"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Verde oliva o caqui con lavatura universal",
+          "primer_modelo": "Escuadrón de 10 Guardias"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "adeptus-mechanicus",
+      "nombre": "Adeptus Mechanicus",
+      "lema": "La carne es débil; el hierro es paciente",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "El Adeptus Mechanicus custodia el conocimiento técnico de la humanidad desde sus mundos forja rojos. Sus sacerdotes ingenieros veneran al Dios Máquina y marchan con skitarii aumentados.",
+      "estilo_juego": "Disparo especializado y sinergias tecnológicas.",
+      "tono": [
+        "misterioso",
+        "tecnológico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "disparo",
+        "imperium",
+        "misterioso",
+        "orden",
+        "principiante",
+        "ritual",
+        "tecnologico",
+        "unico-adeptus-mechanicus"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#c14a3a",
+        "accent2": "#3ddbb8",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#c14a3a)"
+      },
+      "relacionadas": [
+        "astra-militarum",
+        "necrones",
+        "imperial-knights"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Mechanicum"
+        ],
+        "producto": "Combat Patrol: Adeptus Mechanicus (~135 €)",
+        "videojuegos": [
+          "Mechanicus",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Túnica roja con lavatura y metalizado",
+          "primer_modelo": "Rangers Skitarii"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "imperial-knights",
+      "nombre": "Caballeros Imperiales",
+      "lema": "El honor es la única armadura que no se rompe",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "Casas nobles que conservan los últimos tronos de guerra de la Edad de la Tecnología: máquinas colosales pilotadas por linajes que juran lealtad a su mundo y a sus alianzas.",
+      "estilo_juego": "Ejército de 3 a 5 máquinas gigantes: pocas decisiones, mucho impacto.",
+      "tono": [
+        "majestuoso",
+        "feudal"
+      ],
+      "tags_quiz": [
+        "40k",
+        "aguante",
+        "elite",
+        "feudal",
+        "gigante",
+        "imperium",
+        "majestuoso",
+        "medio",
+        "orden",
+        "premium",
+        "unico-imperial-knights"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#b08d57",
+        "accent2": "#4a3c28",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#b08d57)"
+      },
+      "relacionadas": [
+        "astra-militarum",
+        "adeptus-mechanicus",
+        "chaos-knights"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Relatos de las Casas en la Era Indomitus"
+        ],
+        "producto": "Caja de 1 Caballero (~45-55 €)",
+        "videojuegos": [
+          "Battlesector",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Blanco hueso o gris con heráldica de tu Casa",
+          "primer_modelo": "Caballero Armiger"
+        },
+        "presupuesto": {
+          "min": 50,
+          "max": 180,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "grey-knights",
+      "nombre": "Grey Knights",
+      "lema": "Nadie permanece inocente",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "El último secreto del Imperio: un capítulo entero de psíquicos entrenados para una sola guerra, la de los demonios. Sus victorias casi nunca se recuerdan.",
+      "estilo_juego": "Élite psíquica pequeña y versátil: teleportación y fuego bendito.",
+      "tono": [
+        "sombrío",
+        "místico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "avanzado",
+        "demonios",
+        "elite",
+        "imperium",
+        "magia",
+        "melee",
+        "mistico",
+        "orden",
+        "sombrio",
+        "unico-grey-knights"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#aab7c4",
+        "accent2": "#4a6785",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#aab7c4)"
+      },
+      "relacionadas": [
+        "space-marines",
+        "chaos-daemons",
+        "inquisicion"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Malleus"
+        ],
+        "producto": "Combat Patrol: Grey Knights (~135 €)",
+        "videojuegos": [
+          "Chaos Gate - Daemonhunters"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Gris plateado con lavatura azulada",
+          "primer_modelo": "Escuadra Strike Squad"
+        },
+        "presupuesto": {
+          "min": 50,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "deathwatch",
+      "nombre": "Deathwatch",
+      "lema": "La vigilia no termina jamás",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "Cuando una amenaza xenos es demasiado grave para un solo capítulo, la Deathwatch responde. Marines veteranos de cien capítulos cazan alienígenas en equipos pequeños y letales.",
+      "estilo_juego": "Escuadras pequeñas de especialistas: munición especial y flexibilidad.",
+      "tono": [
+        "sombrío",
+        "frontera"
+      ],
+      "tags_quiz": [
+        "40k",
+        "disparo",
+        "elite",
+        "frontera",
+        "imperium",
+        "medio",
+        "melee",
+        "orden",
+        "sombrio",
+        "unico-deathwatch",
+        "xenos"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#8e9aa7",
+        "accent2": "#2b2b2b",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#8e9aa7)"
+      },
+      "relacionadas": [
+        "space-marines",
+        "inquisicion",
+        "genestealer-cults"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Trilogía The Outer Dark"
+        ],
+        "producto": "Combat Patrol: Deathwatch (~135 €)",
+        "videojuegos": [
+          "Kill Team",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Negro y plata con el hombro de tu capítulo",
+          "primer_modelo": "Escuadra Kill Team"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 140,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "inquisicion",
+      "nombre": "Inquisición / Agents of the Imperium",
+      "lema": "No hay inocentes, solo grados de culpa",
+      "universo": "40k",
+      "grupo": "Imperium",
+      "lore": "La Inquisición no es un ejército: es una licencia para hacer lo que haga falta. Inquisidores con autoridad ilimitada persiguen herejía, mutación y xenos con séquitos variados.",
+      "estilo_juego": "Ejército personalizado: eliges agentes de otras facciones bajo tu Inquisidor.",
+      "tono": [
+        "sombrío",
+        "conspirativo"
+      ],
+      "tags_quiz": [
+        "40k",
+        "avanzado",
+        "conspirativo",
+        "economico",
+        "elite",
+        "imperium",
+        "orden",
+        "secreto",
+        "sombrio",
+        "tramas",
+        "unico-inquisicion"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#9c6b9e",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#9c6b9e)"
+      },
+      "relacionadas": [
+        "adepta-sororitas",
+        "grey-knights",
+        "deathwatch"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Trilogía Eisenhorn"
+        ],
+        "producto": "Caja Agents of the Imperium (~40 €)",
+        "videojuegos": [
+          "Rogue Trader",
+          "Darktide"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Negro, púrpura y dorado con símbolos del ordo",
+          "primer_modelo": "El Inquisidor de la caja"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 120,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chaos-space-marines",
+      "nombre": "Chaos Space Marines",
+      "lema": "El Imperio arderá, y nosotros encenderemos la mecha",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "Hace diez mil años, la mitad de las Legiones del Emperador se volvió contra él. Los supervivientes quedaron atrapados en el Ojo del Terror, buscando el favor de los Dioses Oscuros.",
+      "estilo_juego": "Como los Marines leales pero más sucio: traición y marcas de los dioses.",
+      "tono": [
+        "sombrío",
+        "trágico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "caos",
+        "disparo",
+        "medio",
+        "melee",
+        "sombrio",
+        "tragico",
+        "traicion",
+        "unico-chaos-space-marines"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#7a2f2f",
+        "accent2": "#4a1f5e",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#7a2f2f)"
+      },
+      "relacionadas": [
+        "space-marines",
+        "death-guard",
+        "thousand-sons",
+        "world-eaters",
+        "emperors-children",
+        "chaos-daemons"
+      ],
+      "subfacciones": [
+        "word-bearers",
+        "night-lords",
+        "iron-warriors",
+        "alpha-legion"
+      ],
+      "empezar": {
+        "libros": [
+          "Talon of Horus",
+          "The First Heretic"
+        ],
+        "producto": "Combat Patrol: Chaos Space Marines (~135 €)",
+        "videojuegos": [
+          "Space Marine 2",
+          "Battlesector"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Base oscura con bordes oxidados e iconos del Caos",
+          "primer_modelo": "Legionarios del Caos"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "death-guard",
+      "nombre": "Death Guard",
+      "lema": "La plaga es paciente",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "La Séptima Legión siguió a Mortarion en su traición y se entregó a Nurgle para sobrevivir. Ahora marchan hinchados de plaga, sin dolor ni miedo, sembrando enfermedades.",
+      "estilo_juego": "El ejército más duro a corta distancia: ignora daño y gana por desgaste.",
+      "tono": [
+        "sombrío",
+        "podrido"
+      ],
+      "tags_quiz": [
+        "40k",
+        "aguante",
+        "caos",
+        "horda",
+        "plaga",
+        "podrido",
+        "principiante",
+        "sombrio",
+        "unico-death-guard"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#8a9a5b",
+        "accent2": "#4a5e3a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#8a9a5b)"
+      },
+      "relacionadas": [
+        "chaos-space-marines",
+        "chaos-daemons"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Mortarion: The Pale King"
+        ],
+        "producto": "Combat Patrol: Death Guard (~135 €)",
+        "videojuegos": [
+          "Space Marine 2",
+          "Chaos Gate"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Verde pálido con lavatura marrón y moho",
+          "primer_modelo": "Escuadra de Plague Marines"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 155,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "thousand-sons",
+      "nombre": "Thousand Sons",
+      "lema": "El conocimiento es poder; custódialo bien",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "Los Hijos de Magnus buscaban el conocimiento por encima de todo. Tras su caída, encerraron sus almas en armaduras de rubí. Ahora son hechiceros inmortales al servicio de Tzeentch.",
+      "estilo_juego": "Magia y disparo psíquico: hechizos que doblan la partida.",
+      "tono": [
+        "místico",
+        "majestuoso"
+      ],
+      "tags_quiz": [
+        "40k",
+        "caos",
+        "disparo",
+        "elite",
+        "magia",
+        "majestuoso",
+        "medio",
+        "mistico",
+        "rubi",
+        "unico-thousand-sons"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#2f5fae",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#2f5fae)"
+      },
+      "relacionadas": [
+        "chaos-space-marines",
+        "chaos-daemons"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "A Thousand Sons"
+        ],
+        "producto": "Combat Patrol: Thousand Sons (~135 €)",
+        "videojuegos": [
+          "Chaos Gate",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Azul profundo con dorado en bordes y rubíes",
+          "primer_modelo": "Rubric Marines"
+        },
+        "presupuesto": {
+          "min": 50,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "world-eaters",
+      "nombre": "World Eaters",
+      "lema": "Sangre para el Dios de la Sangre",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "Los Devoradores de Mundos de Angron nunca quisieron ser nada más que furia. Los Clavos del Carnicero les niegan cualquier emoción que no sea la ira.",
+      "estilo_juego": "Carga frontal constante: el ejército más fácil de entender.",
+      "tono": [
+        "salvaje",
+        "violento"
+      ],
+      "tags_quiz": [
+        "40k",
+        "caos",
+        "furia",
+        "horda",
+        "melee",
+        "principiante",
+        "salvaje",
+        "unico-world-eaters",
+        "violento"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#d0422f",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#d0422f)"
+      },
+      "relacionadas": [
+        "chaos-space-marines",
+        "chaos-daemons"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Betrayer"
+        ],
+        "producto": "Combat Patrol: World Eaters (~135 €)",
+        "videojuegos": [
+          "Space Marine 2",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Rojo sangre con latón y cráneos",
+          "primer_modelo": "Escuadra de Khorne Berzerkers"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "emperors-children",
+      "nombre": "Emperor's Children",
+      "lema": "La perfección exige sacrificio; el tuyo",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "La Tercera Legión buscaba la perfección en todo. Esa búsqueda los llevó a Slaanesh. Hoy son los Hijos del Ruido: guerreros que convierten la batalla en un concierto de gritos.",
+      "estilo_juego": "Velocidad y duelo: unidades rápidas que buscan el combate perfecto.",
+      "tono": [
+        "excesivo",
+        "estético"
+      ],
+      "tags_quiz": [
+        "40k",
+        "caos",
+        "elite",
+        "estetico",
+        "excesivo",
+        "exceso",
+        "medio",
+        "melee",
+        "rapido",
+        "unico-emperors-children"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#b565c7",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#b565c7)"
+      },
+      "relacionadas": [
+        "chaos-space-marines",
+        "chaos-daemons"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Fulgrim"
+        ],
+        "producto": "Combat Patrol: Emperor's Children (~135 €)",
+        "videojuegos": [
+          "Space Marine 2",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Púrpura y rosa con dorado",
+          "primer_modelo": "Noise Marines"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chaos-daemons",
+      "nombre": "Chaos Daemons",
+      "lema": "Los Dioses Oscuros siempre cobran",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "Cuando la Disformidad se derrama sobre la realidad, llegan ellos: legiones de demonios de los cuatro dioses. Solo necesitan una grieta por la que entrar y un mundo que devorar.",
+      "estilo_juego": "Hordas temáticas por dios: cada una juega distinto.",
+      "tono": [
+        "horror",
+        "fantástico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "caos",
+        "fantastico",
+        "horda",
+        "horror",
+        "inmaterial",
+        "magia",
+        "medio",
+        "melee",
+        "unico-chaos-daemons"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#c04a4a",
+        "accent2": "#4a1f5e",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#c04a4a)"
+      },
+      "relacionadas": [
+        "chaos-space-marines",
+        "death-guard",
+        "thousand-sons",
+        "world-eaters",
+        "emperors-children"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de los Dioses Oscuros"
+        ],
+        "producto": "Combat Patrol: Daemons (~135 €)",
+        "videojuegos": [
+          "Chaos Gate",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Elige un dios y su paleta",
+          "primer_modelo": "Bloodletters"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "chaos-knights",
+      "nombre": "Chaos Knights",
+      "lema": "Nuestros juramentos murieron; nuestro hambre, no",
+      "universo": "40k",
+      "grupo": "Caos",
+      "lore": "Donde una Casa jurada al Imperio se rompe, nace una Casa Traidora. Tronos de guerra corrompidos por pactos oscuros, pilotados por linajes que cambiaron el honor por poder.",
+      "estilo_juego": "Igual que los Caballeros Imperiales pero con marcas del Caos.",
+      "tono": [
+        "corrupto",
+        "feudal"
+      ],
+      "tags_quiz": [
+        "40k",
+        "aguante",
+        "avanzado",
+        "caos",
+        "corrupto",
+        "elite",
+        "feudal",
+        "premium",
+        "unico-chaos-knights"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#7d3b3b",
+        "accent2": "#2b2b2b",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#7d3b3b)"
+      },
+      "relacionadas": [
+        "imperial-knights",
+        "chaos-space-marines"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Relatos de Casas Traidoras"
+        ],
+        "producto": "Caja de 1 Caballero del Caos (~45-55 €)",
+        "videojuegos": [
+          "Battlesector"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Metal oscuro con óxidos e iconos caóticos",
+          "primer_modelo": "Caballero Despojo"
+        },
+        "presupuesto": {
+          "min": 50,
+          "max": 170,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "orkos",
+      "nombre": "Orkos",
+      "lema": "¡WAAAGH!",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Los orkos no necesitan motivo para luchar: pelear es el motivo. Son una marea verde de músculo, chatarra y fe en sí misma. Cuanto más ganan, más crecen... literalmente.",
+      "estilo_juego": "Horda barata y resistente: muchísimas minis y cuerpo a cuerpo caótico.",
+      "tono": [
+        "salvaje",
+        "humorístico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "chatarra",
+        "economico",
+        "horda",
+        "humor",
+        "humoristico",
+        "melee",
+        "principiante",
+        "salvaje",
+        "unico-orkos",
+        "xenos"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#5f8a3d",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#5f8a3d)"
+      },
+      "relacionadas": [
+        "tiranidos",
+        "astra-militarum",
+        "genestealer-cults"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Warboss"
+        ],
+        "producto": "Combat Patrol: Orks (~135 €)",
+        "videojuegos": [
+          "Shootas Blood & Teef!",
+          "Dawn of War",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Verde piel con lavatura marrón y ropa roja",
+          "primer_modelo": "Escuadra de Boyz"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "aeldari",
+      "nombre": "Aeldari (Craftworlds)",
+      "lema": "Caminamos el filo entre la ruina y la esperanza",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Una especie antigua que gobernó la galaxia y casi se exterminó por aburrimiento. Hoy son refugiados en Mundos Astronave, siguiendo el Camino para no caer en los excesos.",
+      "estilo_juego": "Movimiento y precisión: ejércitos rápidos y frágiles.",
+      "tono": [
+        "elegante",
+        "trágico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "avanzado",
+        "camino",
+        "disparo",
+        "elegante",
+        "elite",
+        "rapido",
+        "tragico",
+        "unico-aeldari",
+        "xenos"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#7a4bb8",
+        "accent2": "#c8a24a",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#7a4bb8)"
+      },
+      "relacionadas": [
+        "drukhari",
+        "harlequins",
+        "ynnari"
+      ],
+      "subfacciones": [
+        "ulthwe",
+        "iyanden",
+        "biel-tan",
+        "alaitoc",
+        "saim-hann"
+      ],
+      "empezar": {
+        "libros": [
+          "Path of the Warrior"
+        ],
+        "producto": "Combat Patrol: Aeldari (~135 €)",
+        "videojuegos": [
+          "Dawn of War",
+          "Battlesector",
+          "Gladius"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Blanco o gris con el color de tu Mundo Astronave",
+          "primer_modelo": "Guardianes Defensores"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "drukhari",
+      "nombre": "Drukhari",
+      "lema": "El dolor es un arte; sé nuestro lienzo",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Los Oscuros rechazaron el Camino. Desde Commorragh lanzan incursiones para capturar esclavos: su sociedad necesita el sufrimiento ajeno para mantenerse viva.",
+      "estilo_juego": "Velocidad extrema y pegada de primer turno.",
+      "tono": [
+        "oscuro",
+        "elegante"
+      ],
+      "tags_quiz": [
+        "40k",
+        "avanzado",
+        "elegante",
+        "elite",
+        "melee",
+        "oscuridad",
+        "oscuro",
+        "rapido",
+        "unico-drukhari",
+        "xenos"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#4f2f6b",
+        "accent2": "#3ddbb8",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#4f2f6b)"
+      },
+      "relacionadas": [
+        "aeldari",
+        "harlequins",
+        "ynnari"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Path of the Dark Eldar"
+        ],
+        "producto": "Combat Patrol: Drukhari (~135 €)",
+        "videojuegos": [
+          "Battlesector",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Morados fríos con detalles en verde tóxico",
+          "primer_modelo": "Guerreros de Cábala"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 155,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "harlequins",
+      "nombre": "Harlequins",
+      "lema": "La última función siempre es la mejor",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Los Arlequines son la orden más antigua de los Aeldari: guerreros-acróbatas que sirven al Dios que Ríe y custodian los Portales de la Telaraña.",
+      "estilo_juego": "Movimiento imposible: unidades que bailan entre disparos.",
+      "tono": [
+        "teatral",
+        "místico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "acrobata",
+        "avanzado",
+        "elite",
+        "melee",
+        "mistico",
+        "rapido",
+        "teatral",
+        "unico-harlequins",
+        "xenos"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#d9d9d9",
+        "accent2": "#7a4bb8",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#d9d9d9)"
+      },
+      "relacionadas": [
+        "aeldari",
+        "drukhari",
+        "ynnari"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de la Telaraña"
+        ],
+        "producto": "Caja de Troupe (~35-45 €)",
+        "videojuegos": [
+          "Warhammer+"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Rombos en blanco y negro con máscara de color",
+          "primer_modelo": "Troupe de 5"
+        },
+        "presupuesto": {
+          "min": 40,
+          "max": 130,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "ynnari",
+      "nombre": "Ynnari",
+      "lema": "Que despierte el Dios de los Muertos",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Los emisarios de Ynnead, el dios Aeldari que está despertando del reino de los muertos. Reclutan almas de todas las sendas para que su dios nazca.",
+      "estilo_juego": "Mezcla de unidades Aeldari y Drukhari con resurrección.",
+      "tono": [
+        "místico",
+        "fúnebre"
+      ],
+      "tags_quiz": [
+        "40k",
+        "avanzado",
+        "espectral",
+        "funebre",
+        "magia",
+        "mistico",
+        "muerte",
+        "rapido",
+        "unico-ynnari",
+        "xenos"
+      ],
+      "dificultad": "avanzado",
+      "color": {
+        "accent": "#9fb0c8",
+        "accent2": "#4f2f6b",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#9fb0c8)"
+      },
+      "relacionadas": [
+        "aeldari",
+        "drukhari",
+        "harlequins"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Trilogía del Camino (volumen final)"
+        ],
+        "producto": "Cajas de Aeldari y Drukhari",
+        "videojuegos": [
+          "Warhammer+"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Gris hueso con gris azulado y detalles espectrales",
+          "primer_modelo": "Una caja de Aeldari en paleta Ynnari"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "necrones",
+      "nombre": "Necrones",
+      "lema": "Los cuerpos mueren. El metal es eterno",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Los amos originales de la galaxia despertaron de un sueño de sesenta millones de años y encontraron la casa ocupada. Sus cuerpos se reparan solos y sus armas deshacen la materia.",
+      "estilo_juego": "Avance implacable: unidades duras que se regeneran.",
+      "tono": [
+        "imparable",
+        "antiguo"
+      ],
+      "tags_quiz": [
+        "40k",
+        "aguante",
+        "antiguo",
+        "disparo",
+        "imparable",
+        "metal",
+        "principiante",
+        "tecnologico",
+        "unico-necrones",
+        "xenos"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#3ddbb8",
+        "accent2": "#0e6f5c",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#3ddbb8)"
+      },
+      "relacionadas": [
+        "tiranidos",
+        "adeptus-mechanicus",
+        "astra-militarum"
+      ],
+      "subfacciones": [
+        "szarekhan",
+        "nihilakh",
+        "novokh",
+        "mephrit",
+        "sautekh"
+      ],
+      "empezar": {
+        "libros": [
+          "Lords of Silence"
+        ],
+        "producto": "Combat Patrol: Necrons (~135 €)",
+        "videojuegos": [
+          "Mechanicus",
+          "Battlesector",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Metal plateado con lavatura negra y verde energía",
+          "primer_modelo": "5 Guerreros Necrones"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 140,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tau-empire",
+      "nombre": "T'au Empire",
+      "lema": "Por el Bien Supremo",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Una especie joven que descubrió el viaje espacial hace seis mil años y casi se destruye antes de unirse bajo el Bien Supremo. Ofrecen a las demás razas un lugar en su imperio... o su artillería.",
+      "estilo_juego": "Disparo a larga distancia puro: armaduras de crisis y drones.",
+      "tono": [
+        "tecnológico",
+        "optimista"
+      ],
+      "tags_quiz": [
+        "40k",
+        "diplomacia",
+        "disparo",
+        "drones",
+        "optimista",
+        "principiante",
+        "tecnologico",
+        "unico-tau-empire",
+        "xenos"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#3f7fbf",
+        "accent2": "#d9d9d9",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#3f7fbf)"
+      },
+      "relacionadas": [
+        "astra-militarum",
+        "genestealer-cults",
+        "orkos"
+      ],
+      "subfacciones": [
+        "tau-sept",
+        "viorla",
+        "dalyth",
+        "borkan",
+        "farsight-enclaves"
+      ],
+      "empezar": {
+        "libros": [
+          "Farsight: Crisis of Faith"
+        ],
+        "producto": "Combat Patrol: T'au Empire (~135 €)",
+        "videojuegos": [
+          "Dawn of War",
+          "Gladius",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Azul claro con blanco y detalles del septo",
+          "primer_modelo": "Fire Warriors"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 160,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "tiranidos",
+      "nombre": "Tiránidos",
+      "lema": "El hambre no negocia",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "No son un ejército: son un hambre. Vienen de fuera de la galaxia, guiados por una Mente Enjambre que solo busca biomasa. Cada mundo que devoran se convierte en materia prima.",
+      "estilo_juego": "Enjambre: muchas criaturas baratas que saturan.",
+      "tono": [
+        "horror",
+        "biológico"
+      ],
+      "tags_quiz": [
+        "40k",
+        "biologico",
+        "biomasa",
+        "horda",
+        "horror",
+        "melee",
+        "principiante",
+        "unico-tiranidos",
+        "xenos"
+      ],
+      "dificultad": "principiante",
+      "color": {
+        "accent": "#8e44ad",
+        "accent2": "#5e2a80",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#8e44ad)"
+      },
+      "relacionadas": [
+        "genestealer-cults",
+        "orkos",
+        "necrones"
+      ],
+      "subfacciones": [
+        "leviathan",
+        "behemoth",
+        "kraken"
+      ],
+      "empezar": {
+        "libros": [
+          "The Devastation of Baal"
+        ],
+        "producto": "Combat Patrol: Tyranids (~135 €)",
+        "videojuegos": [
+          "Battlesector",
+          "Space Marine 2"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Caparazón morado o rojo con quitina hueso",
+          "primer_modelo": "Escuadra de Guerreros Tiránidos"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 170,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "genestealer-cults",
+      "nombre": "Genestealer Cults",
+      "lema": "La estrella hambrienta se acerca",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Primero llega el abrazo: un beso psíquico que convierte la lealtad en fe. Durante generaciones el culto crece bajo las minas hasta que se alza en revolución.",
+      "estilo_juego": "Emboscada y ocultación: unidades que salen de reservas.",
+      "tono": [
+        "conspirativo",
+        "horror"
+      ],
+      "tags_quiz": [
+        "40k",
+        "aguante",
+        "conspirativo",
+        "horda",
+        "horror",
+        "infiltracion",
+        "medio",
+        "tramas",
+        "unico-genestealer-cults",
+        "xenos"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#8a5aa0",
+        "accent2": "#4a3c28",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#8a5aa0)"
+      },
+      "relacionadas": [
+        "tiranidos",
+        "astra-militarum",
+        "deathwatch"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Antologías de cultos"
+        ],
+        "producto": "Combat Patrol: Genestealer Cults (~135 €)",
+        "videojuegos": [
+          "Kill Team",
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Ropa de faena con morado en los infectados",
+          "primer_modelo": "Neófitos híbridos"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 145,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    },
+    {
+      "slug": "leagues-of-votann",
+      "nombre": "Leagues of Votann",
+      "lema": "El contrato se cumple",
+      "universo": "40k",
+      "grupo": "Xenos",
+      "lore": "Los Kin: descendientes de colonos humanos perdidos, cuidados durante milenios por mentes-ancestro llamadas Votann. Son mineros, comerciantes y artilleros profesionales.",
+      "estilo_juego": "Disparo duro y sinergias de contrato.",
+      "tono": [
+        "pragmático",
+        "industrial"
+      ],
+      "tags_quiz": [
+        "40k",
+        "aguante",
+        "disparo",
+        "industrial",
+        "kin",
+        "medio",
+        "pragmatico",
+        "tecnologico",
+        "unico-leagues-of-votann",
+        "xenos"
+      ],
+      "dificultad": "medio",
+      "color": {
+        "accent": "#c8862e",
+        "accent2": "#6b7f3e",
+        "gradiente": "linear-gradient(160deg,#0a0a12,#c8862e)"
+      },
+      "relacionadas": [
+        "adeptus-mechanicus",
+        "tau-empire"
+      ],
+      "subfacciones": [],
+      "empezar": {
+        "libros": [
+          "Relatos de los Kin en la Era Indomitus"
+        ],
+        "producto": "Combat Patrol: Leagues of Votann (~135 €)",
+        "videojuegos": [
+          "Tacticus"
+        ],
+        "media": [
+          "Warhammer+"
+        ],
+        "pintura": {
+          "esquema": "Armaduras grises con el color de tu Liga",
+          "primer_modelo": "Einhyr Hearthguard"
+        },
+        "presupuesto": {
+          "min": 45,
+          "max": 150,
+          "moneda": "€",
+          "consejos": [
+            "Consulta precios orientativos"
+          ]
+        }
+      }
+    }
+  ]
+}

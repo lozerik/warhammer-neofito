@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+
+{% block title %}Quiz: ¿Qué facción es la tuya?{% endblock %}
+{% block meta %}{{ meta('¿Qué facción es la tuya?', 'Once preguntas y descubre tu facción de Warhammer con porcentaje de afinidad.', request.path) }}{% endblock %}
+
+{% block content %}
+<section class="section section-narrow">
+  <h1 class="page-title">{{ quiz.titulo }}</h1>
+  <p class="section-sub">{{ quiz.intro }}</p>
+
+  {% if error %}<div class="alert alert-error" role="alert">{{ error }}</div>{% endif %}
+
+  <div class="quiz-progress" aria-hidden="true">
+    <div class="quiz-progress-fill" id="quizProgressFill"></div>
+  </div>
+  <p class="quiz-progress-text" id="quizProgressText" role="status" aria-live="polite"></p>
+
+  <form method="post" action="{{ url_for('quiz.index') }}" class="quiz-form" id="quizForm">
+    {% for q in quiz.preguntas %}
+      <fieldset class="quiz-question" data-qindex="{{ loop.index0 }}">
+        <legend>{{ loop.index }}. {{ q.texto }}</legend>
+        <div class="quiz-options">
+          {% for r in q.respuestas %}
+            <label class="quiz-option">
+              <input type="radio" name="{{ q.id }}" value="{{ loop.index0 }}">
+              <span>{{ r.texto }}</span>
+            </label>
+          {% endfor %}
+        </div>
+      </fieldset>
+    {% endfor %}
+
+    <div class="quiz-nav">
+      <button type="button" class="btn btn-ghost" id="quizPrev">← Atrás</button>
+      <button type="button" class="btn btn-primary" id="quizNext">Siguiente →</button>
+      <button type="submit" class="btn btn-primary btn-lg" id="quizSubmit" hidden>Ver mi facción</button>
+    </div>
+  </form>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/quiz.js') }}" defer></script>
+{% endblock %}

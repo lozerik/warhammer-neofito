@@ -1,0 +1,10 @@
+{# Genera meta tags SEO + Open Graph. Uso: {{ seo.meta('Título', 'Desc', request.path) }} #}
+{% macro meta(title, description, path) %}
+  <meta name="description" content="{{ description }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ request.host_url }}{{ path.lstrip('/') }}">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary">
+{% endmacro %}

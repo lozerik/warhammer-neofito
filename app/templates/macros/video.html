@@ -1,0 +1,24 @@
+{# Componente de video con cascada de candidatos y respaldo cinemático.
+   yt_ids puede ser un ID o varios separados por comas: se prueba el primero que funcione.
+   Ejemplo: {{ video_embed('ID1,ID2', 'Título') }} #}
+{% macro embed(yt_ids, titulo) %}
+  {% if yt_ids %}
+    <div class="video-shell" data-yt="{{ yt_ids }}" data-titulo="{{ titulo }}">
+      <button type="button" class="video-facade" aria-label="Reproducir video: {{ titulo }}">
+        <span class="vf-poster"><span class="vf-play" aria-hidden="true">▶</span><span>{{ titulo }}</span></span>
+      </button>
+      <div class="video-fallback" hidden></div>
+      <p class="video-openlink">
+        <a href="https://www.youtube.com/watch?v={{ yt_ids.split(',')[0] }}" target="_blank" rel="noopener noreferrer">↗ Ver «{{ titulo }}» en YouTube</a>
+      </p>
+    </div>
+  {% else %}
+    <div class="cine-wrap">
+      <canvas class="cine-canvas" data-cine-title="{{ titulo|upper }}" aria-label="Cinemática ambiental: {{ titulo }}"></canvas>
+      <div class="cine-caption">
+        <span>{{ titulo }} — cinemática generada en tu navegador (sin descargas).</span>
+        <span>¿Video oficial? Pega su ID de YouTube en la plantilla.</span>
+      </div>
+    </div>
+  {% endif %}
+{% endmacro %}

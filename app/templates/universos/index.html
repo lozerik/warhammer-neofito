@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% block title %}Universos — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta('Universos de Warhammer', 'Conoce los dos grandes universos.', request.path) }}{% endblock %}
+{% block content %}
+<section class="section">
+  <h1 class="page-title">Los universos</h1>
+  <p class="section-sub">Dos escenarios, dos tonos, un mismo hobby. Elige el que te llame.</p>
+  <div class="grid grid-2">
+    {% for u in universes %}
+      <a href="{{ url_for('universos.detail', slug=u.slug) }}" class="universe-card" style="--accent: {{ u.acento }}">
+        <h2>{{ u.nombre }}</h2>
+        <p class="universe-tagline">{{ u.eslogan }}</p>
+        <p>{{ u.descripcion }}</p>
+        <span class="universe-period">{{ u.periodo }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+<section class="section section-alt">
+  <h2 class="section-title">Otras puertas de entrada</h2>
+  <div class="grid grid-3">
+    {% for g in other_games %}
+      <article class="game-card" style="--accent: {{ g.acento }}">
+        <h3>{{ g.nombre }}</h3>
+        <p class="game-type">{{ g.tipo }}</p>
+        <p>{{ g.descripcion }}</p>
+        <p class="game-for"><strong>Ideal para:</strong> {{ g.para_quien }}</p>
+        <p class="game-diff">Dificultad: {{ g.dificultad }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

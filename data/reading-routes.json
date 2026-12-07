@@ -1,0 +1,86 @@
+{
+  "version": "2026.10",
+  "rutas": [
+    {
+      "id": "primeros-5",
+      "nombre": "Primeros 5 libros para empezar",
+      "universo": "cualquiera",
+      "descripcion": "La ruta mínima para alguien que nunca ha leído nada de Warhammer. Cinco novelas autocontenidas, variadas y que no requieren saber nada antes.",
+      "duracion_estimada": "Unas 10 semanas a ritmo tranquilo",
+      "libros": [
+        "eisenhorn-xenos",
+        "gaunts-ghosts-first-and-only",
+        "ciaphas-cain-for-the-emperor",
+        "soul-wars",
+        "gotrek-and-felix-trollslayer"
+      ]
+    },
+    {
+      "id": "ruta-40k",
+      "nombre": "Ruta 40K: del grimdark al universo completo",
+      "universo": "40k",
+      "descripcion": "Para quien quiere conocer 40K en profundidad: thriller inquisitorial, guerra humana, tono ligero, ciencia ficción dura y cierre con los grandes protagonistas.",
+      "duracion_estimada": "Unas 20 semanas",
+      "libros": [
+        "eisenhorn-xenos",
+        "eisenhorn-malleus",
+        "gaunts-ghosts-first-and-only",
+        "ciaphas-cain-for-the-emperor",
+        "cawl-the-great-work",
+        "the-devastation-of-baal",
+        "lords-of-silence",
+        "path-of-the-warrior",
+        "eisenhorn-hereticus"
+      ]
+    },
+    {
+      "id": "ruta-aos",
+      "nombre": "Ruta Age of Sigmar: de los reinos a la Skaventide",
+      "universo": "aos",
+      "descripcion": "Para quien quiere entrar en Age of Sigmar desde cero. Empieza por la novela oficial de entrada y amplía a las facciones principales.",
+      "duracion_estimada": "Unas 12 semanas",
+      "libros": [
+        "soul-wars",
+        "realmsgate-anthology",
+        "mortal-gods",
+        "the-realmgate-wars",
+        "realmslayer",
+        "gotrek-and-felix-trollslayer"
+      ]
+    },
+    {
+      "id": "ruta-caos",
+      "nombre": "Ruta Caos: de la caída a los Dioses Oscuros",
+      "universo": "heresy",
+      "descripcion": "Para quien quiere entender el Caos por dentro: las caídas de las Legiones Traidoras y cómo los Dioses Oscuros reclutan almas.",
+      "duracion_estimada": "Unas 10 semanas",
+      "libros": [
+        "the-first-heretic",
+        "fulgrim",
+        "a-thousand-sons",
+        "betrayer",
+        "lords-of-silence"
+      ]
+    },
+    {
+      "id": "herejia-de-horus",
+      "nombre": "Orden de lectura de la Herejía de Horus",
+      "universo": "heresy",
+      "descripcion": "La ruta canónica para recorrer la saga completa: desde la Gran Cruzada hasta el Sitio de Terra. Incluye los tomos esenciales en orden narrativo oficial.",
+      "duracion_estimada": "Entre 1 y 2 años, según ritmo",
+      "libros": [
+        "horus-rising",
+        "false-gods",
+        "galaxy-in-flames",
+        "fulgrim",
+        "a-thousand-sons",
+        "the-first-heretic",
+        "know-no-fear",
+        "tales-of-heresy",
+        "betrayer",
+        "master-of-mankind",
+        "the-solar-war"
+      ]
+    }
+  ]
+}

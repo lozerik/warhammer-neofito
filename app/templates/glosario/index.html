@@ -1,0 +1,71 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+
+{% block title %}Glosario — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta('Glosario de Warhammer', 'Más de 80 términos del universo Warhammer con definiciones breves.', request.path) }}{% endblock %}
+
+{% block content %}
+<section class="section">
+  <h1 class="page-title">Glosario</h1>
+  <p class="section-sub">Más de {{ total }} términos del universo Warhammer. Filtra por letra, universo o categoría, o busca directamente.</p>
+
+  <div class="filters-layout">
+    <aside class="filters-sidebar">
+      <form class="glossary-filters" method="get" action="{{ url_for('glosario.index') }}">
+        <div class="search-wrap">
+          <input type="search" name="q" placeholder="Buscar término…" value="{{ filtros_activos.q or '' }}" aria-label="Buscar en el glosario">
+        </div>
+
+        <fieldset class="facet">
+          <legend>Universo</legend>
+          <label class="facet-option"><input type="radio" name="universo" value="" {% if not filtros_activos.universo %}checked{% endif %}> Todos</label>
+          {% for u in universos %}
+            <label class="facet-option"><input type="radio" name="universo" value="{{ u }}" {% if filtros_activos.universo == u %}checked{% endif %}> {{ u|upper }}</label>
+          {% endfor %}
+        </fieldset>
+
+        <fieldset class="facet">
+          <legend>Categoría</legend>
+          <label class="facet-option"><input type="radio" name="categoria" value="" {% if not filtros_activos.categoria %}checked{% endif %}> Todas</label>
+          {% for c in categorias %}
+            <label class="facet-option"><input type="radio" name="categoria" value="{{ c }}" {% if filtros_activos.categoria == c %}checked{% endif %}> {{ c|capitalize }}</label>
+          {% endfor %}
+        </fieldset>
+
+        <button type="submit" class="btn btn-ghost btn-block">Aplicar</button>
+        <a href="{{ url_for('glosario.index') }}" class="btn btn-ghost btn-block">Limpiar</a>
+      </form>
+    </aside>
+
+    <div class="filters-main">
+      <div class="glossary-alpha" role="navigation" aria-label="Índice alfabético">
+        <a href="{{ url_for('glosario.index') }}{% if filtros_activos.universo %}?universo={{ filtros_activos.universo }}{% endif %}"
+           class="alpha-letter {{ 'is-active' if not filtros_activos.letra }}">Todas</a>
+        {% for l in letras %}
+          <a href="{{ url_for('glosario.index', letra=l, universo=filtros_activos.universo or '', categoria=filtros_activos.categoria or '', q=filtros_activos.q or '') }}"
+             class="alpha-letter {{ 'is-active' if filtros_activos.letra == l }}">{{ l }}</a>
+        {% endfor %}
+      </div>
+
+      <p class="filter-count" role="status" aria-live="polite">{{ terminos|length }} términos mostrados</p>
+
+      <dl class="glossary-list">
+        {% for t in terminos %}
+          <div class="glossary-term-block">
+            <dt>
+              <a href="{{ url_for('glosario.detail', slug=t.slug) }}">{{ t.termino }}</a>
+              <span class="term-badges">
+                {% for u in t.universos %}<span class="badge badge--{{ u }}">{{ u|upper }}</span>{% endfor %}
+                {% if t.categoria %}<span class="badge badge--cat">{{ t.categoria }}</span>{% endif %}
+              </span>
+            </dt>
+            <dd>{{ t.definicion }}</dd>
+          </div>
+        {% else %}
+          <p class="empty-state">No hay términos que coincidan con los filtros.</p>
+        {% endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+{% endblock %}

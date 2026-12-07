@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% block title %}Contacto — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta('Contacto', 'Envíanos sugerencias o errores.', request.path) }}{% endblock %}
+{% block content %}
+<section class="section section-narrow">
+  <h1 class="page-title">Contacto y sugerencias</h1>
+  {% if enviado %}
+    <div class="alert alert-success" role="status">Gracias por tu mensaje. Lo leeremos tan pronto como podamos.</div>
+  {% else %}
+    <p class="section-sub">¿Ves un error, falta una facción o quieres proponer algo? Escríbenos.</p>
+    <form method="post" action="{{ url_for('core.contact') }}" class="form" novalidate>
+      <div class="form-field"><label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required value="{{ request.form.get('nombre','') }}">
+        {% if errors.nombre %}<p class="form-error">{{ errors.nombre }}</p>{% endif %}</div>
+      <div class="form-field"><label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required value="{{ request.form.get('email','') }}">
+        {% if errors.email %}<p class="form-error">{{ errors.email }}</p>{% endif %}</div>
+      <div class="form-field"><label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" required>{{ request.form.get('mensaje','') }}</textarea>
+        {% if errors.mensaje %}<p class="form-error">{{ errors.mensaje }}</p>{% endif %}</div>
+      <div class="hp-field" aria-hidden="true"><label for="website">No rellenar</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+    </form>
+  {% endif %}
+</section>
+{% endblock %}

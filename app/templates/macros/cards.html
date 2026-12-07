@@ -1,0 +1,46 @@
+{# Tarjetas reutilizables: facción (flip) y libro. #}
+{% from 'macros/ui.html' import difficulty, universe_badge, fav_button, compare_button, reading_button %}
+
+{% macro faction_card(fac) %}
+  <article class="card-flip" data-faction="{{ fac.slug }}"
+           style="--accent: {{ fac.color.accent if fac.color else '#c8a24a' }}">
+    <div class="card-flip-inner">
+      <div class="card-face card-front">
+        <div class="card-banner" aria-hidden="true"></div>
+        <h3 class="card-title">{{ fac.nombre }}</h3>
+        <p class="card-motto">{{ fac.lema }}</p>
+        <div class="card-meta">
+          {{ universe_badge(fac.universo) }}
+          {{ difficulty(fac.dificultad) }}
+        </div>
+        <p class="card-hint" aria-hidden="true">Pasa el cursor para ver más</p>
+      </div>
+      <div class="card-face card-back">
+        <p class="card-lore">{{ fac.lore[:220] }}{% if fac.lore|length > 220 %}…{% endif %}</p>
+        <div class="card-actions">
+          <a href="{{ url_for('facciones.detail', slug=fac.slug) }}" class="btn btn-primary">Ver ficha</a>
+          {{ fav_button(fac.slug) }}
+          {{ compare_button(fac.slug) }}
+        </div>
+      </div>
+    </div>
+  </article>
+{% endmacro %}
+
+{% macro book_card(book) %}
+  <article class="book-card" data-book="{{ book.slug }}">
+    <div class="book-cover" aria-hidden="true">
+      <span class="book-cover-initial">{{ book.titulo[0] }}</span>
+    </div>
+    <div class="book-body">
+      <h3 class="book-title">{{ book.titulo }}</h3>
+      <p class="book-author">{{ book.autor }}</p>
+      <p class="book-saga">{{ book.saga }}</p>
+      <div class="card-meta">{{ universe_badge(book.universo) }}</div>
+      <div class="card-actions">
+        <a href="{{ url_for('libros.detail', slug=book.slug) }}" class="btn btn-ghost">Detalles</a>
+        {{ reading_button(book.slug) }}
+      </div>
+    </div>
+  </article>
+{% endmacro %}

@@ -1,0 +1,42 @@
+
+:root{
+  --bg-0:#0c0c10;--bg-1:#14141a;--bg-2:#1a1a22;--bg-3:#22222c;
+  --border:#2d2d38;--border-strong:#3d3d4a;
+  --fg-0:#f4f1e8;--fg-1:#d4cfbe;--fg-2:#9a947e;--fg-muted:#6f6b5a;
+  --gold:#c8a24a;--gold-dim:#8c6d2a;--red:#b33b3b;
+  --accent:var(--gold);--accent-2:var(--gold-dim);
+  --font-display:'Cinzel','Times New Roman',serif;
+  --font-body:'Inter',system-ui,sans-serif;
+  --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.5rem;
+  --space-6:2rem;--space-7:3rem;--space-8:4rem;--space-9:6rem;
+  --radius-s:4px;--radius-m:8px;--radius-l:14px;
+  --shadow-2:0 4px 12px rgba(0,0,0,.5);--shadow-3:0 12px 40px rgba(0,0,0,.65);
+  --t-fast:120ms ease;--t-med:240ms ease;--t-slow:480ms ease;
+  --container:1200px;--header-h:64px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg-0);color:var(--fg-0);font-family:var(--font-body);
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh}
+img,svg{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+input,select,textarea{font:inherit}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--fg-0);text-decoration:underline}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;letter-spacing:.02em;
+  line-height:1.25;color:var(--fg-0);margin:0 0 var(--space-4)}
+h1{font-size:clamp(1.75rem,4vw,2.75rem)}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{margin:0 0 var(--space-4);color:var(--fg-1)}
+strong{color:var(--fg-0)}
+ul,ol{padding-left:1.25rem;color:var(--fg-1)}
+li{margin-bottom:var(--space-2)}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;padding:.75rem 1rem;
+  background:var(--gold);color:var(--bg-0);font-weight:600}
+.skip-link:focus{left:var(--space-3);top:var(--space-3);outline:3px solid var(--fg-0)}
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{
+  outline:2px solid var(--gold);outline-offset:3px;border-radius:var(--radius-s)}
+.hp-field{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);border:0}

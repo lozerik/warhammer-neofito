@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/cards.html' import faction_card %}
+{% block title %}{{ universe.nombre }} — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta(universe.nombre, universe.descripcion, request.path) }}{% endblock %}
+{% block content %}
+<section class="section" style="--accent: {{ universe.acento }}">
+  <h1 class="page-title">{{ universe.nombre }}</h1>
+  <p class="universe-tagline">{{ universe.eslogan }}</p>
+  <p class="section-sub">{{ universe.descripcion }}</p>
+  <p class="universe-period">Ambientación: {{ universe.periodo }}</p>
+  <ul class="concept-list">{% for c in universe.conceptos_clave %}<li>{{ c }}</li>{% endfor %}</ul>
+</section>
+<section class="section section-alt">
+  <h2 class="section-title">Facciones de {{ universe.alias }}</h2>
+  <div class="grid grid-cards">{% for fac in factions %}{{ faction_card(fac) }}{% endfor %}</div>
+</section>
+{% endblock %}

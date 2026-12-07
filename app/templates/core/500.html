@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}500 — Fallo del Trono Dorado{% endblock %}
+{% block content %}
+<section class="section section-narrow error-page">
+  <p class="error-code">500</p>
+  <h1 class="page-title">Fallo del Trono Dorado</h1>
+  <p class="section-sub">Algo se ha roto en el Astronomicón. Inténtalo de nuevo en unos instantes.</p>
+  <div class="hero-cta"><a href="{{ url_for('core.home') }}" class="btn btn-primary">Volver al inicio</a></div>
+</section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/cards.html' import book_card %}
+{% block title %}{{ route.nombre }} — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta(route.nombre, route.descripcion, request.path) }}{% endblock %}
+{% block content %}
+<section class="section section-narrow">
+  <h1 class="page-title">{{ route.nombre }}</h1>
+  <p class="section-sub">{{ route.descripcion }}</p>
+  <p class="route-meta">Duración estimada: {{ route.duracion_estimada }}</p>
+  <ol class="route-list">
+    {% for book in books %}<li class="route-item"><span class="route-order">{{ loop.index }}</span>{{ book_card(book) }}</li>{% endfor %}
+  </ol>
+</section>
+{% endblock %}

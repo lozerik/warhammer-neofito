@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% from 'macros/ui.html' import difficulty, universe_badge %}
+
+{% block title %}Tu facción: {{ result.primary.nombre if result.primary else '—' }}{% endblock %}
+
+{% block content %}
+<section class="section section-narrow">
+  <h1 class="page-title">Tu facción es…</h1>
+
+  {% if result.primary %}
+    <article class="result-card" style="--accent: {{ result.primary.color.accent }}">
+      <h2 class="result-name">{{ result.primary.nombre }}</h2>
+      <p class="result-motto">{{ result.primary.lema }}</p>
+      <div class="card-meta">
+        {{ universe_badge(result.primary.universo) }}
+        {{ difficulty(result.primary.dificultad) }}
+        <span class="badge badge--level">Afinidad {{ result.primary.afinidad }}%</span>
+      </div>
+      <div class="card-actions">
+        <a href="{{ url_for('facciones.detail', slug=result.primary.slug) }}" class="btn btn-primary">Ver ficha completa</a>
+        <a href="{{ url_for('facciones.detail', slug=result.primary.slug) }}#como-empezar" class="btn btn-ghost">Cómo empezar</a>
+        <button class="btn btn-ghost" id="shareResult">Compartir resultado</button>
+      </div>
+    </article>
+  {% else %}
+    <p>No hemos podido calcular un resultado. Prueba de nuevo.</p>
+  {% endif %}
+
+  {% if result.ranking|length > 1 %}
+    <h2 class="section-title">Alternativas según tu afinidad</h2>
+    {% for alt in result.ranking[1:] %}
+      <article class="result-card result-card--alt" style="--accent: {{ alt.color.accent }}">
+        <h3 class="result-name">{{ alt.nombre }}</h3>
+        <p class="result-motto">{{ alt.lema }}</p>
+        <div class="card-meta">
+          {{ universe_badge(alt.universo) }}
+          <span class="badge badge--level">Afinidad {{ alt.afinidad }}%</span>
+        </div>
+        <div class="card-actions">
+          <a href="{{ url_for('facciones.detail', slug=alt.slug) }}" class="btn btn-ghost">Ver ficha</a>
+          <a href="{{ url_for('facciones.detail', slug=alt.slug) }}#como-empezar" class="btn btn-ghost">Cómo empezar</a>
+        </div>
+      </article>
+    {% endfor %}
+  {% endif %}
+
+  <div class="card-actions">
+    <a href="{{ url_for('quiz.index') }}" class="btn btn-ghost">Repetir el quiz</a>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/quiz.js') }}" defer></script>
+{% endblock %}

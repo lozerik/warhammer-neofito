@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/cards.html' import book_card %}
+
+{% block title %}Biblioteca — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta('Biblioteca de libros de Warhammer', 'Explora y filtra los mejores libros de Warhammer por universo, facción, saga y nivel.', request.path) }}{% endblock %}
+
+{% block content %}
+<section class="section">
+  <h1 class="page-title">Biblioteca</h1>
+  <p class="section-sub">Novelas y sagas recomendadas con búsqueda facetada.</p>
+
+<script type="application/json" id="filterMeta">{{ filter_meta | tojson }}</script>
+
+  <div class="filters-layout">
+    <aside class="filters-sidebar" id="filtersSidebar" aria-label="Filtros de libros">
+      <button class="filters-toggle btn btn-ghost" id="filtersToggle" aria-expanded="false" aria-controls="facetsContainer">Filtros</button>
+      <div class="facets" id="facetsContainer"></div>
+      <button type="button" class="btn btn-ghost btn-block" id="filterClear">Limpiar todo</button>
+    </aside>
+
+    <div class="filters-main">
+      <div class="filters-toolbar">
+        <div class="search-wrap">
+          <input type="search" id="filterQ" placeholder="Buscar título, autor o sinopsis…" aria-label="Buscar libros"
+                 value="{{ filtros_activos.q or '' }}">
+        </div>
+        <label class="sort-wrap">Ordenar
+          <select id="sortSelect" aria-label="Ordenar resultados">
+            <option value="">Relevancia</option>
+            <option value="nombre">Título A–Z</option>
+            <option value="autor">Autor A–Z</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="filter-count" id="filterCount" role="status" aria-live="polite"></p>
+      <div class="active-chips" id="activeChips"></div>
+
+      <div class="reading-progress" id="readingProgress" hidden>
+        <span class="reading-progress-label">Tu lista de lectura</span>
+        <div class="progress-bar"><span class="progress-fill" id="readingFill"></span></div>
+        <span class="reading-progress-count" id="readingCount">0 / 0</span>
+      </div>
+
+      <div class="grid grid-cards" id="bookGrid">
+        {% for book in books %}{{ book_card(book) }}{% else %}<p class="empty-state">No hay libros que coincidan.</p>{% endfor %}
+      </div>
+      <button type="button" class="btn btn-ghost btn-block" id="loadMore" hidden>Mostrar más</button>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <h2 class="section-title">Rutas de lectura recomendadas</h2>
+  <div class="grid grid-3">
+    {% for r in rutas %}
+      <a href="{{ url_for('libros.route_detail', rid=r.id) }}" class="route-card">
+        <h3>{{ r.nombre }}</h3><p>{{ r.descripcion }}</p>
+        <span class="route-count">{{ r.libros|length }} libros</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/filters.js') }}" defer></script>
+{% endblock %}

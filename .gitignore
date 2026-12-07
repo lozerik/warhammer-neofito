@@ -1,0 +1,18 @@
+# Entorno y secretos
+.venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Datos locales (SQLite con los mensajes de contacto)
+instance/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

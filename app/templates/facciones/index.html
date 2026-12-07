@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% from 'macros/seo.html' import meta %}
+{% from 'macros/cards.html' import faction_card %}
+
+{% block title %}Facciones — Guía del Neófito{% endblock %}
+{% block meta %}{{ meta('Todas las facciones de Warhammer', 'Explora, busca, filtra y compara todas las facciones de Warhammer 40,000 y Age of Sigmar.', request.path) }}{% endblock %}
+
+{% block content %}
+<section class="section">
+  <h1 class="page-title">Todas las facciones</h1>
+  <p class="section-sub">{{ stats.matrices }} facciones jugables y {{ stats.total }} entradas en total.</p>
+
+  <script type="application/json" id="filterMeta">{{ {
+    "grupoLabels": {"orden":"Orden","caos":"Caos","xenos":"Xenos","muerte":"Muerte","destruccion":"Destrucción"},
+    "estiloLabels": {"melee":"Cuerpo a cuerpo","disparo":"Disparo","aguante":"Aguante","magia":"Magia","horda":"Horda","elite":"Élite","rapido":"Rápido","tramas":"Tramas y emboscadas"}
+  } | tojson }}</script>
+
+  <div class="filters-layout">
+    <aside class="filters-sidebar" id="filtersSidebar" aria-label="Filtros de facciones">
+      <button class="filters-toggle btn btn-ghost" id="filtersToggle" aria-expanded="false" aria-controls="facetsContainer">Filtros</button>
+      <div class="facets" id="facetsContainer"></div>
+      <button type="button" class="btn btn-ghost btn-block" id="filterClear">Limpiar todo</button>
+    </aside>
+
+    <div class="filters-main">
+      <div class="filters-toolbar">
+        <div class="search-wrap">
+          <input type="search" id="filterQ" placeholder="Buscar facción, lema o tono…" aria-label="Buscar facciones"
+                 value="{{ filtros_activos.q or '' }}">
+        </div>
+        <label class="sort-wrap">Ordenar
+          <select id="sortSelect" aria-label="Ordenar resultados">
+            <option value="">Relevancia</option>
+            <option value="nombre">Nombre A–Z</option>
+            <option value="dificultad">Dificultad</option>
+          </select>
+        </label>
+        <div class="view-toggle" role="group" aria-label="Cambiar vista">
+          <button type="button" id="viewGrid" class="view-btn is-active" aria-pressed="true" title="Vista cuadrícula">▦</button>
+          <button type="button" id="viewList" class="view-btn" aria-pressed="false" title="Vista lista">☰</button>
+        </div>
+      </div>
+
+      <p class="filter-count" id="filterCount" role="status" aria-live="polite"></p>
+      <div class="active-chips" id="activeChips"></div>
+
+      <div class="compare-tray" id="compareTray" hidden>
+        <h2 class="compare-title">Comparador</h2>
+        <div class="compare-items" id="compareItems"></div>
+        <div class="compare-actions">
+          <button class="btn btn-primary" id="compareRun">Comparar</button>
+          <button class="btn btn-ghost" id="compareClear">Vaciar</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cards" id="factionGrid">
+        {% for fac in factions %}{{ faction_card(fac) }}{% else %}<p class="empty-state">No hay facciones que coincidan.</p>{% endfor %}
+      </div>
+      <button type="button" class="btn btn-ghost btn-block" id="loadMore" hidden>Mostrar más</button>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/filters.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/compare.js') }}" defer></script>
+{% endblock %}

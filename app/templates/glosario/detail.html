@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ term.termino }} — Glosario — Guía del Neófito{% endblock %}
+
+{% block content %}
+<section class="section section-narrow" style="padding-top:2rem">
+  <p style="margin:0 0 1rem;font-size:.85rem">
+    <a href="{{ url_for('glosario.index') }}" style="color:var(--accent);text-decoration:none">← Glosario</a>
+    <span style="color:var(--fg-2)"> / {{ term.termino }}</span>
+  </p>
+
+  <h1 style="font-family:var(--font-display);color:var(--fg-0);margin-bottom:.5rem">{{ term.termino }}</h1>
+
+  <p style="color:var(--fg-2);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;margin:0 0 1.5rem">
+    {{ term.universos|join(' / ')|upper }}{% if term.categoria %} · {{ term.categoria }}{% endif %}
+  </p>
+
+  <div style="background:var(--bg-1);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:8px;padding:1.25rem;margin:0 0 2rem">
+    <p style="margin:0;font-size:1.05rem;line-height:1.7;color:var(--fg-0)">{{ term.definicion }}</p>
+  </div>
+
+  {% if term.ver_tambien %}
+  <h2 style="font-size:1.1rem;color:var(--fg-0);margin-bottom:.75rem">Ver también</h2>
+  <p style="display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 2rem">
+    {% for slug in term.ver_tambien %}
+      {% if slug in glossary_map %}
+        <a href="{{ url_for('glosario.detail', slug=slug) }}"
+           style="padding:.3rem .7rem;border:1px solid var(--border-strong);border-radius:999px;color:var(--fg-1);font-size:.85rem;text-decoration:none">{{ glossary_map[slug].termino }}</a>
+      {% else %}
+        <span style="padding:.3rem .7rem;border:1px dashed var(--border);border-radius:999px;color:var(--fg-2);font-size:.85rem;opacity:.6">{{ slug.replace('-', ' ') }}</span>
+      {% endif %}
+    {% endfor %}
+  </p>
+  {% endif %}
+
+  <p style="margin-top:2rem">
+    <a href="{{ url_for('glosario.index') }}" style="color:var(--accent);text-decoration:none">← Volver al glosario</a>
+    &nbsp;·&nbsp;
+    <a href="{{ url_for('glosario.index', universo=term.universos[0]) }}" style="color:var(--fg-2);text-decoration:none">Ver términos de {{ term.universos[0]|upper }}</a>
+  </p>
+</section>
+{% endblock %}
