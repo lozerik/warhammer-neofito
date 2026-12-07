@@ -193,6 +193,34 @@ def test_pagina_de_universo_muestra_cifras_y_alias(client):
     assert "facciones jugables" in html
 
 
+def test_pagina_de_universo_muestra_historia_y_fuentes(client):
+    html = client.get("/universos/age-of-sigmar").get_data(as_text=True)
+    assert "La historia en pocas palabras" in html
+    assert "Para saber más" in html
+    assert 'href="https://ageofsigmar.lexicanum.com/wiki/Mortal_Realms"' in html
+
+
+# ---------------------------------------------------------------- lore de facciones
+def test_ficha_muestra_historia_completa_y_fuentes(client):
+    fac = next(f for f in _load("factions.json")["facciones"] if f["slug"] == "death-guard")
+    html = client.get("/facciones/death-guard").get_data(as_text=True)
+    for parrafo in fac["historia"]:
+        assert parrafo.split(",")[0] in html
+    assert "Para saber más" in html
+    assert 'href="https://wh40k.lexicanum.com/wiki/Death_Guard"' in html
+
+
+def test_enlaces_externos_del_lore_no_filtran_el_referer(client):
+    """Todo enlace externo de las fichas abre en otra pestaña con noopener noreferrer."""
+    malos = []
+    for f in _load("factions.json")["facciones"]:
+        html = client.get(f"/facciones/{f['slug']}").get_data(as_text=True)
+        for etiqueta in re.findall(r'<a [^>]*href="https://[^"]+"[^>]*>', html):
+            if 'rel="noopener noreferrer"' not in etiqueta or 'target="_blank"' not in etiqueta:
+                malos.append((f["slug"], etiqueta))
+    assert not malos
+
+
 def test_create_app_crea_las_tablas_en_un_proceso_limpio():
     """En un intérprete nuevo (sin importar app.models antes) deben existir las tablas.
     Los demás tests no lo detectan porque importan los modelos antes de crear la app."""

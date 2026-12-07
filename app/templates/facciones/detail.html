@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% from 'macros/seo.html' import meta %}
-{% from 'macros/ui.html' import difficulty, universe_badge, fav_button, compare_button, faction_link %}
+{% from 'macros/ui.html' import difficulty, universe_badge, fav_button, compare_button, faction_link, fuentes %}
 
 {% block title %}{{ fac.nombre }} — Guía del Neófito{% endblock %}
 {% block meta %}{{ meta(fac.nombre + ' — ' + fac.lema, fac.lore, request.path) }}{% endblock %}
@@ -28,7 +28,13 @@
   <p class="subfaction-note">Subfacción de {{ faction_link(fac.matriz.slug, fac.matriz.nombre) }}. {% if fac.distintivo %}{{ fac.distintivo }}{% endif %}</p>
 {% endif %}
 
-<section class="section"><h2 class="section-title">Historia</h2><p class="faction-lore">{{ fac.lore }}</p></section>
+<section class="section">
+  <h2 class="section-title">Historia</h2>
+  {# El resumen («en pocas palabras») abre la sección; si no hay historia larga, se queda solo. #}
+  <p class="faction-lore{% if fac.historia %} faction-lore--resumen{% endif %}">{{ fac.lore }}</p>
+  {% for parrafo in fac.historia %}<p class="faction-lore">{{ parrafo }}</p>{% endfor %}
+  {{ fuentes(fac.fuentes) }}
+</section>
 
 <section class="section section-alt">
   <h2 class="section-title">Cómo se juega</h2>

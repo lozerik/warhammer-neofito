@@ -7,7 +7,22 @@
       "lema": "Solo en la muerte acaba el deber",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "Los Space Marines son el arma definitiva del Imperio.",
+      "lore": "Supersoldados creados con la genética de los primarcas, los hijos del Emperador. Organizados en Capítulos de unos mil guerreros, son la élite que el Imperio envía donde nadie más puede vencer.",
+      "historia": [
+        "Los Space Marines, o Adeptus Astartes, son humanos transformados en guerreros de más de dos metros. A cada recluta se le implantan órganos creados a partir de la semilla genética de un primarca, uno de los veinte hijos que el Emperador creó para dirigir sus ejércitos. Visten servoarmadura, empuñan el bólter y no conocen el miedo.",
+        "Durante la Gran Cruzada lucharon en veinte Legiones de miles de guerreros. Tras la Herejía de Horus, en la que la mitad de ellas traicionó al Emperador, Roboute Guilliman escribió el Codex Astartes y dividió a las Legiones leales en Capítulos de unos mil marines, para que ningún comandante volviera a acumular tanto poder.",
+        "Hay cientos de Capítulos, cada uno con su mundo natal, sus colores y sus costumbres: Ultramarines, Blood Angels, Space Wolves, Dark Angels, Imperial Fists... Desde la Cruzada Indomitus, los marines Primaris, más grandes y mejorados por el archimagos Belisarius Cawl, refuerzan a todos ellos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Space Marines",
+          "url": "https://wh40k.lexicanum.com/wiki/Space_Marines"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Versatil y agresivo.",
       "tono": [
         "heroico"
@@ -64,6 +79,21 @@
       "parent": "space-marines",
       "lema": "«¡Valor y honor!»",
       "lore": "La XIII Legión de Roboute Guilliman, señores del reino de Ultramar. Su primarca escribió el Codex Astartes, y por eso son el modelo de Capítulo disciplinado que siguen casi todos los demás.",
+      "historia": [
+        "Los Ultramarines son la XIII Legión, hijos de Roboute Guilliman, un primarca que destacaba como estratega y como gobernante. Desde su mundo natal, Macragge, dirige el reino de Ultramar, los «Quinientos Mundos», prósperos y bien organizados.",
+        "Durante la Herejía de Horus sufrieron la traición de los Word Bearers en Calth, pero resistieron. Tras la guerra, Guilliman escribió el Codex Astartes, el manual que define cómo se organizan y combaten casi todos los Capítulos. Muchos Capítulos «sucesores» nacieron de su semilla genética.",
+        "Diez mil años después, Guilliman ha resucitado y gobierna el Imperio como Señor Comandante. Los Ultramarines son el Capítulo más conocido: si buscas Space Marines clásicos de azul y oro, son el punto de partida natural."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ultramarines",
+          "url": "https://wh40k.lexicanum.com/wiki/Ultramarines"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#3d6fd6",
         "accent2": "#c8a24a"
@@ -80,6 +110,21 @@
       "parent": "space-marines",
       "lema": "«¡Por Sanguinius y el Emperador!»",
       "lore": "Hijos del angelical Sanguinius, del desértico mundo de Baal. Nobles y artistas, cargan con una maldición genética: la Sed Roja y la Rabia Negra, que pueden convertirlos en bestias sedientas de sangre.",
+      "historia": [
+        "Los Blood Angels son la IX Legión, hijos de Sanguinius, el primarca alado y el más querido por sus hermanos. Su mundo natal, Baal, es un desierto radiactivo, y sus guerreros son famosos por su nobleza, su arte y su belleza.",
+        "Sanguinius murió defendiendo al Emperador frente a Horus, a bordo de la nave insignia del traidor. Desde entonces sus hijos cargan con dos defectos de su semilla genética: la Sed Roja, un ansia de sangre, y la Rabia Negra, una locura en la que reviven la muerte de su primarca. Los que caen en ella forman la Compañía de la Muerte.",
+        "En la Era Indomitus, Baal resistió a duras penas el ataque de la Flota Enjambre Leviatán, con el veterano señor del Capítulo, Dante, al frente. Son ideales si te gusta el combate cuerpo a cuerpo y las armaduras rojas y doradas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Blood Angels",
+          "url": "https://wh40k.lexicanum.com/wiki/Blood_Angels"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#c22a2a",
         "accent2": "#c8a24a"
@@ -96,6 +141,21 @@
       "parent": "space-marines",
       "lema": "«¡Por Russ y el Padre de Todo!»",
       "lore": "La VI Legión de Leman Russ, guerreros del gélido mundo de Fenris. Se organizan en Grandes Compañías y siguen sus propias tradiciones antes que el Codex Astartes; feroces en combate y leales hasta el final.",
+      "historia": [
+        "Los Space Wolves son la VI Legión, hijos de Leman Russ. Su mundo natal, Fenris, es un planeta helado y salvaje donde solo sobreviven los más duros; los reclutas se eligen entre sus tribus y se transforman con una semilla genética que despierta en ellos un fuerte instinto de lobo.",
+        "Durante la Gran Cruzada fueron los verdugos del Emperador: la Legión a la que se enviaba cuando había que castigar a alguien. En la Herejía de Horus arrasaron Prospero, el mundo de los Thousand Sons, y esa rivalidad dura hasta hoy. Leman Russ desapareció tiempo después, y sus hijos aún esperan su regreso.",
+        "Nunca han aceptado del todo el Codex Astartes: se organizan en Grandes Compañías dirigidas por Señores Lobo, con sacerdotes rúnicos y sacerdotes lobo, y su cultura recuerda a la de los vikingos. Un ejército agresivo y con muchísima personalidad."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Space Wolves",
+          "url": "https://wh40k.lexicanum.com/wiki/Space_Wolves"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#7f9bb3",
         "accent2": "#d4a83a"
@@ -112,7 +172,22 @@
       "lema": "«La tormenta vuelve»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Forjados en Azyr a partir de las almas de héroes mortales caídos, los Stormcast Eternals son la tormenta con la que Sigmar contraataca. Caen del cielo como meteoros, luchan con la fuerza del rayo y, cuando mueren, regresan para ser reforjados. Cada resurrección les cuesta un pedazo de humanidad.",
+      "lore": "Los guerreros inmortales de Sigmar, forjados con las almas de héroes caídos. Bajan del cielo como rayos y, cuando mueren, vuelven a Azyr para ser reforjados... perdiendo algo de sí mismos cada vez.",
+      "historia": [
+        "Durante la Era del Caos, Sigmar se encerró en Azyr, el reino de los Cielos, y emprendió un proyecto colosal: arrebatar las almas de los mejores guerreros mortales en el momento de su muerte y reforjarlas en el Yunque de la Apoteosis. Así nacieron los Stormcast Eternals, más altos y fuertes que cualquier humano y protegidos por armaduras de sigmarita.",
+        "Se organizan en Huestes de Tormenta, como los Hammers of Sigmar o los Hallowed Knights, cada una con sus colores. Cuando un Stormcast muere, su alma vuelve a Azyr convertida en rayo para ser reforjada, pero cada reforja le arrebata recuerdos y humanidad.",
+        "Fueron la punta de lanza de la Era de Sigmar: reconquistaron los Realmgates, los portales entre reinos, y permitieron fundar las Ciudades de Sigmar. Son el ejército clásico para empezar en Age of Sigmar, con miniaturas resistentes y fáciles de pintar."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Stormcast Eternals",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Stormcast_Eternals"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Élite versátil con teletransporte y refuerzos celestiales. La facción más equilibrada del juego.",
       "tono": [
         "heroico",
@@ -176,7 +251,22 @@
       "lema": "«Las murallas aguantan porque nosotros aguantamos»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Las Ciudades de Sigmar son bastiones de humanidad y razón en reinos que los han olvidado. Albergan ejércitos de soldados mortales: infantería, artillería, caballería y la magia de los colegios trabajando juntos.",
+      "lore": "Las grandes ciudades de humanos, aelfos y duardin fundadas en nombre de Sigmar. Sus ejércitos combinan infantería, artillería, caballería y magia para defender la civilización.",
+      "historia": [
+        "Tras reconquistar los Realmgates, los Stormcast protegieron a los colonos que salieron de Azyr para fundar ciudades en las tierras recuperadas, como Hammerhal, a caballo entre Aqshy y Ghyran, o Excelsis, en Ghur. Son lugares mestizos donde conviven humanos, aelfos y duardin (enanos).",
+        "Las ciudades sobreviven gracias a sus ejércitos de mortales: regimientos con armas de pólvora, cañones, tanques de vapor, caballeros y hechiceros. Dentro de las murallas, cazadores de brujas y sacerdotes vigilan que el Caos no se infiltre.",
+        "Su gran empresa son las Cruzadas del Alba (Dawnbringer Crusades): caravanas que parten a fundar nuevas ciudades en tierras salvajes. Es el ejército «humano» de Age of Sigmar y uno de los más variados."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Cities of Sigmar",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Cities_of_Sigmar"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "El ejército 'de regimientos' de AoS: sinergias por ciudad y mucha variedad. Puente natural con The Old World.",
       "tono": [
         "bélico",
@@ -240,7 +330,22 @@
       "lema": "«El bosque recuerda»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Los Sylvaneth son espíritus del bosque nacidos del canto de Alarielle. No protegen un bosque: son el bosque. Sus guerreros de corteza y savia marchan entre árboles que caminan.",
+      "lore": "Espíritus del bosque nacidos de las semillas de la diosa Alarielle. No defienden la naturaleza: son la naturaleza, y su furia despierta cuando alguien amenaza los bosques de los reinos.",
+      "historia": [
+        "Alarielle, la Reina Eterna, es la diosa de la vida y reina en Ghyran, el reino de la Vida. Sus hijos, los sylvaneth, son seres de madera, corteza y espíritu que brotan de las semillas de alma que ella planta. Todos están conectados por la Canción del Espíritu, una red mental que une los bosques.",
+        "Se organizan en Arboledas, cada una con su carácter: unas pacientes, otras vengativas. Durante la Era del Caos sufrieron muchísimo, sobre todo por las plagas de Nurgle, que intentó convertir Ghyran en su jardín.",
+        "En la mesa pueden aparecer desde cualquier bosque del tablero, con dríadas, espíritus y enormes árboles que caminan. Muy agradecidos de pintar si te gustan los tonos naturales."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Sylvaneth",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Sylvaneth"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Control de terreno y movimiento entre bosques. Táctica y distinta.",
       "tono": [
         "místico",
@@ -302,7 +407,22 @@
       "lema": "«La sangre es la oración»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Las Hijas de Khaine son las últimas elfas que mantienen vivo el culto del dios de la muerte. En batalla, son una marea de brujas, asesinas y guerreras que bailan entre la sangre ajena.",
+      "lore": "Un culto de aelfas guerreras que adoran a Khaine, el dios del asesinato. Las dirige Morathi, convertida en diosa, y combaten en una danza sangrienta de cuchillas, serpientes y magia.",
+      "historia": [
+        "Las Hijas de Khaine nacieron de las almas aelfas que los dioses del Orden arrancaron de Slaanesh, el dios que las había devorado en el Mundo que Fue. Morathi reunió a parte de ellas en un culto a Khaine, el dios de la guerra y el asesinato, y levantó una sociedad de templos y guerreras en Ulgu, el reino de las Sombras.",
+        "En realidad, Morathi no adora a Khaine: usa su culto para ganar poder. Su ambición dio fruto en la campaña Broken Realms, cuando se convirtió en diosa con dos formas: Morathi-Khaine, la reina, y la Reina Sombra, una monstruosa gorgona.",
+        "Sus ejércitos combinan Brujas de Khaine, asesinas y melusai, guerreras con cuerpo de serpiente. Son rápidas, agresivas y con un estilo visual muy marcado."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Daughters of Khaine",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Daughters_of_Khaine"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Cuerpo a cuerpo rápido y agresivo con sinergias de sangre: pegan fortísimo y se curan matando.",
       "tono": [
         "oscuro",
@@ -363,7 +483,22 @@
       "lema": "«El mar siempre cobra su deuda»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Los Idoneth viven en las profundidades de los océanos. Sus guerreros cabalgan mareas y bestias marinas, y su magia roba la vida de las almas para alimentar las olas.",
+      "lore": "Aelfos de las profundidades que nacieron con el alma marchita. Emergen del mar envueltos en niebla para robar almas a los pueblos de la superficie y desaparecen antes de que nadie entienda qué ha pasado.",
+      "historia": [
+        "Cuando Teclis intentó crear un nuevo pueblo aelfo con las almas rescatadas de Slaanesh, su primer intento salió mal: aquellos aelfos, los cythai, tenían el alma dañada. Teclis quiso destruirlos, pero escaparon a lo más profundo de los océanos y allí se convirtieron en los Idoneth Deepkin.",
+        "Su gran problema es que muchos de sus hijos nacen sin alma suficiente para sobrevivir. Por eso lanzan incursiones a la superficie, ocultos por una niebla mágica, para capturar almas de otros seres e injertarlas en sus recién nacidos. Los supervivientes apenas recuerdan lo ocurrido.",
+        "Cabalgan anguilas, tiburones y tortugas gigantes, y sus ejércitos se vuelven más peligrosos según la marea mágica. Son uno de los ejércitos más originales de Age of Sigmar."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Idoneth Deepkin",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Idoneth_Deepkin"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Golpe y retirada: unidades que pegan, se van y vuelven cuando menos lo esperas.",
       "tono": [
         "elegante",
@@ -425,7 +560,22 @@
       "lema": "«El oro se gana; la furia se cobra»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Los Fyreslayers son enanos que cambiaron a sus dioses por contratos: venden su furia al mejor postor. Sus cuerpos arden con runas de ur-gold fundidas en la piel.",
+      "lore": "Duardin (enanos) mercenarios que luchan casi desnudos, con runas de ur-oro incrustadas en la piel. Buscan ese oro porque contiene la esencia de su dios caído, Grimnir.",
+      "historia": [
+        "En la Era del Mito, el dios duardin Grimnir luchó contra Vulcatrix, la Madre de las Salamandras, y ambos se destruyeron. Los restos de Grimnir quedaron repartidos por los reinos en forma de ur-oro, un metal que conserva su poder.",
+        "Los Fyreslayers creen que, si reúnen todo el ur-oro, liberarán a su dios. Por eso venden su fuerza como mercenarios a quien les pague en oro, y cumplen sus contratos al pie de la letra. Se incrustan runas de ur-oro en la piel, que les dan una fuerza y una furia sobrenaturales.",
+        "Viven en fortalezas excavadas en volcanes, las magmaholds, y cabalgan magmadroths, reptiles de fuego. En la mesa son guerreros cuerpo a cuerpo duros y directos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Fyreslayers",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Fyreslayers"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Élite dura que mejora al recibir daño: pocas minis que pegan como camiones.",
       "tono": [
         "brutal",
@@ -485,7 +635,22 @@
       "lema": "«Todo tiene un precio; nosotros lo fijamos»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Los Kharadron son enanos del cielo: gremios de comerciantes y corsarios que viven en ciudades flotantes y navegan los cielos en ironclads armados hasta el último cañón.",
+      "lore": "Duardin que viven en ciudades flotantes y surcan los cielos en barcos acorazados. Comerciantes y exploradores, se rigen por el Código, una ley de negocios tan sagrada como una religión.",
+      "historia": [
+        "Durante la Era del Caos, muchos duardin huyeron a las montañas y, cuando estas cayeron, subieron a los cielos. Allí descubrieron el aether-oro, un gas valiosísimo que les permitió construir ciudades flotantes, como Barak-Nar, y barcos que navegan entre las nubes.",
+        "Su sociedad es una mezcla de gremio comercial y armada: todo se rige por el Código Kharadron, que regula contratos, beneficios y deberes. Más que a los dioses, veneran los buenos acuerdos; aunque pertenecen al Orden, nada les impide hacer negocios con quien pague.",
+        "En la mesa despliegan barcos aéreos con cañones y tripulaciones con escafandras y rifles. Uno de los ejércitos con más estilo «steampunk» de Warhammer."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Kharadron Overlords",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Kharadron_Overlords"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Disparo volador: unidades que vuelan, reposicionan y borran objetivos desde el aire.",
       "tono": [
         "steampunk",
@@ -545,7 +710,22 @@
       "lema": "«El Gran Plan se cumple»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Creados por los Antiguos hace eones para poner orden en el mundo, los Seraphon despertaron cuando sus creadores desaparecieron. Ahora siguen el Gran Plan.",
+      "lore": "Hombres-lagarto creados por los Ancestrales, unos seres ya desaparecidos. Guiados por los sabios slann, sus ejércitos de luz estelar caen del cielo para cumplir el Gran Plan contra el Caos.",
+      "historia": [
+        "Los Seraphon son los restos de una civilización del Mundo que Fue, creada por los Ancestrales para mantener el orden. Cuando aquel mundo cayó, los slann, magos con aspecto de sapo y un poder mágico inmenso, escaparon al vacío en grandes templos-nave y llegaron a los Reinos Mortales.",
+        "Muchos seraphon son conjurados: seres hechos de luz estelar y de los recuerdos de los slann, que aparecen en el campo de batalla y se desvanecen al morir. Otros se han asentado en los reinos y se han vuelto de carne y hueso: más salvajes, pero también más resistentes.",
+        "Todos siguen el Gran Plan de los Ancestrales, aunque nadie sabe bien en qué consiste. En la mesa mezclan saurios, eslizones y dinosaurios gigantescos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Seraphon",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Seraphon"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Magia y monstruos: uno de los ejércitos más variados, con invocaciones y bestias colosales.",
       "tono": [
         "primordial",
@@ -605,7 +785,22 @@
       "lema": "«La luz no perdona la sombra»",
       "universo": "aos",
       "grupo": "Orden",
-      "lore": "Los Lumineth son elfos que rozaron la perfección… y la destruyeron en una guerra civil nacida de su propio orgullo. Hoy reconstruyen sus reinos de mármol y luz.",
+      "lore": "Aelfos de Hysh, el reino de la Luz, que buscan la perfección con disciplina y magia. Tras casi destruirse por su propio orgullo, intentan enmendar su error guiados por Teclis y Tyrion.",
+      "historia": [
+        "Los Lumineth son aelfos rescatados del vientre de Slaanesh y renacidos en Hysh, el reino de la Luz, de la mano de los dioses gemelos Teclis y Tyrion. Al principio levantaron una civilización deslumbrante, pero abusaron del aethercuarzo, un cristal mágico que usaban para librarse de las emociones que no les gustaban y potenciar sus dones.",
+        "Ese exceso desembocó en la Spirefall, una catástrofe de guerras civiles y magia descontrolada que hundió su imperio y atrajo la atención del Caos. Después, Tyrion protegió a los supervivientes y Teclis fundó una nueva sociedad basada en la disciplina y en la alianza con los espíritus elementales del reino.",
+        "Sus ejércitos combinan magos poderosos, guerreros muy disciplinados y espíritus de la montaña y del viento. Elegantes y precisos, son ideales si te gustan los elfos clásicos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Lumineth Realm-lords",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Lumineth_Realm-lords"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Disparo de precisión y magia lunar/solar: ejército de calidad donde cada miniatura cuenta.",
       "tono": [
         "luminoso",
@@ -664,7 +859,22 @@
       "lema": "«La nobleza no muere; reina»",
       "universo": "aos",
       "grupo": "Muerte",
-      "lore": "Los Soulblight son la nobleza vampírica de Shyish: casas de muertos que gobiernan reinos de terror y cosechan almas para Nagash… o para sí mismas.",
+      "lore": "Vampiros nobles al frente de ejércitos de esqueletos y zombis. Portadores de la maldición de sangre nacida de Nagash, gobiernan reinos de terror en Shyish y más allá.",
+      "historia": [
+        "Los Soulblight son los vampiros de Age of Sigmar. Su maldición, la Soulblight, nació de los experimentos de Nagash, el dios de la muerte, en el Mundo que Fue. Sus dinastías, como los Vyrkos, los Kastelai o los Avengorii, compiten entre sí por el poder y por el favor de su señor.",
+        "Cada señor vampiro levanta ejércitos de esqueletos, zombis, lobos y bestias no muertas, y gobierna a mortales que viven aterrorizados bajo su «protección». Nagash los necesita para controlar su imperio, aunque muchos sueñan con escapar de su dominio.",
+        "En la mesa reúnen hordas de muertos que no dejan de levantarse y héroes vampiros muy poderosos. Perfectos si te gusta el terror gótico."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Soulblight Gravelords",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Soulblight_Gravelords"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Horda de esqueletos que reviven + héroes vampiro letales: desgaste y presencia.",
       "tono": [
         "gótico",
@@ -727,7 +937,22 @@
       "lema": "«El frío que sientes somos nosotros»",
       "universo": "aos",
       "grupo": "Muerte",
-      "lore": "Los Nighthaunt son los muertos inquietos de la Era del Caos: almas atrapadas entre reinos que regresan como espectros hambrientos. No marchan: flotan y atraviesan muros.",
+      "lore": "Almas castigadas por Nagash a vagar como espectros sin descanso. Atraviesan muros, siembran el pánico y luchan con el frío de la tumba.",
+      "historia": [
+        "Nagash, el dios de la muerte, considera que todas las almas le pertenecen. A las que pecaron, traicionaron o intentaron escapar de él las castiga convirtiéndolas en espectros cuya forma refleja su culpa: verdugos sin cabeza, banshees que gritan o caballeros fantasmales.",
+        "Los Nighthaunt se multiplicaron tras el Necroterremoto, un gran ritual de Nagash que desató una ola de energía de muerte por todos los reinos. Desde entonces, sus procesiones espectrales salen de Shyish para atacar a los vivos, sobre todo en las ciudades de Sigmar.",
+        "En la mesa son rápidos, flotan sobre los obstáculos y son difíciles de herir. Se pintan con tonos verdes o azules fantasmales y son agradecidos para principiantes."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Nighthaunt",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Nighthaunt"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Horda espectral que ignora el disparo débil y se mueve por toda la mesa.",
       "tono": [
         "espectral",
@@ -788,7 +1013,22 @@
       "lema": "«El banquete es un derecho real»",
       "universo": "aos",
       "grupo": "Muerte",
-      "lore": "Las Cortes Caníbales son reinos de locura: mendigos que se creen reyes, cortes que son vertederos y banquetes que mejor no describir.",
+      "lore": "Necrófagos caníbales que viven en una gran ilusión: se creen nobles caballeros de una corte gloriosa, cuando en realidad son monstruos que se dan banquetes de carne humana.",
+      "historia": [
+        "Las Cortes Caníbales nacieron de la locura de Ushoran, un señor vampiro castigado por Nagash. Su demencia se transmite a sus seguidores: los reyes necrófagos (los Abhorrant) y todos sus súbditos ven el mundo como una fantasía caballeresca.",
+        "Donde los demás ven necrófagos harapientos devorando cadáveres, ellos ven un reino espléndido de caballeros, cortesanos y festines. Ese delirio es tan fuerte que mantiene unida a cada corte bajo su rey, convencido de ser un soberano justo que combate el mal.",
+        "En la mesa combinan hordas de necrófagos con monstruos voladores como los terrorgheists y los zombidragones. Un ejército grotesco con mucho humor negro."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Flesh-Eater Courts",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Flesh-Eater_Courts"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Enjambre de ghouls con héroes monstruosos: regeneración, número y golpes sucios.",
       "tono": [
         "grotesco",
@@ -850,7 +1090,22 @@
       "lema": "«El hueso se talla; la orden se cumple»",
       "universo": "aos",
       "grupo": "Muerte",
-      "lore": "Los Bonereapers son el ejército perfecto de Nagash: legiones de hueso tallado, disciplinadas y silenciosas, que cosechan huesos para crear más soldados.",
+      "lore": "El ejército perfecto de Nagash: guerreros construidos con huesos tallados y almas obedientes. Cobran un diezmo de huesos a los pueblos que conquistan y nunca dejan de crecer.",
+      "historia": [
+        "Nagash creó a los Ossiarch Bonereapers para tener soldados que jamás se rebelaran. Sus artesanos, los mortisans, tallan los huesos de los muertos y los ensamblan en guerreros a los que dan vida con almas cuidadosamente seleccionadas. Los dirige Katakros, el Mortarca de la Necrópolis.",
+        "No buscan la masacre por la masacre: ofrecen a sus enemigos un trato. Si entregan un diezmo de huesos, se les permite vivir; si se niegan, el diezmo se cobra por la fuerza, y el precio es mucho mayor.",
+        "En la mesa son disciplinados y muy resistentes, con constructos enormes y caballería de hueso. Su estilo de hueso y metal los distingue de cualquier otro ejército de no muertos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ossiarch Bonereapers",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Ossiarch_Bonereapers"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Élite no-muerta ordenada: unidades duras, sinergias de formaciones y un estilo muy distinto al resto de la Muerte.",
       "tono": [
         "disciplinado",
@@ -910,7 +1165,22 @@
       "lema": "«La sangre es la única oración»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Los Blades of Khorne son la guerra como sacramento: guerreros de bronce y sangre que solo rezan con hachas. Cuanta más sangre, más favor.",
+      "lore": "Los servidores de Khorne, el dios de la sangre y la guerra: guerreros sedientos de sangre y demonios de bronce que viven para matar y ofrecer cráneos al Trono de Cráneos.",
+      "historia": [
+        "Khorne es el dios del Caos de la ira, la guerra y la violencia. Desprecia la magia, que considera cosa de cobardes, y solo pide una cosa a sus seguidores: «¡Sangre para el Dios de la Sangre, cráneos para el Trono de Cráneos!». Cuanta más sangre derraman, más favor reciben.",
+        "Sus ejércitos combinan a los Bloodbound, tribus de guerreros mortales entregados a la matanza, y a los demonios de Khorne, como los desangradores y los colosales Devoradores de Almas. Ninguno conoce la retirada.",
+        "En la mesa es un ejército de cuerpo a cuerpo puro, sencillo de entender y muy agresivo. Ideal si te gusta cargar sin pensarlo demasiado."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Blades of Khorne",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Blades_of_Khorne"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Melé pura y dura: cargas, contraataques y demonios de latón.",
       "tono": [
         "brutal",
@@ -971,7 +1241,22 @@
       "lema": "«El plan tiene planes»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Los Discípulos de Tzeentch son hechiceros, cultistas y horrores cambiantes que sirven al arquitecto del cambio. Nada en sus filas es lo que parece.",
+      "lore": "Hechiceros, cultistas y demonios al servicio de Tzeentch, el dios del cambio, la magia y las conspiraciones. Nada en sus filas es lo que parece.",
+      "historia": [
+        "Tzeentch es el dios del Caos del cambio, la esperanza, la ambición y el engaño. Le encanta tejer planes dentro de planes, y sus seguidores creen que todo, incluso una derrota, forma parte de una estrategia mayor que solo su dios comprende.",
+        "Sus ejércitos reúnen cultos de hechiceros mortales, hombres-bestia con cabeza de ave (los tzaangors) y demonios como los horrores, que se dividen en otros más pequeños al morir, o los Señores de la Transformación, enormes magos alados.",
+        "En la mesa es el ejército de la magia: hechizos, invocaciones y criaturas que aparecen y cambian de forma. Muy colorido, con tonos azules, rosas y dorados."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Disciples of Tzeentch",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Disciples_of_Tzeentch"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Magia abrumadora: más hechizos que ninguna otra facción.",
       "tono": [
         "místico",
@@ -1032,7 +1317,22 @@
       "lema": "«Todo exceso es sagrado»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Los Hedonites buscan la sensación perfecta y dejarían mundos enteros secos para conseguirla. Guerreros esbeltos que convierten la guerra en un festín.",
+      "lore": "Seguidores de Slaanesh, el dios del exceso y del placer. Su dios está encadenado, y sus fieles recorren los reinos buscando sensaciones cada vez más extremas... y la forma de liberarlo.",
+      "historia": [
+        "Slaanesh es el dios del Caos de los placeres, la vanidad y la búsqueda obsesiva de la perfección. En los Reinos Mortales tiene un problema: tras devorar las almas de los aelfos del Mundo que Fue, fue capturado y encadenado por los dioses aelfos, que todavía le arrancan esas almas poco a poco.",
+        "Sin su dios, los Hedonites se dividieron: unos lo buscan para liberarlo, otros intentan ocupar su lugar y otros se dedican a disfrutar del presente. Todos comparten un amor desmedido por el exceso: velocidad, belleza, crueldad y espectáculo.",
+        "En la mesa son rápidos y letales cuerpo a cuerpo, con diablillas, carros y príncipes demonio. Un ejército elegante e inquietante a partes iguales."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Hedonites of Slaanesh",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Hedonites_of_Slaanesh"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Velocidad extrema: unidades que cruzan la mesa en un turno y eligen a quién matan primero.",
       "tono": [
         "excesivo",
@@ -1095,7 +1395,22 @@
       "lema": "«La plaga es un regalo; compártela»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Los Maggotkin son la enfermedad como bendición: hordas de Nurgle que marchan entre nubes de moscas, podredumbre y risas.",
+      "lore": "Los fieles de Nurgle, el dios de la plaga y la decadencia. Ven la enfermedad como un regalo y quieren convertir los reinos, sobre todo Ghyran, en el jardín de su «abuelo».",
+      "historia": [
+        "Nurgle es el dios del Caos de la enfermedad, la podredumbre y, a la vez, del renacer: todo lo que muere da paso a nueva vida. Sus seguidores lo llaman «el Abuelo» y lo adoran con alegría, convencidos de que sus plagas son un regalo para los demás.",
+        "Durante la Era del Caos, Nurgle se obsesionó con Ghyran, el reino de la Vida, y lo invadió para convertirlo en su jardín. Su guerra contra Alarielle y los sylvaneth es una de las más importantes de la historia de los reinos.",
+        "En la mesa son lentos, muy duros y difíciles de matar, con guerreros pútridos, portadores de plaga y Grandes Inmundos. Ideal si te gusta pintar óxido, pus y piel enferma."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Maggotkin of Nurgle",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Maggotkin_of_Nurgle"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "El ejército más resistente de AoS: ignora daño, se cura solo y avanza sin prisa.",
       "tono": [
         "grotesco",
@@ -1155,7 +1470,22 @@
       "lema": "«Juramos antes de la historia; seguimos jurando»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Los Slaves to Darkness son bárbaros y bestias que juraron lealtad a los Dioses Oscuros antes de la historia. Marcados por el Caos, marchan desde los páramos en hordas.",
+      "lore": "Los guerreros mortales que sirven a los Dioses del Caos, desde tribus bárbaras hasta los temibles Caballeros del Caos. Los dirige Archaon, el Elegido Eterno.",
+      "historia": [
+        "Los Slaves to Darkness son mortales que se han entregado al Caos, ya sea a un solo dios o a todo el panteón. Muchos proceden de tribus bárbaras que juraron lealtad a los Dioses Oscuros; otros eran ciudadanos que traicionaron a su gente a cambio de poder.",
+        "Todos sueñan con ascender: los que ganan el favor de los dioses reciben dones y mutaciones, y los más grandes pueden convertirse en príncipes demonio. El que más alto ha llegado es Archaon, el Elegido Eterno, que provocó el fin del Mundo que Fue y hoy dirige los ejércitos del Caos.",
+        "En la mesa son guerreros con armadura pesada y caballería poderosa que pueden consagrarse a un dios o a todos. Muy versátil para quien quiere jugar al Caos con mortales en primera línea."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Slaves to Darkness",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Slaves_to_Darkness"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "El Caos 'clásico': guerreros mortales + demonios + monstruos. Enorme variedad.",
       "tono": [
         "bárbaro",
@@ -1215,7 +1545,22 @@
       "lema": "«Nadie nos ve. (¿Verdad que no?)»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Los Skaven son hombres-rata: cobardes, traicioneros, infinitos en número y convencidos de que nadie los ve. En Skaventide, la marea sale de todas las grietas a la vez.",
+      "lore": "Hombres-rata devotos de la Gran Rata Cornuda. Traicioneros, cobardes e incontables, combinan tecnología inestable de piedra de disformidad, plagas y magia.",
+      "historia": [
+        "Los skaven son hombres-rata que adoran a la Gran Rata Cornuda, una divinidad del Caos que encarna su espíritu y que se ha alzado como uno de los grandes dioses del Caos. Su capital es Blight City, una ciudad laberíntica que parece estar en todas partes y en ninguna.",
+        "Su sociedad se divide en grandes clanes: los Skryre, ingenieros de armas de piedra de disformidad; los Pestilens, monjes de la plaga; los Moulder, criadores de monstruos; los Eshin, asesinos; y los Verminus, guerreros. Se odian entre sí casi tanto como al resto del mundo.",
+        "Con la Skaventide, la gran ofensiva que abrió la etapa actual de Age of Sigmar, surgieron a la vez desde debajo de todos los reinos. En la mesa son hordas enormes con armas tan potentes como peligrosas para quien las usa."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Skaven",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Skaven"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Horda total: las listas más grandes del juego, con máquinas de guerra locas.",
       "tono": [
         "humorístico",
@@ -1281,7 +1626,22 @@
       "lema": "«Que caiga lo construido»",
       "universo": "aos",
       "grupo": "Caos",
-      "lore": "Las Bestias del Caos son la bestialidad hecha guerra: manadas de gors, minotauros y horrores que odian todo lo construido.",
+      "lore": "Hombres-bestia y monstruos que odian todo lo que ha construido la civilización. Aviso: su ejército ha pasado a Legends y ya no forma parte del juego actual de Age of Sigmar.",
+      "historia": [
+        "Las Bestias del Caos son criaturas salvajes nacidas de la energía del Caos: gors y ungors con cuerpo de cabra, bullgors con aspecto de minotauro y monstruos de todo tipo. Habitan las regiones más peligrosas de los reinos.",
+        "Odian todo lo construido: ciudades, caminos, templos... Sus manadas se reúnen alrededor de piedras sagradas y salen de la espesura para arrasar cualquier rastro de civilización.",
+        "Aviso para neófitos: en 2024 Games Workshop anunció su salida de Age of Sigmar y desde junio de 2025 sus reglas están en Legends (archivadas). Sus miniaturas siguen a la venta como Beastmen Brayherds en Warhammer: The Old World, y los tzaangors y slaangors continúan en AoS dentro de los ejércitos de su dios."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Beasts of Chaos",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Beasts_of_Chaos"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Cuerpo a cuerpo salvaje con emboscadas: pegar primero, pegar fuerte.",
       "tono": [
         "salvaje",
@@ -1340,7 +1700,22 @@
       "lema": "«La Luna Malvada sonríe»",
       "universo": "aos",
       "grupo": "Destrucción",
-      "lore": "Los Gloomspite Gitz son los bajos fondos de la Destrucción: goblins que viven donde la luz no llega, adoran a la Luna Malvada y tejen pactos con dioses araña.",
+      "lore": "Grots (goblins), troggoths y garrapatos que viven en cuevas y adoran a la Luna Malvada. Cuando ella brilla en el cielo, salen en tropel de la oscuridad.",
+      "historia": [
+        "Los Gloomspite Gitz son la parte más rara y caótica de la Destrucción. Sus grots viven en cuevas y túneles, cultivan setas (a veces alucinógenas) y crían garrapatos, unas bolas de dientes que botan, además de arañas gigantes.",
+        "Su gran divinidad es la Luna Malvada, una luna con cara que cruza los cielos de los reinos. Cuando aparece, los Gloomspite salen en masa a la superficie para atacar. Sus jefes dicen hablar con ella... aunque no siempre es verdad.",
+        "En la mesa mezclan hordas de grots baratos, troggoths enormes que se regeneran, garrapatos saltarines y arañas. Ideal si te gusta el humor y la variedad."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Gloomspite Gitz",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Gloomspite_Gitz"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Trucos y emboscadas: arañas, fungoides y goblins que salen de debajo de la mesa.",
       "tono": [
         "retorcido",
@@ -1401,7 +1776,22 @@
       "lema": "«¡WAAAGH! (con mejores dientes)»",
       "universo": "aos",
       "grupo": "Destrucción",
-      "lore": "Los Orruk Warclans son los pielesverdes de los reinos. Los Ironjawz viven para el WAAAGH! puro; los Kruleboyz prefieren la astucia pantanosa.",
+      "lore": "Los orruks, pielesverdes que adoran a Gorkamorka y viven para el combate. Reúnen a los brutales Ironjawz y a los astutos Kruleboyz, dos estilos de lucha muy distintos.",
+      "historia": [
+        "Los orruks son los pielesverdes de Age of Sigmar. Adoran a Gorkamorka, el dios de dos cabezas que en la Era del Mito llegó a luchar junto a Sigmar antes de que su alianza se rompiera. Para un orruk la vida es sencilla: pelear, ganar y buscar una pelea mayor.",
+        "Cuando suficientes orruks se reúnen bajo un gran jefe, estalla un ¡Waaagh!, una fuerza que arrasa reinos enteros. El caudillo más famoso es Gordrakk, el Puño de Gork, líder de los Ironjawz.",
+        "Su libro de ejército actual incluye dos ejércitos separados: los Ironjawz, enormes y acorazados, y los Kruleboyz, que prefieren las trampas y los venenos. Los Bonesplitterz, un tercer clan salvaje, han pasado a Legends."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Orruk Warclans",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Orruk_Warclans"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Melé contundente: los Ironjawz pegan como terremotos; los Kruleboyz ganan con trucos.",
       "tono": [
         "brutal",
@@ -1464,7 +1854,22 @@
       "lema": "«El Gran Vientre lo exige»",
       "universo": "aos",
       "grupo": "Destrucción",
-      "lore": "Los Ogors son el hambre con patas: tribus de gigantes que cruzan los reinos buscando el próximo festín. Su dios es el Gran Vientre.",
+      "lore": "Ogros gigantescos y siempre hambrientos que adoran al Dios Glotón. Recorren los reinos devorando todo lo que encuentran, a veces como mercenarios y siempre como glotones.",
+      "historia": [
+        "Los ogors son enormes humanoides que viven para comer. Adoran al Dios Glotón (Gulping God), un aspecto de Gorkamorka que lo devora todo, y para ellos comer es a la vez una necesidad y un acto religioso. Sus tribus, las Mawtribes, recorren los reinos en busca de la próxima comida.",
+        "Hay dos grandes tipos de tribus: los Gutbusters, guerreros de barriga enorme a las órdenes de sus tiranos, y los Beastclaw Raiders, que cabalgan monstruos de las tierras heladas y huyen del Everwinter, un invierno mágico que los persigue allá donde van.",
+        "A veces trabajan como mercenarios si se les paga en comida. En la mesa son pocos, grandes y demoledores en la carga."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ogor Mawtribes",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Ogor_Mawtribes"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Pocas minis muy gordas: cada ogro es un problema serio.",
       "tono": [
         "brutal",
@@ -1525,7 +1930,22 @@
       "lema": "«Nosotros éramos esto antes de vuestras ciudades»",
       "universo": "aos",
       "grupo": "Destrucción",
-      "lore": "Los Hijos de Behemat son los últimos gigantes verdaderos: montañas que caminan, cada una con nombre, rencor y un motivo para odiar la civilización.",
+      "lore": "Los gargantes, que se consideran hijos de Behemat, el titán al que Sigmar mató en la Era del Mito. Gigantes que pisotean ciudades y no perdonan a los dioses.",
+      "historia": [
+        "Behemat era un titán del tamaño de una cordillera que dormía en Ghur, el reino de las Bestias. Sigmar acabó con él en la Era del Mito, y los gargantes, que se consideran sus hijos, nunca lo han olvidado.",
+        "Tras su muerte formaron partidas de guerra casi imparables. Los mega-gargantes tienen su propia manera de ser: los Kraken-eaters cazan monstruos marinos, los Gatebreakers derriban murallas y los Warstompers, sencillamente, aplastan todo. Algunos trabajan como mercenarios a cambio de comida o de algo brillante.",
+        "En la mesa es un ejército con muy pocas miniaturas, casi todas enormes. Perfecto si te gusta pintar piezas grandes."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Sons of Behemat",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Sons_of_Behemat"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "estilo_juego": "Solo gigantes: una lista de 3 a 8 miniaturas enormes que pisan, aplastan y lanzan rocas.",
       "tono": [
         "colosal",
@@ -1585,6 +2005,21 @@
       "parent": "orruk-warclans",
       "lema": "«Si no se dobla, se rompe»",
       "lore": "El corazón del WAAAGH!: orruks enormes cubiertos de hierro que miden su valía por el tamaño del enemigo derribado.",
+      "historia": [
+        "Los Ironjawz son los orruks más grandes y fuertes. Llevan armaduras de hierro que forjan ellos mismos a golpes y creen que la mejor estrategia es atacar siempre, cuanto antes y contra el enemigo más grande.",
+        "Su gran líder es Gordrakk, el Puño de Gork, que cabalga a Bigteef, un monstruoso maw-krusha. Donde va Gordrakk, el ¡Waaagh! crece sin control.",
+        "En la mesa son un ejército de élite cuerpo a cuerpo: pocos orruks, muy duros y sorprendentemente rápidos para su tamaño."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ironjawz",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Ironjawz"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "color": {
         "accent": "#4e7a3a",
         "accent2": "#aab7c4"
@@ -1600,6 +2035,21 @@
       "parent": "orruk-warclans",
       "lema": "«El veneno también cuenta»",
       "lore": "La versión pantanosa del WAAAGH!: astucia, emboscadas, venenos y una maldad práctica que los Ironjawz desprecian… hasta que funciona.",
+      "historia": [
+        "Los Kruleboyz son orruks de los pantanos que prefieren la astucia a la fuerza bruta. Para ellos, ganar con trampas, emboscadas y flechas envenenadas no es de cobardes: es de listos. Por eso desprecian a los Ironjawz por ir siempre de frente.",
+        "Siguen el lado astuto de su dios, Mork, crían bestias de pantano y usan sin reparo a los grots como escudos. Sus monstruos y sus trampas los hacen impredecibles.",
+        "En la mesa son un ejército de desgaste: disparan, envenenan y castigan al rival antes de rematarlo. La novela «Dominion», de Darius Hinks, es una buena presentación."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Kruleboyz",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Kruleboyz"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ],
       "color": {
         "accent": "#3e5e2e",
         "accent2": "#8a9a5b"
@@ -1616,7 +2066,22 @@
       "lema": "Somos la respuesta del Emperador",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "Diez mil guardianes dorados, creados uno a uno por el propio Emperador. Cada Custodio es una obra mañera diseñada para superar a cualquier Astartes. Solo juran lealtad al Trono Dorado.",
+      "lore": "La guardia personal del Emperador: guerreros dorados creados uno a uno con su propio arte genético. Son pocos, casi invencibles, y protegen el Trono Dorado y el Palacio Imperial de Terra.",
+      "historia": [
+        "Los Custodios existían antes que los Space Marines. Se eligen de niños entre las familias nobles de Terra y se transforman mediante un proceso único, diseñado por el propio Emperador, que los hace más fuertes, rápidos y longevos que cualquier Astartes. Se les conoce como «los Diez Mil» por su número aproximado.",
+        "Su misión es custodiar al Emperador, sentado en el Trono Dorado desde el final de la Herejía de Horus. Durante milenios apenas salieron de Terra, pero la Gran Grieta los ha obligado a enviar fuerzas a la galaxia junto a sus aliadas, las Hermanas del Silencio, guerreras sin presencia en la disformidad que anulan la brujería.",
+        "En la mesa son un ejército de élite: muy pocas miniaturas, cada una enormemente resistente. Fácil de pintar (dorado y rojo) y de coleccionar, aunque cada error se paga caro."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Adeptus Custodes",
+          "url": "https://wh40k.lexicanum.com/wiki/Adeptus_Custodes"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Élite pura: pocas miniaturas, cada una letal y muy dura.",
       "tono": [
         "majestuoso",
@@ -1677,7 +2142,22 @@
       "lema": "La fe es mi escudo, la furia mi espada",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "Órdenes de guerreras sagradas que luchan con bólters, lanzallamas y una devoción que roza el fanatismo. Son la respuesta del Imperio a la herejía interna: fuego purificador.",
+      "lore": "Las Hermanas de Batalla, brazo armado de la Eclesiarquía: guerreras de fe ardiente que combaten con bólter, lanzallamas y milagros. Purgan la herejía allí donde la encuentran.",
+      "historia": [
+        "La Adepta Sororitas pertenece a la Eclesiarquía, la iglesia oficial que adora al Emperador como a un dios. Su origen está en la Era de la Apostasía, cuando el tirano Goge Vandire se hizo con el poder de la iglesia y puso a su servicio a una orden de guerreras, las Hijas del Emperador.",
+        "Cuando descubrieron sus crímenes, ellas mismas se volvieron contra él. Tras su caída, el Decreto Pasivo prohibió a la Eclesiarquía tener «hombres armados»; las Hermanas, al ser mujeres, se convirtieron en su ejército legítimo. Llevan servoarmadura, pero son humanas sin modificar: lo que las sostiene es su fe, que a veces obra verdaderos milagros.",
+        "Son famosas por sus lanzallamas, sus estandartes y sus penitentes: hermanas que buscan la redención luchando hasta la muerte o encerradas en máquinas de combate. Un ejército muy temático y con mucha personalidad."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Adepta Sororitas",
+          "url": "https://wh40k.lexicanum.com/wiki/Adepta_Sororitas"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Disparo a media distancia con unidades móviles y actos de fe.",
       "tono": [
         "heroico",
@@ -1739,7 +2219,22 @@
       "lema": "El deber primero. La vida después",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "La Guardia Imperial no gana con héroes: gana con números. Billones de soldados con fusiles láser y una artillería capaz de borrar continentes. Cuando un regimiento cae, siempre hay otro.",
+      "lore": "La Guardia Imperial: miles de millones de soldados humanos corrientes, con tanques y artillería. No tienen superpoderes; ganan por número, disciplina y potencia de fuego.",
+      "historia": [
+        "El Astra Militarum es el ejército regular del Imperio. Cada mundo debe entregar un diezmo de soldados, que se organizan en regimientos con el nombre de su planeta: los cadianos, los catachanos de la jungla, los valhallanos del hielo o los krieg, que luchan para expiar la antigua rebelión de su mundo.",
+        "Un guardia imperial es un humano normal con un fusil láser y una armadura ligera; frente a un orko o un demonio dura poco. Por eso el Imperio confía en la cantidad, en los tanques Leman Russ, en la artillería pesada y en la fe. Los comisarios vigilan la moral de las tropas... a veces con la pistola en la mano.",
+        "Es la facción de las historias humanas: soldados de a pie que resisten contra lo imposible, como en la saga de los Fantasmas de Gaunt. En la mesa permite jugar con hordas de infantería, con blindados o con ambos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Astra Militarum",
+          "url": "https://wh40k.lexicanum.com/wiki/Astra_Militarum"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Hordas de infantería y tanques: potencia de fuego masiva.",
       "tono": [
         "trágico",
@@ -1803,7 +2298,22 @@
       "lema": "La carne es débil; el hierro es paciente",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "El Adeptus Mechanicus custodia el conocimiento técnico de la humanidad desde sus mundos forja rojos. Sus sacerdotes ingenieros veneran al Dios Máquina y marchan con skitarii aumentados.",
+      "lore": "El culto tecnológico de Marte: sacerdotes-ingenieros que adoran al Dios Máquina, custodian la tecnología del Imperio y combaten junto a soldados cibernéticos, los skitarii.",
+      "historia": [
+        "El Adeptus Mechanicus nació en Marte y es casi un imperio dentro del Imperio. Sus tecnosacerdotes veneran al Dios Máquina, ven en el Emperador a su encarnación, el Omnissiah, y consideran sagrado todo conocimiento técnico. Sustituyen partes de su cuerpo por implantes porque «la carne es débil».",
+        "Fabrican las armas, naves y tanques de la humanidad en sus mundos forja, pero casi no inventan nada: buscan la tecnología perdida de la Edad Oscura de la Tecnología, sobre todo las plantillas STC. Innovar sin permiso puede considerarse herejía.",
+        "En batalla despliegan a los skitarii, soldados cibernéticos, y a robots y servidores de combate, y apoyan a los Caballeros Imperiales y a las Legiones de Titanes. Su figura más famosa es el archimagos Belisarius Cawl, creador de los Primaris."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Adeptus Mechanicus",
+          "url": "https://wh40k.lexicanum.com/wiki/Portal:Adeptus_Mechanicus"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Disparo especializado y sinergias tecnológicas.",
       "tono": [
         "misterioso",
@@ -1864,7 +2374,22 @@
       "lema": "El honor es la única armadura que no se rompe",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "Casas nobles que conservan los últimos tronos de guerra de la Edad de la Tecnología: máquinas colosales pilotadas por linajes que juran lealtad a su mundo y a sus alianzas.",
+      "lore": "Casas nobles que pilotan Caballeros, gigantescos tronos de guerra de más de diez metros. Feudales y orgullosas, sirven al Imperio o a Marte por juramentos ancestrales.",
+      "historia": [
+        "Los Caballeros Imperiales proceden de mundos colonizados en la antigüedad, donde las familias nobles recibieron enormes máquinas de guerra para proteger a los colonos. Cuando la humanidad quedó aislada durante la Era del Conflicto, esos mundos se convirtieron en sociedades feudales gobernadas por Casas de caballeros.",
+        "Cada piloto se une a su máquina mediante el Trono Mecánico, que le transmite los recuerdos de quienes la pilotaron antes. Al ser redescubiertas durante la Gran Cruzada, unas Casas juraron lealtad al Emperador (como Terryn o Griffith) y otras al Mechanicus de Marte (como Raven o Taranis).",
+        "En la mesa es un ejército de muy pocas miniaturas, pero enormes y potentes. Ideal si te gusta pintar piezas grandes, heráldica y escudos de armas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Imperial Knight",
+          "url": "https://wh40k.lexicanum.com/wiki/Imperial_Knight"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Ejército de 3 a 5 máquinas gigantes: pocas decisiones, mucho impacto.",
       "tono": [
         "majestuoso",
@@ -1927,7 +2452,22 @@
       "lema": "Nadie permanece inocente",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "El último secreto del Imperio: un capítulo entero de psíquicos entrenados para una sola guerra, la de los demonios. Sus victorias casi nunca se recuerdan.",
+      "lore": "Un Capítulo secreto de Space Marines formado solo por psíquicos. Su única misión es cazar demonios; sirven a la Inquisición y su existencia se oculta incluso dentro del Imperio.",
+      "historia": [
+        "Los Grey Knights se crearon en secreto al final de la Herejía de Horus, por orden del Emperador y bajo la dirección de Malcador el Sigilita. Todos sus miembros son psíquicos muy poderosos, entrenados para resistir la corrupción del Caos y sometidos a pruebas brutales que garantizan la pureza de su alma.",
+        "Su fortaleza está en Titán, una luna de Saturno, y actúan como brazo armado del Ordo Malleus, la rama de la Inquisición que persigue a los demonios. Al terminar una misión, a los testigos a veces se les borra la memoria... o algo peor: nadie debe saber lo cerca que estuvo el demonio.",
+        "En juego son un ejército de élite: pocos marines, todos con poderes psíquicos y armas némesis. Son el Capítulo número 666, un detalle que el Imperio prefiere no comentar."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Grey Knights",
+          "url": "https://wh40k.lexicanum.com/wiki/Grey_Knights"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Élite psíquica pequeña y versátil: teleportación y fuego bendito.",
       "tono": [
         "sombrío",
@@ -1989,7 +2529,22 @@
       "lema": "La vigilia no termina jamás",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "Cuando una amenaza xenos es demasiado grave para un solo capítulo, la Deathwatch responde. Marines veteranos de cien capítulos cazan alienígenas en equipos pequeños y letales.",
+      "lore": "Veteranos de cientos de Capítulos que sirven un tiempo en la Deathwatch, el brazo armado de la Inquisición contra los alienígenas. Cazan xenos en equipos pequeños y letales.",
+      "historia": [
+        "La Deathwatch es la Cámara Militante del Ordo Xenos, la parte de la Inquisición que se ocupa de las amenazas alienígenas. No tiene marines propios: cada Capítulo envía guerreros que juran servir durante un tiempo, a veces décadas, en sus Fortalezas Vigilantes repartidas por la galaxia.",
+        "Por eso sus escuadras mezclan marines de distintos Capítulos, unidos por la armadura negra y la hombrera plateada. Usan munición especial para cada tipo de enemigo y se especializan en misiones quirúrgicas: eliminar a un líder alienígena, recuperar tecnología o cortar una invasión antes de que empiece.",
+        "Es una facción ideal si te gusta mezclar colores: cada marine de tu ejército puede llevar el emblema de su Capítulo de origen."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Deathwatch",
+          "url": "https://wh40k.lexicanum.com/wiki/Deathwatch"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Escuadras pequeñas de especialistas: munición especial y flexibilidad.",
       "tono": [
         "sombrío",
@@ -2052,7 +2607,22 @@
       "lema": "No hay inocentes, solo grados de culpa",
       "universo": "40k",
       "grupo": "Imperium",
-      "lore": "La Inquisición no es un ejército: es una licencia para hacer lo que haga falta. Inquisidores con autoridad ilimitada persiguen herejía, mutación y xenos con séquitos variados.",
+      "lore": "Los agentes más temidos del Imperio: inquisidores con una autoridad casi ilimitada que persiguen herejes, demonios y alienígenas, acompañados de séquitos de lo más variado.",
+      "historia": [
+        "La Inquisición no responde ante casi nadie. Cada inquisidor lleva una roseta que le permite requisar tropas, juzgar a gobernadores o incluso ordenar la destrucción de un planeta entero, el Exterminatus, si lo considera necesario.",
+        "Se divide en tres grandes órdenes: el Ordo Malleus caza demonios, el Ordo Hereticus persigue herejes, brujos y mutantes, y el Ordo Xenos vigila a los alienígenas. Además, hay inquisidores que creen que se puede usar el poder del enemigo contra él (los radicales) y otros que lo consideran herejía (los puritanos).",
+        "En la mesa forman parte de los Agentes del Imperio: un inquisidor con su séquito de acólitos, asesinos, sabios o soldados que acompaña a otros ejércitos imperiales. Es la facción perfecta para historias de detectives y conspiraciones, como la trilogía Eisenhorn."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Inquisition",
+          "url": "https://wh40k.lexicanum.com/wiki/Inquisition"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Ejército personalizado: eliges agentes de otras facciones bajo tu Inquisidor.",
       "tono": [
         "sombrío",
@@ -2115,7 +2685,22 @@
       "lema": "El Imperio arderá, y nosotros encenderemos la mecha",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "Hace diez mil años, la mitad de las Legiones del Emperador se volvió contra él. Los supervivientes quedaron atrapados en el Ojo del Terror, buscando el favor de los Dioses Oscuros.",
+      "lore": "Space Marines que traicionaron al Emperador en la Herejía de Horus o en los siglos siguientes. Libres de sus votos, sirven a los Dioses del Caos por poder, por venganza o por puro odio.",
+      "historia": [
+        "Hace diez mil años, nueve de las dieciocho Legiones de Space Marines siguieron a Horus en su rebelión contra el Emperador. Tras perder el asedio de Terra huyeron al Ojo del Terror, una herida en la realidad donde el tiempo fluye de forma extraña; por eso muchos traidores de entonces siguen vivos.",
+        "Desde allí lanzan incursiones contra el Imperio, y a lo largo de los milenios se les han unido Capítulos renegados y desertores. Algunos adoran a un solo dios del Caos; otros, al Caos en general, o solo a sí mismos. Su líder más temido es Abaddon el Saqueador, que ha dirigido trece Cruzadas Negras y en la última destruyó Cadia.",
+        "Este ejército representa a los traidores «sin marca» y a Legiones como los Word Bearers, los Iron Warriors, los Night Lords, la Alpha Legion o la Legión Negra. Los que se entregaron a un único dios (Death Guard, Thousand Sons, World Eaters y Emperor's Children) tienen ejército propio."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Chaos Space Marine",
+          "url": "https://wh40k.lexicanum.com/wiki/Chaos_Space_Marine"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Como los Marines leales pero más sucio: traición y marcas de los dioses.",
       "tono": [
         "sombrío",
@@ -2186,6 +2771,21 @@
       "parent": "chaos-space-marines",
       "lema": "La fe que traicionó al Emperador",
       "lore": "La XVII Legión de Lorgar, que adoró al Emperador como a un dios hasta que él mismo la humilló por ello. Buscaron entonces dioses que sí quisieran ser adorados: fueron los primeros en servir al Caos.",
+      "historia": [
+        "Los Word Bearers son la XVII Legión, hijos de Lorgar, un primarca que veía en el Emperador a un dios. Su Legión construía catedrales y predicaba en cada mundo conquistado, hasta que el Emperador, que se negaba a ser adorado, los humilló en público y mandó reducir a cenizas su ciudad perfecta, Monarchia.",
+        "Herido en su fe, Lorgar buscó dioses que sí aceptaran su devoción y encontró el Caos. Fue él quien preparó en secreto la traición de Horus, y durante la Herejía sus marines atacaron por sorpresa a los Ultramarines en Calth.",
+        "Hoy son una Legión de sacerdotes oscuros y apóstoles que dirigen cultos y llaman a los demonios al combate. Se juegan dentro del ejército de Chaos Space Marines."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Word Bearers",
+          "url": "https://wh40k.lexicanum.com/wiki/Word_Bearers"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#b23a3a",
         "accent2": "#b08d57"
@@ -2202,6 +2802,21 @@
       "parent": "chaos-space-marines",
       "lema": "«Hierro por dentro, hierro por fuera»",
       "lore": "La IV Legión de Perturabo, maestros del asedio y la artillería. Resentidos tras siglos de misiones ingratas, se unieron a Horus; hoy fortifican y arrasan mundos con frialdad de ingenieros.",
+      "historia": [
+        "Los Iron Warriors son la IV Legión, hijos de Perturabo, un genio de la ingeniería y de la guerra de asedio, criado en el mundo de Olympia. Durante la Gran Cruzada recibieron una y otra vez las misiones más duras e ingratas: guarniciones, asedios interminables y muy poco reconocimiento.",
+        "Ese resentimiento, sumado a su rivalidad con los Imperial Fists de Rogal Dorn, empujó a Perturabo a unirse a Horus. Durante el asedio de Terra, fueron los Iron Warriors quienes dirigieron los trabajos de asedio contra el Palacio Imperial.",
+        "Siguen siendo maestros de las trincheras, las fortificaciones y los vehículos pesados, fieles a su lema: «Hierro por dentro, hierro por fuera». Se juegan dentro del ejército de Chaos Space Marines."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Iron Warriors",
+          "url": "https://wh40k.lexicanum.com/wiki/Iron_Warriors"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#9a9c9f",
         "accent2": "#d1a91f"
@@ -2217,6 +2832,21 @@
       "parent": "chaos-space-marines",
       "lema": "«¡Lupercal!»",
       "lore": "La XVI Legión, la del propio Horus, que encabezó la Herejía. Tras la derrota y la muerte de su primarca, Abaddon el Saqueador la refundó como la Legión Negra, que hoy dirige las Cruzadas Negras contra el Imperio.",
+      "historia": [
+        "Los Sons of Horus fueron la XVI Legión, la de Horus Lupercal, el hijo favorito del Emperador. Empezaron siendo los Lobos Lunares y cambiaron de nombre en honor a su primarca cuando este fue nombrado Señor de la Guerra.",
+        "Encabezaron la Herejía de Horus y el asedio de Terra, donde Horus murió a manos del Emperador. Tras la derrota, la Legión fue perseguida y acabó dividida en el Ojo del Terror.",
+        "Su antiguo primer capitán, Abaddon, la reunificó, renunció al nombre de su padre caído y la rebautizó como la Legión Negra, con armaduras negras. Desde entonces, Abaddon el Saqueador ha dirigido trece Cruzadas Negras contra el Imperio."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Sons of Horus",
+          "url": "https://wh40k.lexicanum.com/wiki/Sons_of_Horus"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#4f9a86",
         "accent2": "#c8a24a"
@@ -2232,7 +2862,22 @@
       "lema": "La plaga es paciente",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "La Séptima Legión siguió a Mortarion en su traición y se entregó a Nurgle para sobrevivir. Ahora marchan hinchados de plaga, sin dolor ni miedo, sembrando enfermedades.",
+      "lore": "La XIV Legión de Mortarion, que se entregó a Nurgle, el dios de la plaga. Hinchados de enfermedad, no sienten dolor y avanzan lentos e imparables extendiendo pestes.",
+      "historia": [
+        "La Death Guard era una Legión famosa por su resistencia. Su primarca, Mortarion, creció en Barbarus, un mundo de nieblas venenosas, y odiaba la brujería. En la Herejía de Horus se unió a la traición, pero en el viaje hacia Terra su flota quedó atrapada en la disformidad y una plaga terrible se extendió entre sus guerreros.",
+        "Para salvarse, Mortarion aceptó un pacto con Nurgle. Sus marines se convirtieron en Plague Marines: cuerpos podridos que ya no pueden morir de enfermedad, con armaduras fundidas con la carne. Hoy Mortarion es un príncipe demonio y su Legión sueña con convertir la galaxia en un jardín de plagas.",
+        "En la mesa son lentos pero durísimos de matar. Una buena elección si te gusta transformar miniaturas y pintar óxido, pus y verdes enfermizos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Death Guard",
+          "url": "https://wh40k.lexicanum.com/wiki/Death_Guard"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "El ejército más duro a corta distancia: ignora daño y gana por desgaste.",
       "tono": [
         "sombrío",
@@ -2292,7 +2937,22 @@
       "lema": "El conocimiento es poder; custódialo bien",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "Los Hijos de Magnus buscaban el conocimiento por encima de todo. Tras su caída, encerraron sus almas en armaduras de rubí. Ahora son hechiceros inmortales al servicio de Tzeentch.",
+      "lore": "La XV Legión de Magnus el Rojo, una Legión de hechiceros. Una maldición convirtió a la mayoría en polvo encerrado en sus armaduras; hoy sirven a Tzeentch, el dios del cambio y la magia.",
+      "historia": [
+        "Los Thousand Sons nacieron con un problema: su semilla genética provocaba mutaciones. Su primarca, Magnus el Rojo, el psíquico más poderoso después del Emperador, los salvó con la magia y los convirtió en una Legión de eruditos y hechiceros en el mundo de Prospero.",
+        "Cuando Magnus descubrió la traición de Horus, intentó avisar al Emperador con brujería y rompió las defensas psíquicas de Terra. El Emperador ordenó que lo llevaran ante él; Horus manipuló esa orden y los Space Wolves arrasaron Prospero. Los supervivientes acabaron en brazos de Tzeentch.",
+        "Las mutaciones volvieron, y el hechicero Ahriman lanzó la Rúbrica para frenarlas: los marines sin poderes quedaron reducidos a polvo dentro de sus armaduras, convertidos en autómatas obedientes. Son los Rubric Marines, el corazón de este ejército de magia y armaduras azules y doradas."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Thousand Sons",
+          "url": "https://wh40k.lexicanum.com/wiki/Thousand_Sons"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Magia y disparo psíquico: hechizos que doblan la partida.",
       "tono": [
         "místico",
@@ -2353,7 +3013,22 @@
       "lema": "Sangre para el Dios de la Sangre",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "Los Devoradores de Mundos de Angron nunca quisieron ser nada más que furia. Los Clavos del Carnicero les niegan cualquier emoción que no sea la ira.",
+      "lore": "La XII Legión de Angron, consagrada a Khorne, el dios de la sangre. Los Clavos del Carnicero implantados en su cerebro solo les dejan sentir placer en la masacre.",
+      "historia": [
+        "Angron fue esclavo y gladiador en Nuceria antes de que el Emperador lo encontrara, y nunca le perdonó que lo apartara de sus compañeros antes de su última batalla. En el cerebro llevaba los Clavos del Carnicero, un implante que castiga cualquier emoción con dolor y solo premia la ira.",
+        "Su Legión, los World Eaters, copió esos implantes para parecerse a él. Se volvieron imparables en el cuerpo a cuerpo y cada vez más inestables. En la Herejía siguieron a Horus, y Angron acabó convertido en príncipe demonio de Khorne.",
+        "En la mesa es un ejército de combate cuerpo a cuerpo puro: corre hacia el enemigo y no se detiene. Sus colores son el rojo y el bronce de Khorne."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: World Eaters",
+          "url": "https://wh40k.lexicanum.com/wiki/World_Eaters"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Carga frontal constante: el ejército más fácil de entender.",
       "tono": [
         "salvaje",
@@ -2413,7 +3088,22 @@
       "lema": "La perfección exige sacrificio; el tuyo",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "La Tercera Legión buscaba la perfección en todo. Esa búsqueda los llevó a Slaanesh. Hoy son los Hijos del Ruido: guerreros que convierten la batalla en un concierto de gritos.",
+      "lore": "La III Legión de Fulgrim, obsesionada con la perfección hasta caer en manos de Slaanesh, el dios del exceso. Hoy buscan en la batalla sensaciones cada vez más extremas.",
+      "historia": [
+        "Los Emperor's Children eran una Legión orgullosa: el Emperador les permitió llevar su águila como emblema, y su primarca, Fulgrim, quería que cada guerrero fuese perfecto en todo. Esa obsesión fue la grieta por la que entró el Caos.",
+        "Fulgrim empuñó una espada poseída por un demonio de Slaanesh que alimentó su vanidad hasta corromperlo. La Legión se unió a Horus y se entregó a todo tipo de excesos: armas sónicas que convierten los gritos en música (los Noise Marines), drogas de combate y una búsqueda sin fin de nuevas sensaciones.",
+        "Fulgrim se convirtió en príncipe demonio y en los últimos años ha vuelto a la galaxia. Es un ejército rápido y agresivo, de tonos rosas y morados, para quien quiere marines del Caos con un estilo muy distinto."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Emperor's Children",
+          "url": "https://wh40k.lexicanum.com/wiki/Emperor's_Children"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Velocidad y duelo: unidades rápidas que buscan el combate perfecto.",
       "tono": [
         "excesivo",
@@ -2474,7 +3164,22 @@
       "lema": "Los Dioses Oscuros siempre cobran",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "Cuando la Disformidad se derrama sobre la realidad, llegan ellos: legiones de demonios de los cuatro dioses. Solo necesitan una grieta por la que entrar y un mundo que devorar.",
+      "lore": "Los demonios de los cuatro Dioses del Caos: Khorne, Nurgle, Tzeentch y Slaanesh. Seres de la disformidad que solo pueden pisar la realidad cuando algo les abre la puerta.",
+      "historia": [
+        "Los demonios son fragmentos de los propios dioses del Caos, hechos de la energía de la disformidad. Cada dios encarna unas emociones: Khorne, la ira y la guerra; Nurgle, la desesperación, la enfermedad y también el renacer; Tzeentch, la esperanza, la ambición y el engaño; Slaanesh, el placer y el exceso.",
+        "No pueden permanecer mucho tiempo en el mundo físico salvo que algo les abra paso: un ritual, un psíquico corrompido o una tormenta disforme. Cuando eso ocurre irrumpen legiones de desangradores, portadores de plaga, horrores y diablillas, guiadas por demonios mayores como los Devoradores de Almas o los Grandes Inmundos.",
+        "En la mesa puedes centrarte en un solo dios o mezclar los cuatro. Es un ejército muy vistoso, sin vehículos y lleno de criaturas imposibles."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Daemon",
+          "url": "https://wh40k.lexicanum.com/wiki/Daemon"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Hordas temáticas por dios: cada una juega distinto.",
       "tono": [
         "horror",
@@ -2538,7 +3243,22 @@
       "lema": "Nuestros juramentos murieron; nuestro hambre, no",
       "universo": "40k",
       "grupo": "Caos",
-      "lore": "Donde una Casa jurada al Imperio se rompe, nace una Casa Traidora. Tronos de guerra corrompidos por pactos oscuros, pilotados por linajes que cambiaron el honor por poder.",
+      "lore": "Casas de Caballeros que traicionaron al Imperio o cayeron en el Caos. Sus tronos de guerra, corrompidos por pactos oscuros, siembran el terror allá donde caminan.",
+      "historia": [
+        "No todas las Casas de Caballeros se mantuvieron fieles. Algunas siguieron a Horus durante la Herejía; otras han caído a lo largo de los milenios por ambición, desesperación o la influencia de la disformidad. Las Casas Iconoclastas gobiernan por el terror; las Infieles adoran abiertamente a los Dioses del Caos.",
+        "Sus pilotos están unidos a máquinas en las que susurran voces demoníacas. Cuanto más tiempo pasan conectados a ellas, más se parecen a sus máquinas: crueles, orgullosos e implacables.",
+        "En la mesa funcionan como los Caballeros Imperiales, con pocas miniaturas enormes, pero con un estilo oscuro de pinchos y trofeos. Se pueden combinar con otros ejércitos del Caos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Chaos Knight",
+          "url": "https://wh40k.lexicanum.com/wiki/Chaos_Knight"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Igual que los Caballeros Imperiales pero con marcas del Caos.",
       "tono": [
         "corrupto",
@@ -2597,7 +3317,22 @@
       "lema": "¡WAAAGH!",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Los orkos no necesitan motivo para luchar: pelear es el motivo. Son una marea verde de músculo, chatarra y fe en sí misma. Cuanto más ganan, más crecen... literalmente.",
+      "lore": "Pielesverdes enormes que viven para pelear y que crecen cuanto más combaten. Su tecnología chapucera funciona porque ellos creen que funciona: ¡WAAAGH!",
+      "historia": [
+        "Los orkos son la especie más numerosa y belicosa de la galaxia. Se reproducen por esporas, así que donde ha habido orkos siempre vuelve a haberlos. No conquistan por necesidad, sino porque pelear es lo más divertido que conocen.",
+        "Su sociedad es sencilla: manda el más grande. Un buen kaudillo puede reunir a muchas tribus en un ¡WAAAGH!, una cruzada que arrasa sistemas enteros. Además, la fe colectiva de los orkos tiene un poder psíquico real: si muchos creen que un vehículo pintado de rojo va más rápido, va más rápido.",
+        "Se organizan en clanes con personalidad propia (Goffs, Evil Sunz, Deathskulls, Bad Moons...). Es un ejército desenfadado, lleno de humor, conversiones y chatarra, que admite casi cualquier estilo de juego."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ork",
+          "url": "https://wh40k.lexicanum.com/wiki/Ork"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Horda barata y resistente: muchísimas minis y cuerpo a cuerpo caótico.",
       "tono": [
         "salvaje",
@@ -2661,7 +3396,22 @@
       "lema": "Caminamos el filo entre la ruina y la esperanza",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Una especie antigua que gobernó la galaxia y casi se exterminó por aburrimiento. Hoy son refugiados en Mundos Astronave, siguiendo el Camino para no caer en los excesos.",
+      "lore": "Una especie antigua y psíquica que gobernó la galaxia hasta que sus excesos dieron vida a Slaanesh. Los supervivientes viven en mundos astronave y siguen la Senda para no volver a caer.",
+      "historia": [
+        "Hace millones de años los aeldari dominaban la galaxia. Longevos, brillantes y con enormes poderes psíquicos, acabaron entregados al placer y a la crueldad sin límites. Esa decadencia alimentó la disformidad hasta que, hace unos diez mil años, nació un nuevo dios, Slaanesh. Su nacimiento, la Caída, destruyó el corazón de su imperio y abrió el Ojo del Terror.",
+        "Los que huyeron a tiempo viven en mundos astronave, inmensas naves-ciudad como Ulthwé, Biel-Tan, Iyanden, Alaitoc o Saim-Hann. Para controlar sus emociones siguen la Senda: dedican siglos a una sola vocación (guerrero, artista, vidente...) antes de pasar a otra. Al morir, su alma se refugia en una piedra espiritual para que Slaanesh no la devore.",
+        "En la mesa son un ejército rápido y especializado: cada unidad hace muy bien una sola cosa, desde los Guerreros Aspecto hasta los constructos de hueso espectral o las motos a reacción. Exige pensar, pero es muy gratificante."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Aeldari",
+          "url": "https://wh40k.lexicanum.com/wiki/Aeldari"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Movimiento y precisión: ejércitos rápidos y frágiles.",
       "tono": [
         "elegante",
@@ -2730,6 +3480,21 @@
       "parent": "aeldari",
       "lema": "Ulthwé la Condenada",
       "lore": "Un mundo astronave que orbita junto al Ojo del Terror. Tiene más videntes que ningún otro, entre ellos el célebre Eldrad Ulthran, y combate al Caos guiado por sus visiones del futuro.",
+      "historia": [
+        "Ulthwé es el mundo astronave más cercano al Ojo del Terror, la región donde nació Slaanesh. Esa cercanía ha despertado en sus habitantes grandes dones psíquicos: tiene más videntes y brujos que ningún otro, y su Consejo de Videntes intenta guiar el futuro de su pueblo.",
+        "Su vidente más famoso es Eldrad Ulthran, capaz de prever acontecimientos con siglos de antelación. Con el tiempo se unió a los Ynnari y ayudó a devolver la vida al primarca Roboute Guilliman.",
+        "Como debe defenderse sin descanso, Ulthwé mantiene grandes huestes de guardianes, soldados ciudadanos conocidos como los Guardianes Negros por el color de su armadura. Por algo la llaman Ulthwé la Condenada."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ulthwé",
+          "url": "https://wh40k.lexicanum.com/wiki/Ulthw%C3%A9"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#cfc39c",
         "accent2": "#4a4a4a"
@@ -2746,6 +3511,21 @@
       "parent": "aeldari",
       "lema": "Guardianes del borde de la galaxia",
       "lore": "Un mundo astronave muy estricto con la Senda: muchos de sus aeldari la abandonan y se hacen Rangers, exploradores solitarios que vigilan la periferia de la galaxia y vuelven a casa cuando hay guerra.",
+      "historia": [
+        "Alaitoc es uno de los mundos astronave más estrictos con la Senda. Por eso muchos de sus jóvenes acaban abandonándola para convertirse en exploradores que recorren la galaxia en solitario.",
+        "Esos exploradores nunca olvidan del todo su hogar y regresan cuando Alaitoc los necesita. Son los famosos Rangers, francotiradores que vigilan desde las sombras y avisan de las amenazas antes de que lleguen.",
+        "Sus colores son el azul y el amarillo. La trilogía «Path of the Eldar», de Gav Thorpe, transcurre en Alaitoc y es una buena forma de conocer a los aeldari desde dentro."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Alaitoc",
+          "url": "https://wh40k.lexicanum.com/wiki/Alaitoc"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#4f7fc4",
         "accent2": "#e3c04a"
@@ -2761,7 +3541,22 @@
       "lema": "El dolor es un arte; sé nuestro lienzo",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Los Oscuros rechazaron el Camino. Desde Commorragh lanzan incursiones para capturar esclavos: su sociedad necesita el sufrimiento ajeno para mantenerse viva.",
+      "lore": "Los aeldari que rechazaron la Senda y siguen viviendo para el exceso. Desde la ciudad oculta de Commorragh lanzan incursiones para capturar esclavos: el dolor ajeno los mantiene con vida.",
+      "historia": [
+        "Cuando nació Slaanesh, los aeldari de Commorragh, una ciudad escondida en la Telaraña (la red de túneles que une la galaxia por debajo de la realidad), sobrevivieron. Pero no cambiaron sus costumbres y lo pagan caro: Slaanesh les va robando el alma poco a poco.",
+        "Para no consumirse necesitan alimentarse del sufrimiento de otros seres. Por eso atacan mundos por sorpresa, capturan prisioneros y regresan a Commorragh. Su sociedad es una lucha constante por el poder entre cábalas de piratas, cultos de gladiadoras (las Brujas) y los Hemónculos, maestros de la carne.",
+        "Por encima de todos está Asdrubael Vect, el señor supremo de Commorragh. En la mesa son rapidísimos y frágiles: golpean fuerte, se retiran y castigan cualquier error del rival."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Drukhari",
+          "url": "https://wh40k.lexicanum.com/wiki/Drukhari"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Velocidad extrema y pegada de primer turno.",
       "tono": [
         "oscuro",
@@ -2823,7 +3618,22 @@
       "lema": "La última función siempre es la mejor",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Los Arlequines son la orden más antigua de los Aeldari: guerreros-acróbatas que sirven al Dios que Ríe y custodian los Portales de la Telaraña.",
+      "lore": "Guerreros-actores al servicio de Cegorach, el Dios que Ríe. Viajan por la Telaraña representando los mitos de su pueblo y aparecen en combate tan rápido como desaparecen.",
+      "historia": [
+        "Los Arlequines siguen a Cegorach, el único dios aeldari que escapó del nacimiento de Slaanesh, según la leyenda riéndose de él. Viajan por la Telaraña en compañías de guerreros que también son bailarines y actores.",
+        "Sus representaciones cuentan la historia de los aeldari, sobre todo la Caída, y son un rito sagrado. Custodian además la Biblioteca Negra, donde se guarda el saber prohibido sobre el Caos, y visitan por igual mundos astronave, Commorragh y exiliados: son de los pocos que tratan con todos los aeldari.",
+        "En batalla son acróbatas letales vestidos de colores llamativos, con figuras como el Solitario, que interpreta a Slaanesh en sus obras. Hoy se juegan dentro del ejército aeldari."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Harlequin",
+          "url": "https://wh40k.lexicanum.com/wiki/Harlequin"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Movimiento imposible: unidades que bailan entre disparos.",
       "tono": [
         "teatral",
@@ -2884,7 +3694,22 @@
       "lema": "Que despierte el Dios de los Muertos",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Los emisarios de Ynnead, el dios Aeldari que está despertando del reino de los muertos. Reclutan almas de todas las sendas para que su dios nazca.",
+      "lore": "Los seguidores de Ynnead, el dios aeldari de los muertos, que aún no ha despertado del todo. Reúnen a aeldari de todos los caminos con una promesa: vencer a Slaanesh.",
+      "historia": [
+        "Los aeldari creen que, cuando muera el último de ellos, sus almas formarán un nuevo dios, Ynnead, capaz de destruir a Slaanesh. Los Ynnari creen que no hay que esperar tanto: su profeta, Yvraine, murió y resucitó como Emisaria de Ynnead, y desde entonces predica que el dios puede despertar ya.",
+        "A su lado están el Visarca, su guardaespaldas, y el Yncarne, un avatar del propio dios. El gran vidente Eldrad Ulthran se unió a ellos y juntos lograron algo histórico: ayudar a devolver la vida al primarca Roboute Guilliman.",
+        "Reclutan aeldari de los mundos astronave, drukhari y arlequines por igual, así que sus fuerzas mezclan tropas de todos ellos."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Ynnari",
+          "url": "https://wh40k.lexicanum.com/wiki/Ynnari"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Mezcla de unidades Aeldari y Drukhari con resurrección.",
       "tono": [
         "místico",
@@ -2945,7 +3770,22 @@
       "lema": "Los cuerpos mueren. El metal es eterno",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Los amos originales de la galaxia despertaron de un sueño de sesenta millones de años y encontraron la casa ocupada. Sus cuerpos se reparan solos y sus armas deshacen la materia.",
+      "lore": "Una antigua raza que cambió sus cuerpos de carne por otros de metal viviente y durmió sesenta millones de años. Ahora despierta para recuperar la galaxia que considera suya.",
+      "historia": [
+        "Hace más de sesenta millones de años, los necrontyr eran un pueblo de vida breve que envidiaba la inmortalidad de los Ancestrales. Desesperados, aceptaron la oferta de los C'tan, seres estelares hambrientos de energía, que les dieron cuerpos de necrodermis, un metal viviente. A cambio perdieron sus almas.",
+        "Tras derrotar a los Ancestrales, los necrones se rebelaron contra los C'tan, los rompieron en fragmentos y se retiraron a dormir en sus mundos tumba. Ahora despiertan poco a poco, muchos con la mente dañada por el tiempo, y su antiguo rey, Szarekh, el Rey Silencioso, ha vuelto para reunir a sus dinastías.",
+        "En la mesa son lentos y muy difíciles de eliminar: sus guerreros se levantan una y otra vez gracias a sus protocolos de reanimación. Además son fáciles de pintar con metal y brillos verdes."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Necron",
+          "url": "https://wh40k.lexicanum.com/wiki/Necron"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Avance implacable: unidades duras que se regeneran.",
       "tono": [
         "imparable",
@@ -3014,7 +3854,22 @@
       "lema": "Por el Bien Supremo",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Una especie joven que descubrió el viaje espacial hace seis mil años y casi se destruye antes de unirse bajo el Bien Supremo. Ofrecen a las demás razas un lugar en su imperio... o su artillería.",
+      "lore": "Una especie joven y muy avanzada que se expande en nombre del Bien Supremo, una filosofía de unidad que ofrece a otros pueblos unirse a su imperio... o enfrentarse a sus cañones.",
+      "historia": [
+        "Hace unos seis mil años, los t'au eran un pueblo primitivo en guerra consigo mismo. Entonces aparecieron los Etéreos, una casta misteriosa que los unió bajo el Bien Supremo: la idea de que cada individuo debe sacrificarse por el bien común. Desde entonces su sociedad avanza a una velocidad asombrosa.",
+        "Se organizan en castas: la del Fuego (guerreros), la de Tierra (ingenieros), la del Agua (diplomáticos y comerciantes), la del Aire (pilotos) y los Etéreos, que gobiernan. Han incorporado a otras especies, como los kroot y los vespid, e incluso a humanos desertores.",
+        "En la mesa son el ejército de disparo por excelencia: armaduras de combate, drones y armas de largo alcance, pero muy débiles cuerpo a cuerpo. Su comandante más famoso, O'Shovah, «Farsight», acabó separándose del imperio."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: T'au",
+          "url": "https://wh40k.lexicanum.com/wiki/Portal:Tau"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Disparo a larga distancia puro: armaduras de crisis y drones.",
       "tono": [
         "tecnológico",
@@ -3082,6 +3937,21 @@
       "parent": "tau-empire",
       "lema": "El Bien Supremo, a su manera",
       "lore": "Los t'au que siguieron al comandante O'Shovah, «Farsight», cuando rompió con el Imperio T'au. Viven al otro lado de la Barrera de Damocles y prefieren el combate cuerpo a cuerpo con armaduras de batalla.",
+      "historia": [
+        "O'Shovah, conocido como el comandante Farsight, era un brillante general de la casta del Fuego. Durante una campaña más allá de la Barrera de Damocles encontró una espada antigua, empezó a desconfiar de los Etéreos y decidió no volver.",
+        "Con sus seguidores fundó los Enclaves de Farsight, una región independiente que defiende los ideales del Bien Supremo, pero a su manera y sin obedecer a los Etéreos. El Imperio T'au los considera renegados, aunque a veces ambos colaboran contra enemigos comunes.",
+        "A diferencia del resto de su pueblo, a los guerreros de Farsight les gusta el combate cercano con armaduras de batalla. La saga de novelas «Farsight», de Phil Kelly, cuenta su historia."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Farsight Enclaves",
+          "url": "https://wh40k.lexicanum.com/wiki/Farsight_Enclaves"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "color": {
         "accent": "#c8453b",
         "accent2": "#e8e4da"
@@ -3097,7 +3967,22 @@
       "lema": "El hambre no negocia",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "No son un ejército: son un hambre. Vienen de fuera de la galaxia, guiados por una Mente Enjambre que solo busca biomasa. Cada mundo que devoran se convierte en materia prima.",
+      "lore": "Enjambres de criaturas llegadas de fuera de la galaxia y dirigidas por una Mente Enjambre. Devoran toda la vida de cada planeta para crear más organismos y seguir avanzando.",
+      "historia": [
+        "Los tiránidos llegaron del espacio intergaláctico en enormes flotas enjambre de naves vivientes: Behemoth, Kraken, Leviatán... Todas sus criaturas, desde el pequeño termagante hasta el gigantesco tirano de enjambre, están unidas por la Mente Enjambre, una conciencia colectiva que dirige cada uno de sus movimientos.",
+        "Su objetivo es la biomasa. Cuando conquistan un mundo lo devoran hasta la roca y digieren los restos para crear nuevas criaturas adaptadas a sus enemigos. Su presencia provoca además la Sombra en la Disformidad, que bloquea las comunicaciones y la navegación psíquica de los humanos.",
+        "En la mesa pueden ser una marea de criaturas pequeñas, un puñado de monstruos enormes o ambas cosas. Si te gustan los alienígenas al estilo clásico del cine, esta es tu facción."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Tyranid",
+          "url": "https://wh40k.lexicanum.com/wiki/Tyranid"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Enjambre: muchas criaturas baratas que saturan.",
       "tono": [
         "horror",
@@ -3162,7 +4047,22 @@
       "lema": "La estrella hambrienta se acerca",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Primero llega el abrazo: un beso psíquico que convierte la lealtad en fe. Durante generaciones el culto crece bajo las minas hasta que se alza en revolución.",
+      "lore": "Cultos secretos nacidos dentro de las colonias humanas. Un genestealer infecta a sus víctimas, y sus descendientes adoran a los tiránidos como a dioses... hasta que se alzan en rebelión.",
+      "historia": [
+        "Todo empieza cuando un genestealer, una criatura tiránida, llega a un mundo humano y con su «beso» (una lengua que funciona como ovipositor) implanta su código genético en una víctima. Los hijos de esa persona nacen con rasgos alienígenas y una lealtad absoluta hacia el Patriarca del culto.",
+        "Durante generaciones el culto se esconde en minas, fábricas y barrios pobres. Cada generación parece más humana, hasta que algunos de sus miembros pueden infiltrarse en el gobierno o en el ejército. Los cultistas creen que unos «dioses de las estrellas» vendrán a salvarlos; en realidad, su revuelta sirve de faro a una flota enjambre.",
+        "En la mesa mezclan mineros armados con taladros, vehículos civiles y criaturas híbridas que aparecen por emboscada. Muy temático si te gustan las historias de conspiración y horror."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Genestealer Cult",
+          "url": "https://wh40k.lexicanum.com/wiki/Genestealer_Cult"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Emboscada y ocultación: unidades que salen de reservas.",
       "tono": [
         "conspirativo",
@@ -3224,7 +4124,22 @@
       "lema": "El contrato se cumple",
       "universo": "40k",
       "grupo": "Xenos",
-      "lore": "Los Kin: descendientes de colonos humanos perdidos, cuidados durante milenios por mentes-ancestro llamadas Votann. Son mineros, comerciantes y artilleros profesionales.",
+      "lore": "Los Kin, descendientes de antiguos colonos humanos adaptados a la vida en el espacio profundo. Mineros, comerciantes y mercenarios guiados por los Votann, mentes artificiales ancestrales.",
+      "historia": [
+        "Los Kin son abhumanos: descienden de colonos que se adaptaron a mundos mineros durante la Edad Oscura de la Tecnología. Bajos, robustos y longevos, conservaron su tecnología avanzada mientras el resto de la humanidad la perdía.",
+        "Los guían los Votann, grandes inteligencias artificiales a las que veneran como antepasados y que guardan el conocimiento de su pueblo. Sus Ligas son confederaciones de fortalezas y naves mineras que funcionan como empresas: negocian contratos, defienden sus yacimientos y saldan sus agravios con armas muy avanzadas.",
+        "En la mesa son resistentes y disparan bien, con tropas de élite blindadas y vehículos de minería convertidos en tanques. Una buena opción si te gustan los enanos espaciales."
+      ],
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Leagues of Votann",
+          "url": "https://wh40k.lexicanum.com/wiki/Leagues_of_Votann"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: los ejércitos",
+          "url": "https://warhammer40000.com/the-armies/"
+        }
+      ],
       "estilo_juego": "Disparo duro y sinergias de contrato.",
       "tono": [
         "pragmático",

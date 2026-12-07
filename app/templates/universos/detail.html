@@ -1,6 +1,7 @@
 {% extends 'base.html' %}
 {% from 'macros/seo.html' import meta %}
 {% from 'macros/cards.html' import faction_card %}
+{% from 'macros/ui.html' import fuentes %}
 {% block title %}{{ universe.nombre }} — Guía del Neófito{% endblock %}
 {% block meta %}{{ meta(universe.nombre, universe.descripcion, request.path) }}{% endblock %}
 {% block content %}
@@ -12,6 +13,14 @@
   <p class="universe-period">{{ universe.estadisticas.facciones }} facciones jugables · {{ universe.estadisticas.libros }} libros en la guía</p>
   <ul class="concept-list">{% for c in universe.conceptos_clave %}<li>{{ c }}</li>{% endfor %}</ul>
 </section>
+{% if universe.historia %}
+<section class="section">
+  <h2 class="section-title">La historia en pocas palabras</h2>
+  {% for parrafo in universe.historia %}<p class="faction-lore">{{ parrafo }}</p>{% endfor %}
+  {% if universe.puerta_de_entrada %}<p class="universe-entry"><strong>Por dónde empezar:</strong> {{ universe.puerta_de_entrada }}</p>{% endif %}
+  {{ fuentes(universe.fuentes) }}
+</section>
+{% endif %}
 <section class="section section-alt">
   <h2 class="section-title">Facciones de {{ universe.alias }}</h2>
   <div class="grid grid-cards">{% for fac in factions %}{{ faction_card(fac) }}{% endfor %}</div>

@@ -32,3 +32,16 @@
 {% macro faction_link(slug, nombre) %}
   <a href="{{ url_for('facciones.detail', slug=slug) }}" class="chip-link">{{ nombre }}</a>
 {% endmacro %}
+
+{# Fuentes externas del lore ([{titulo, url}]): se abren en otra pestaña y sin enviar el referer. #}
+{% macro fuentes(lista) %}
+{% if lista %}
+<aside class="sources" aria-labelledby="fuentes-titulo">
+  <h3 id="fuentes-titulo" class="sources-title">Para saber más</h3>
+  <p class="sources-note">Fuentes en inglés para contrastar y ampliar lo que cuenta esta guía.</p>
+  <ul class="source-list">
+    {% for f in lista %}<li><a href="{{ f.url }}" target="_blank" rel="noopener noreferrer">{{ f.titulo }}</a></li>{% endfor %}
+  </ul>
+</aside>
+{% endif %}
+{% endmacro %}

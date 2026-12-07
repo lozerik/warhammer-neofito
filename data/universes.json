@@ -5,18 +5,41 @@
       "slug": "warhammer-40000",
       "nombre": "Warhammer 40,000",
       "alias": "Warhammer 40K",
-      "eslogan": "En el cuadrigesimal primer milenio, la galaxia entera arde.",
-      "periodo": "M41-42",
-      "descripcion": "El Imperio de la Humanidad.",
+      "eslogan": "En la oscuridad del lejano futuro, solo hay guerra.",
+      "periodo": "Milenios 41.º y 42.º (M41–M42)",
+      "descripcion": "Ciencia ficción gótica en el año 40.000: un Imperio humano fanático y en decadencia resiste rodeado de alienígenas, herejes y demonios.",
+      "historia": [
+        "Estamos en el 41.º milenio. La humanidad se ha extendido por un millón de mundos, pero no vive una edad de oro: el Imperio es una teocracia burocrática, desconfiada y brutal que adora como a un dios al Emperador, un ser casi muerto que lleva diez mil años sentado en el Trono Dorado de Terra. Su poder psíquico guía a las naves a través de la disformidad (el Warp), una dimensión de energía pura sin la que no se podría viajar entre las estrellas.",
+        "La disformidad es también el hogar de los Dioses del Caos: Khorne, Nurgle, Tzeentch y Slaanesh, nacidos de las emociones de los seres vivos. Hace diez mil años corrompieron a Horus, el hijo favorito del Emperador, y la guerra civil que siguió, la Herejía de Horus, dejó al Emperador en su trono y a media galaxia convertida en enemiga.",
+        "A todo esto se suman alienígenas de todo tipo: orkos que viven para pelear, aeldari en declive, necrones que despiertan de un sueño de millones de años, tiránidos que devoran planetas y t'au que prometen un futuro mejor. Desde que la Gran Grieta (Cicatrix Maledictum) partió la galaxia en dos, el primarca Roboute Guilliman ha vuelto a la vida para intentar salvar lo que queda. Es un universo de tono sombrío y exagerado («grimdark»), donde no hay buenos claros: solo bandos que luchan por sobrevivir."
+      ],
       "tono": [
-        "grimdark"
+        "grimdark",
+        "épico",
+        "gótico"
       ],
       "acento": "#c8a24a",
       "conceptos_clave": [
-        "Emperador"
+        "Emperador",
+        "Imperio de la Humanidad",
+        "Disformidad (Warp)",
+        "Dioses del Caos",
+        "Herejía de Horus",
+        "Space Marines",
+        "Gran Grieta"
       ],
       "facciones_destacadas": [],
-      "puerta_de_entrada": "Ciencia ficcion oscura."
+      "puerta_de_entrada": "Ciencia ficción oscura y bélica. Si te gustan las historias de guerra épicas, el horror gótico o los imperios en decadencia, empieza por los Space Marines o por la novela «Eisenhorn: Xenos».",
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Imperium of Man",
+          "url": "https://wh40k.lexicanum.com/wiki/Imperium_of_Man"
+        },
+        {
+          "titulo": "Web oficial de Warhammer 40,000: la ambientación",
+          "url": "https://warhammer40000.com/the-setting/"
+        }
+      ]
     },
     {
       "id": "aos",
@@ -25,16 +48,39 @@
       "alias": "Age of Sigmar",
       "eslogan": "Los Reinos Mortales resisten.",
       "periodo": "Era de Sigmar",
-      "descripcion": "Tras la destruccion del Mundo Que Fue.",
+      "descripcion": "Fantasía épica tras el fin del Mundo que Fue: dioses, monstruos y héroes inmortales luchan por los ocho Reinos Mortales.",
+      "historia": [
+        "Age of Sigmar nace de las cenizas de Warhammer Fantasy. Aquel mundo, el «Mundo que Fue», fue destruido por el Caos; Sigmar, aferrado a sus restos, vagó por el vacío hasta encontrar los Reinos Mortales. Son ocho reinos, cada uno ligado a un tipo de magia: Fuego (Aqshy), Vida (Ghyran), Muerte (Shyish), Metal (Chamon), Bestias (Ghur), Cielos (Azyr), Luz (Hysh) y Sombras (Ulgu).",
+        "En la Era del Mito, Sigmar y otros dioses formaron un gran panteón y levantaron civilizaciones prósperas. Aquella alianza se rompió, el Caos invadió los reinos y comenzó la Era del Caos, siglos de tiranía en los que Sigmar se encerró en Azyr. Allí forjó a los Stormcast Eternals, guerreros inmortales hechos con las almas de héroes caídos, y con ellos abrió la Era de Sigmar.",
+        "Hoy las Ciudades de Sigmar intentan recolonizar las tierras salvajes mientras el Caos, los muertos de Nagash y los pueblos de la Destrucción las amenazan. Todas las facciones se reparten en cuatro Grandes Alianzas (Orden, Caos, Muerte y Destrucción), lo que ayuda mucho a saber quién es quién. Es fantasía heroica, más colorida y mitológica que 40K, aunque igual de brutal."
+      ],
       "tono": [
-        "fantasia"
+        "fantasía épica",
+        "mitológico",
+        "heroico"
       ],
       "acento": "#6ab7ff",
       "conceptos_clave": [
-        "Sigmar"
+        "Sigmar",
+        "Reinos Mortales",
+        "Grandes Alianzas",
+        "Stormcast Eternals",
+        "Nagash",
+        "Era del Caos",
+        "Realmgates"
       ],
       "facciones_destacadas": [],
-      "puerta_de_entrada": "Fantasia clasica."
+      "puerta_de_entrada": "Fantasía épica con dioses y monstruos. Si te gustan los mundos míticos y los ejércitos muy distintos entre sí, empieza por los Stormcast Eternals o por la novela «Soul Wars».",
+      "fuentes": [
+        {
+          "titulo": "Lexicanum: Mortal Realms",
+          "url": "https://ageofsigmar.lexicanum.com/wiki/Mortal_Realms"
+        },
+        {
+          "titulo": "Web oficial de Age of Sigmar: los Reinos Mortales",
+          "url": "https://ageofsigmar.com/explore-the-mortal-realms/"
+        }
+      ]
     }
   ]
 }

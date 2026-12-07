@@ -300,3 +300,16 @@ mark{background:var(--accent);color:var(--bg-0);border-radius:2px;padding:0 .1em
   #sgResult{position:absolute;inset:0;padding:2rem}
   .sg-actions{display:none}
 }
+
+/* Lore: resumen destacado, párrafos de historia y fuentes externas («Para saber más») */
+.faction-lore + .faction-lore{margin-top:var(--space-4)}
+.faction-lore--resumen{font-size:1.15rem;color:var(--fg-0);border-left:3px solid var(--accent);padding-left:var(--space-4)}
+.universe-entry{max-width:780px;margin-top:var(--space-5);padding:var(--space-4);background:var(--bg-1);border:1px solid var(--border);border-radius:var(--radius-s)}
+.sources{max-width:780px;margin-top:var(--space-6);padding-top:var(--space-4);border-top:1px solid var(--border)}
+.sources-title{font-size:1rem;margin:0 0 var(--space-2);color:var(--accent)}
+.sources-note{font-size:.85rem;color:var(--fg-2);margin:0 0 var(--space-3)}
+.source-list{margin:0;padding-left:1.2rem}
+.source-list li{margin-bottom:var(--space-2)}
+.source-list a{color:var(--fg-1);text-decoration:underline;text-underline-offset:2px}
+.source-list a:hover,.source-list a:focus-visible{color:var(--accent)}
+.source-list a::after{content:" ↗";font-size:.8em}

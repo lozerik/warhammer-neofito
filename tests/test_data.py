@@ -97,3 +97,45 @@ def test_cronologia_cita_terminos_del_glosario():
     rotos = [(linea, ev["id"], s) for linea, ev in _eventos()
              for s in ev.get("terminos", []) if s not in glosario]
     assert not rotos, f"Eventos que citan términos inexistentes: {rotos}"
+
+
+# ---------------------------------------------------------------- lore y fuentes
+_LEXICANUM = ("https://wh40k.lexicanum.com/wiki/", "https://ageofsigmar.lexicanum.com/wiki/")
+
+
+def _problemas_de_lore(item, max_resumen=None):
+    """Lista de problemas del lore de una facción o universo (vacía si está bien)."""
+    problemas = []
+    historia = item.get("historia", [])
+    if not 2 <= len(historia) <= 3 or not all(isinstance(p, str) and len(p) > 80 for p in historia):
+        problemas.append("historia: hacen falta 2-3 párrafos de texto")
+    if max_resumen and len(item.get("lore", "")) > max_resumen:
+        problemas.append(f"lore: el resumen pasa de {max_resumen} caracteres")
+    fuentes = item.get("fuentes", [])
+    if not all(f.get("titulo") and f.get("url", "").startswith("https://") for f in fuentes):
+        problemas.append("fuentes: cada una necesita título y URL https")
+    if not any(f.get("url", "").startswith(_LEXICANUM) for f in fuentes):
+        problemas.append("fuentes: falta el artículo de Lexicanum")
+    return problemas
+
+
+def test_todas_las_facciones_tienen_historia_y_fuentes():
+    """El resumen (lore) sale en tarjetas y en la meta descripción: debe ser breve."""
+    malas = {f["slug"]: p for f in _facciones() if (p := _problemas_de_lore(f, max_resumen=240))}
+    assert not malas, malas
+
+
+def test_fuentes_de_cada_faccion_son_de_su_universo():
+    universo = {f["slug"]: f.get("universo") for f in _facciones() if not f.get("parent")}
+    dominio = {"40k": "wh40k.lexicanum.com", "aos": "ageofsigmar.lexicanum.com"}
+    malas = []
+    for f in _facciones():
+        esperado = dominio[universo[f.get("parent") or f["slug"]]]
+        if not any(esperado in x["url"] for x in f.get("fuentes", [])):
+            malas.append(f["slug"])
+    assert not malas
+
+
+def test_universos_tienen_historia_y_fuentes():
+    malos = {u["id"]: p for u in load("universes.json")["universes"] if (p := _problemas_de_lore(u))}
+    assert not malos, malos
