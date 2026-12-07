@@ -269,6 +269,26 @@ def test_fuentes_locales_se_sirven(client):
         r.close()
 
 
+# ---------------------------------------------------------------- PDF del plan "Cómo empezar"
+def test_empezar_carga_el_pdf_tematico(client):
+    html = client.get("/empezar/").get_data(as_text=True)
+    assert "js/plan-pdf.js" in html
+    assert 'data-fuentes-pdf="/static/fonts/pdf/"' in html
+    nombres = json.loads(re.search(r'id="sgNombres">(.*?)</script>', html, re.S).group(1))
+    assert nombres["inquisicion"] and nombres["stormcast-eternals"]
+
+
+def test_fuentes_del_pdf_se_sirven_como_ttf(client):
+    """plan-pdf.js incrusta estas TTF (jsPDF no admite woff2)."""
+    js = client.get("/static/js/plan-pdf.js").get_data(as_text=True)
+    archivos = set(re.findall(r"'([\w-]+\.ttf)'", js))
+    assert {"cinzel-bold.ttf", "inter-regular.ttf", "inter-bold.ttf"} <= archivos
+    for archivo in archivos:
+        r = client.get(f"/static/fonts/pdf/{archivo}")
+        assert r.status_code == 200 and r.data[:4] == b"\x00\x01\x00\x00", archivo
+        r.close()
+
+
 # ---------------------------------------------------------------- SEO
 def _urls_sitemap(client):
     import xml.etree.ElementTree as ET

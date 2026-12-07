@@ -2,7 +2,7 @@
  * starter.js — Asistente ramificado "Cómo empezar".
  * Lee el árbol de data/starter-guide.json (embebid en #sgData), recorre nodos con
  * ramificaciones (ROUTE:tabla y set), genera un plan personalizado, lo guarda en
- * localStorage y permite exportarlo a PDF (jsPDF), texto o impresión.
+ * localStorage y permite exportarlo a PDF temático (plan-pdf.js + jsPDF), texto o impresión.
  */
 (function () {
   'use strict';
@@ -10,6 +10,10 @@
   let DATA = {};
   try { DATA = JSON.parse((document.getElementById('sgData') || {}).textContent || '{}'); } catch (e) { DATA = {}; }
   if (!DATA.nodos) return;
+
+  // Nombres de las facciones (slug -> nombre) para mostrar "Ultramarines" y no "/facciones/ultramarines".
+  let NOMBRES = {};
+  try { NOMBRES = JSON.parse((document.getElementById('sgNombres') || {}).textContent || '{}'); } catch (e) { NOMBRES = {}; }
 
   const LS_KEY = 'neofito_starter_plan';
   const wizard = document.getElementById('sgWizard');
@@ -28,6 +32,9 @@
 
   // ---------- utilidades ----------
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // Precio orientativo con una sola tilde, venga o no en el dato ("~90 €" o "8 €").
+  const aprox = v => (String(v).startsWith('~') ? String(v) : '~' + v);
+  const nombreFaccion = slug => NOMBRES[slug] || slug;
   function uniEfectivo() { return perfil.universo === 'cualquiera' || !perfil.universo ? '40k' : perfil.universo; }
 
   function siguienteDe(opcion) {
@@ -131,7 +138,7 @@
       <article class="sg-block">
         <h3>b) Tu primera compra</h3>
         <p><strong>Producto:</strong> ${esc(r.formato.producto)} (<strong>${esc(r.formato.coste)}</strong>).</p>
-        <p class="sg-alt">Alternativa más barata: ${esc(r.formato.alt)} (~${esc(r.formato.coste_alt)}).</p>
+        <p class="sg-alt">Alternativa más barata: ${esc(r.formato.alt)} (${esc(aprox(r.formato.coste_alt))}).</p>
         <p><strong>Miniaturas:</strong> ${esc(r.formato.minis)} · <strong>Espacio:</strong> ${esc(r.formato.espacio)} · <strong>Tiempo:</strong> ${esc(r.formato.tiempo)}</p>
         <a class="btn btn-primary" href="${esc(r.formato.url)}">${esc(r.formato.etiqueta)}</a>
       </article>
@@ -154,8 +161,10 @@
 
       <article class="sg-block">
         <h3>e) Tu facción y formato</h3>
-        <p>Te encaja <a href="/facciones/${esc(r.faccionSlug)}">esta facción</a> en el formato <strong>${esc(r.formato.nombre)}</strong>.
-        ${r.formatoId === 'killteam' ? 'Consulta la <a href="/kill-team/">guía de Kill Team</a>.' : 'Cuando domines la caja, da el salto a <a href="/kill-team/">Kill Team</a> o amplía tu ejército.'}</p>
+        <p>Te encaja <a href="/facciones/${esc(r.faccionSlug)}">${esc(nombreFaccion(r.faccionSlug))}</a> en el formato <strong>${esc(r.formato.nombre)}</strong>.
+        ${r.formatoId === 'killteam' ? 'Consulta la <a href="/kill-team/">guía de Kill Team</a>.'
+          : r.uni === 'aos' ? 'Cuando domines la caja, amplía tu ejército con una segunda caja de tu facción.'
+          : 'Cuando domines la caja, da el salto a <a href="/kill-team/">Kill Team</a> o amplía tu ejército.'}</p>
         <p><a class="btn btn-ghost" href="/quiz/">Afinar con el quiz de facción</a></p>
       </article>
 
@@ -179,7 +188,7 @@
     L.push('FORMATO: ' + r.formato.nombre + ' (' + r.formato.coste + ')');
     L.push('  ' + r.formato.descripcion);
     L.push('  Primera compra: ' + r.formato.producto);
-    L.push('  Alternativa barata: ' + r.formato.alt + ' (~' + r.formato.coste_alt + ')');
+    L.push('  Alternativa barata: ' + r.formato.alt + ' (' + aprox(r.formato.coste_alt) + ')');
     L.push('');
     L.push('RECOMENDACIONES:');
     L.push('  Libro: ' + r.media.libro);
@@ -189,7 +198,7 @@
     L.push('RUTA DE 30 DÍAS:');
     r.plan.forEach(s => { L.push('  ' + s.titulo); s.hitos.forEach(h => L.push('    - ' + h)); });
     L.push('');
-    L.push('FACCIÓN SUGERIDA: /facciones/' + r.faccionSlug);
+    L.push('FACCIÓN SUGERIDA: ' + nombreFaccion(r.faccionSlug) + ' (/facciones/' + r.faccionSlug + ')');
     L.push('FORMATO: ' + r.formato.nombre + ' -> ' + r.formato.url);
     if (r.nota) { L.push(''); L.push('NOTA: ' + r.nota); }
     return L.join('\n');
@@ -206,17 +215,23 @@
       URL.revokeObjectURL(a.href);
     });
     document.getElementById('sgPrint').addEventListener('click', () => window.print());
-    document.getElementById('sgPdf').addEventListener('click', () => {
-      if (!window.jspdf || !window.jspdf.jsPDF) { alert('No se pudo cargar jsPDF. Usa "Descargar .txt" o "Imprimir".'); return; }
-      const doc = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
-      const lines = doc.splitTextToSize(txt, 180);
-      let y = 15;
-      lines.forEach(line => {
-        if (y > 285) { doc.addPage(); y = 15; }
-        doc.text(line, 15, y);
-        y += 6;
-      });
-      doc.save('plan-warhammer.pdf');
+    document.getElementById('sgPdf').addEventListener('click', async (ev) => {
+      const boton = ev.currentTarget;
+      if (!window.jspdf || !window.jspdf.jsPDF || !window.PlanPDF) {
+        alert('No se pudo cargar el generador de PDF. Usa "Descargar .txt" o "Imprimir".');
+        return;
+      }
+      const texto = boton.textContent;
+      boton.disabled = true;
+      boton.textContent = 'Sellando el pergamino…';
+      try {
+        await window.PlanPDF.descargar(r, { nombres: NOMBRES, rutaFuentes: resultBox.dataset.fuentesPdf });
+      } catch (e) {
+        alert('No se pudo generar el PDF. Usa "Descargar .txt" o "Imprimir".');
+      } finally {
+        boton.disabled = false;
+        boton.textContent = texto;
+      }
     });
     document.getElementById('sgRestart').addEventListener('click', reiniciar);
   }
@@ -256,15 +271,15 @@
 
   // Renderiza un resultado ya guardado sin recalcular.
   function mostrarResultadoDesde(r) {
-    const formato = r.formato;
     resultBox.innerHTML = `
       <h2 class="section-title">Tu plan guardado</h2>
       <pre class="sg-pre">${esc(planTexto(r))}</pre>
       <div class="card-actions sg-actions">
+        <button type="button" class="btn btn-primary" id="sgPdf">⬇ Descargar PDF</button>
+        <button type="button" class="btn btn-ghost" id="sgTxt">⬇ Descargar .txt</button>
         <button type="button" class="btn btn-ghost" id="sgPrint">🖨 Imprimir</button>
         <button type="button" class="btn btn-ghost" id="sgRestart">↺ Rehacer test</button>
       </div>`;
-    document.getElementById('sgPrint').addEventListener('click', () => window.print());
-    document.getElementById('sgRestart').addEventListener('click', reiniciar);
+    enlazarAcciones(r);
   }
 })();

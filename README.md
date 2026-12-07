@@ -67,4 +67,6 @@ Las fuentes están en inglés porque no hay equivalentes oficiales en español. 
 | `app/facets.py` | Contadores del buscador por facetas |
 | `data/*.json` | Todo el contenido de la guía |
 | `static/fonts/` | Fuentes Cinzel e Inter alojadas en local (licencia SIL OFL 1.1), sin llamadas a Google Fonts |
+| `static/fonts/pdf/` | Las mismas fuentes en TTF estático, para incrustarlas en el PDF del plan de "Cómo empezar" (jsPDF no admite woff2) |
+| `static/js/plan-pdf.js` | PDF temático del plan: pergamino, fecha imperial en 40K o juramento de Azyrheim en AoS, y sello de lacre |
 | `instance/` | SQLite con los mensajes del formulario de contacto (no se sube a git) |
