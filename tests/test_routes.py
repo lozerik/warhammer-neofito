@@ -210,6 +210,26 @@ def test_ficha_muestra_historia_completa_y_fuentes(client):
     assert 'href="https://wh40k.lexicanum.com/wiki/Death_Guard"' in html
 
 
+def test_ficha_de_faccion_enlaza_sus_libros(client):
+    html = client.get("/facciones/death-guard").get_data(as_text=True)
+    assert "Con resumen en esta guía" in html
+    assert 'href="/libros/lords-of-silence"' in html
+
+
+# ---------------------------------------------------------------- libros
+def test_ficha_de_libro_muestra_resumen_sin_spoilers(client):
+    libro = next(b for b in _load("books.json")["libros"] if b["slug"] == "dominion")
+    html = client.get("/libros/dominion").get_data(as_text=True)
+    assert "De qué va (sin spoilers)" in html
+    for parrafo in libro["resumen"]:
+        assert parrafo.split(",")[0] in html
+
+
+def test_libro_sin_facciones_no_muestra_la_seccion(client):
+    html = client.get("/libros/bloodlines").get_data(as_text=True)
+    assert "Facciones vinculadas" not in html
+
+
 def test_enlaces_externos_del_lore_no_filtran_el_referer(client):
     """Todo enlace externo de las fichas abre en otra pestaña con noopener noreferrer."""
     malos = []

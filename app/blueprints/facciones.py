@@ -3,6 +3,7 @@ from flask import Blueprint, abort, jsonify, render_template, request
 
 from ..data_loader import (
     get_all_factions_raw,
+    get_books,
     get_faction_options,
     get_faction_stats,
     get_factions,
@@ -55,4 +56,5 @@ def detail(slug):
         abort(404)
     # Nombre de cada facción con ficha: lo que no esté aquí se muestra como texto, sin enlace.
     nombres = {f["slug"]: f["nombre"] for f in get_all_factions_raw()}
-    return render_template("facciones/detail.html", fac=fac, nombres=nombres)
+    # Libros del catálogo que citan esta facción: enlazan a su ficha con resumen sin spoilers.
+    return render_template("facciones/detail.html", fac=fac, nombres=nombres, libros=get_books(faccion=slug))

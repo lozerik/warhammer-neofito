@@ -35,14 +35,14 @@
     },
     {
       "id": "ruta-aos",
-      "nombre": "Ruta Age of Sigmar: de los reinos a la Skaventide",
+      "nombre": "Ruta Age of Sigmar: de cero a los Reinos Mortales",
       "universo": "aos",
       "descripcion": "Para quien quiere entrar en Age of Sigmar desde cero. Empieza por la novela oficial de entrada y amplía a las facciones principales.",
       "duracion_estimada": "Unas 12 semanas",
       "libros": [
         "soul-wars",
-        "realmsgate-anthology",
-        "mortal-gods",
+        "gods-and-mortals",
+        "dominion",
         "the-realmgate-wars",
         "realmslayer",
         "gotrek-and-felix-trollslayer"
@@ -66,17 +66,17 @@
       "id": "herejia-de-horus",
       "nombre": "Orden de lectura de la Herejía de Horus",
       "universo": "heresy",
-      "descripcion": "La ruta canónica para recorrer la saga completa: desde la Gran Cruzada hasta el Sitio de Terra. Incluye los tomos esenciales en orden narrativo oficial.",
+      "descripcion": "La ruta canónica para recorrer la saga: desde la Gran Cruzada hasta el Sitio de Terra. Incluye los tomos esenciales en el orden de publicación de la serie.",
       "duracion_estimada": "Entre 1 y 2 años, según ritmo",
       "libros": [
         "horus-rising",
         "false-gods",
         "galaxy-in-flames",
         "fulgrim",
+        "tales-of-heresy",
         "a-thousand-sons",
         "the-first-heretic",
         "know-no-fear",
-        "tales-of-heresy",
         "betrayer",
         "master-of-mankind",
         "the-solar-war"

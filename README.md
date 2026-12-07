@@ -54,6 +54,8 @@ Los tests usan la configuración `testing`, con una base de datos en memoria: no
 
 Cada facción de `data/factions.json` tiene un resumen breve (`lore`, que se usa en tarjetas y en la meta descripción), una `historia` de 2–3 párrafos sencillos y unas `fuentes` para contrastarla: el artículo de Lexicanum y la web oficial del juego. Los universos de `data/universes.json` también tienen `historia` y `fuentes`. Los tests comprueban que no falte nada de esto.
 
+Cada libro de `data/books.json` tiene una `sinopsis` de una o dos frases y un `resumen` sin spoilers de 2–3 párrafos: solo la premisa, el tono y desde dónde leerlo, nada de lo que ocurra pasado el planteamiento.
+
 Las fuentes están en inglés porque no hay equivalentes oficiales en español. Si añades una facción, enlaza su artículo de Lexicanum (`wh40k.lexicanum.com` o `ageofsigmar.lexicanum.com`).
 
 ## Estructura

@@ -15,7 +15,10 @@
       <div class="card-actions">{{ reading_button(book.slug) }}</div>
     </div>
   </div>
-  <h2 class="section-title">Sinopsis</h2><p>{{ book.sinopsis }}</p>
+  <h2 class="section-title">De qué va (sin spoilers)</h2>
+  <p class="book-summary-lead">{{ book.sinopsis }}</p>
+  {# Solo la premisa y el tono: nada que ocurra pasada la primera parte del libro. #}
+  {% for parrafo in book.resumen %}<p class="book-summary">{{ parrafo }}</p>{% endfor %}
   <h2 class="section-title">Por dónde empezar</h2><p>{{ book.donde_empezar }}</p>
   {% if book.facciones %}<h2 class="section-title">Facciones vinculadas</h2>
     <div class="tag-row">{% for slug in book.facciones %}{% if slug in facciones %}{{ faction_link(slug, facciones[slug]) }}{% else %}<span class="chip-link">{{ slug.replace('-',' ').title() }}</span>{% endif %}{% endfor %}</div>{% endif %}

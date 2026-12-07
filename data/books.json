@@ -16,10 +16,16 @@
       "orden_en_saga": 1,
       "facciones": [
         "space-marines",
+        "sons-of-horus",
         "chaos-space-marines"
       ],
       "nivel": "novato",
-      "sinopsis": "Horus, hijo favorito del Emperador, acaba de ganar la mayor guerra del Imperio. Todo empieza a torcerse en Davin.",
+      "sinopsis": "Horus, recién nombrado Señor de la Guerra, dirige la Gran Cruzada en nombre del Emperador. Lo vemos a través del capitán Garviel Loken.",
+      "resumen": [
+        "Han pasado más de dos siglos desde que empezó la Gran Cruzada, la guerra con la que el Emperador quiere reunir a toda la humanidad bajo su mando. El Emperador ha vuelto a Terra y ha nombrado Señor de la Guerra a Horus, primarca de los Luna Wolves, para que termine el trabajo. La novela sigue a Garviel Loken, un capitán que acaba de entrar en el Mournival, el círculo de consejeros más cercano de Horus.",
+        "Es un libro de guerra y de política: campañas contra mundos humanos que no quieren unirse al Imperio y contra alienígenas, y la llegada de los «rememoradores», artistas y cronistas civiles que acompañan a la flota. Bajo la gloria se intuyen tensiones y logias secretas, pero todo está aún por estallar.",
+        "Es la puerta de entrada a la saga más famosa de Black Library. Saber que Horus acabará traicionando al Emperador (es la premisa de toda la serie) no estropea nada: la gracia está en ver cómo empieza todo."
+      ],
       "donde_empezar": "Es la primera novela de la saga: el punto de partida natural.",
       "tags": [
         "guerra-civil",
@@ -32,16 +38,21 @@
     {
       "slug": "false-gods",
       "titulo": "False Gods",
-      "autor": "James Swallow",
+      "autor": "Graham McNeill",
       "universo": "heresy",
       "saga": "The Horus Heresy",
       "orden_en_saga": 2,
       "facciones": [
         "space-marines",
+        "sons-of-horus",
         "chaos-space-marines"
       ],
       "nivel": "novato",
-      "sinopsis": "La verdad sobre Davin empieza a filtrarse. Loken intenta encontrar respuestas donde la fe imperial se enfrenta a algo más antiguo.",
+      "sinopsis": "Horus cae gravemente herido en la luna de Davin, y la lucha por salvarle pone en juego mucho más que su vida.",
+      "resumen": [
+        "Continuación directa de Horus Rising. La flota de Horus vuelve a Davin, un mundo que había pacificado años atrás, para sofocar una rebelión. Allí el Señor de la Guerra cae gravemente herido, y ni los mejores médicos de la Legión saben cómo curarle.",
+        "Mientras Loken y sus hermanos intentan salvar a su primarca, algunos consejeros y las logias secretas aprovechan la crisis. Es el libro en el que la Herejía empieza a tomar forma."
+      ],
       "donde_empezar": "Continúa directamente a Horus Rising.",
       "tags": [
         "fe",
@@ -60,11 +71,16 @@
       "orden_en_saga": 3,
       "facciones": [
         "space-marines",
+        "sons-of-horus",
         "chaos-space-marines"
       ],
       "nivel": "intermedio",
-      "sinopsis": "La guerra civil estalla por fin. Horus se muestra tal como es, y la galaxia arde con él.",
-      "donde_empezar": "Tercer tomo de la trilogía inicial.",
+      "sinopsis": "Horus reúne cuatro Legiones para aplastar la rebelión de Isstvan III. El libro en el que la Herejía estalla.",
+      "resumen": [
+        "Cierra la trilogía inicial de la saga. Horus convoca a cuatro Legiones de Space Marines para aplastar una revuelta en el mundo de Isstvan III, y Loken y sus amigos sienten que algo no encaja en las órdenes de su primarca.",
+        "Es la novela en la que las sospechas de los libros anteriores se convierten en guerra abierta. Más corta y directa que las dos primeras, y con mucha acción."
+      ],
+      "donde_empezar": "Cierra la trilogía inicial: léelo después de Horus Rising y False Gods.",
       "tags": [
         "guerra-civil",
         "batallas",
@@ -85,7 +101,12 @@
         "emperors-children"
       ],
       "nivel": "intermedio",
-      "sinopsis": "La caída más hermosa y la más espantosa: los Hijos del Emperador persiguen la perfección hasta el extremo.",
+      "sinopsis": "Los Emperor's Children buscan la perfección en todo. Un arma alienígena y una vieja amistad entre primarcas ponen esa búsqueda a prueba.",
+      "resumen": [
+        "Cuenta la historia de Fulgrim, primarca de los Emperor's Children, una Legión obsesionada con la perfección. Empieza con la guerra contra los laer, una especie alienígena, y sigue a la Legión, a sus oficiales y a los artistas que la acompañan durante los años previos a la gran traición.",
+        "Su centro emocional es la amistad entre Fulgrim y Ferrus Manus, primarca de los Iron Hands, y cómo el orgullo puede estropear incluso lo más bello.",
+        "Transcurre en paralelo a los tres primeros libros de la saga y se puede leer justo después de ellos."
+      ],
       "donde_empezar": "Historia autocontenida de una Legión.",
       "tags": [
         "caída",
@@ -108,7 +129,12 @@
         "space-wolves"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Magnus el Rojo intenta advertir al Emperador con magia. El precio de avisar es perderlo todo.",
+      "sinopsis": "Magnus el Rojo y su Legión de psíquicos defienden el uso de la magia ante un Imperio que desconfía de ella.",
+      "resumen": [
+        "Magnus el Rojo y sus Thousand Sons son la Legión de los psíquicos: estudian la disformidad y usan sus poderes como cualquier otra arma. Esa afición los ha vuelto sospechosos para otras Legiones, y en el Concilio de Nikaea el Emperador tendrá que decidir si la hechicería tiene sitio en su Imperio.",
+        "Es un libro sobre el conocimiento, el orgullo y las buenas intenciones. Ayuda a entender a los Thousand Sons de 40K y su rivalidad con los Space Wolves.",
+        "Se puede leer de forma bastante independiente. Su historia se cuenta también desde el lado de los Space Wolves en Prospero Burns, de Dan Abnett."
+      ],
       "donde_empezar": "Historia autocontenida de una Legión.",
       "tags": [
         "tragedia",
@@ -131,6 +157,11 @@
       ],
       "nivel": "intermedio",
       "sinopsis": "¿Quién encendió realmente la Herejía? Los Portadores de la Palabra fueron humillados, y de esa humillación nació un evangelio.",
+      "resumen": [
+        "Antes de la Herejía, los Word Bearers de Lorgar eran la Legión más devota: adoraban al Emperador como a un dios, aunque él insistía en que no lo era. La novela arranca con el castigo público que el Emperador impone a la Legión en el mundo de Monarchia.",
+        "A partir de ahí sigue la búsqueda de Lorgar de una fe nueva, vista a través de Argel Tal, un capitán de la Legión. Explica dónde se plantó la semilla de la Herejía y por qué.",
+        "Imprescindible para entender a los Word Bearers y a los Marines del Caos. Funciona bien aunque no hayas leído el resto de la saga."
+      ],
       "donde_empezar": "Clave para entender el Caos.",
       "tags": [
         "fe",
@@ -155,6 +186,11 @@
       ],
       "nivel": "intermedio",
       "sinopsis": "Los Ultramarines se reúnen en Calth con sus hermanos Word Bearers para preparar una campaña. Lo que parece una cita rutinaria es el inicio de una traición calculada al minuto.",
+      "resumen": [
+        "Los Ultramarines de Roboute Guilliman se reúnen en el sistema de Calth, en el corazón de Ultramar, para preparar una gran campaña junto a los Word Bearers. Nadie en Calth sabe todavía que Horus se ha rebelado.",
+        "Lo que sigue es una de las batallas más famosas de la Herejía, contada casi minuto a minuto desde muchos puntos de vista: comandantes, soldados y civiles. Muestra muy bien por qué los Ultramarines son tan buenos organizándose bajo presión.",
+        "Es de los libros más recomendados de la saga y se entiende sin haber leído los anteriores."
+      ],
       "donde_empezar": "Autocontenida, una de las mejores de la saga.",
       "tags": [
         "traición",
@@ -167,7 +203,7 @@
     {
       "slug": "betrayer",
       "titulo": "Betrayer",
-      "autor": "Chris Wraight",
+      "autor": "Aaron Dembski-Bowden",
       "universo": "heresy",
       "saga": "The Horus Heresy",
       "orden_en_saga": 24,
@@ -178,8 +214,12 @@
         "ultramarines"
       ],
       "nivel": "veterano",
-      "sinopsis": "Angron y los Devoradores de Mundos descienden sobre Nuceria. Un libro brutal, ruidoso y doloroso.",
-      "donde_empezar": "Para quien ya domina el universo.",
+      "sinopsis": "Los World Eaters de Angron y los Word Bearers de Lorgar llevan la guerra a Ultramar. Brutal, triste y sorprendentemente humano.",
+      "resumen": [
+        "Tras Calth, los World Eaters de Angron y los Word Bearers de Lorgar lanzan la Cruzada de la Sombra contra Ultramar, el reino de Guilliman. La novela sigue a Angron, un primarca torturado por los Clavos del Carnicero (unos implantes que le arrebatan todo lo que no sea furia), y a Khârn, su capitán más leal.",
+        "Pese a toda la sangre, es un libro sobre la amistad, la esclavitud y lo que queda de un hombre roto. Muchos lectores lo consideran de lo mejor de la saga."
+      ],
+      "donde_empezar": "Conviene leer antes The First Heretic y Know No Fear, porque continúa sus historias.",
       "tags": [
         "violencia",
         "caída",
@@ -194,14 +234,19 @@
       "autor": "Aaron Dembski-Bowden",
       "universo": "heresy",
       "saga": "The Horus Heresy",
-      "orden_en_saga": 40,
+      "orden_en_saga": 41,
       "facciones": [
         "adeptus-custodes",
-        "space-marines",
-        "chaos-space-marines"
+        "adeptus-mechanicus",
+        "chaos-daemons"
       ],
       "nivel": "veterano",
-      "sinopsis": "Un libro sobre el Emperador narrado por sus Custodes. ¿Qué es en realidad? ¿Por qué construyó lo que construyó?",
+      "sinopsis": "Mientras la galaxia arde, bajo el Palacio Imperial se libra una guerra secreta. Los Custodios cuentan el gran proyecto del Emperador.",
+      "resumen": [
+        "Mientras la galaxia arde por la rebelión de Horus, en Terra se libra otra guerra en secreto. Bajo el Palacio Imperial, el Emperador había emprendido un proyecto que iba a cambiar el futuro de la humanidad: abrir un camino propio a través de la Telaraña, el laberinto de túneles de los aeldari.",
+        "La novela sigue a los Custodios, la guardia personal del Emperador, a las Hermanas del Silencio y a las fuerzas del Mechanicum que defienden ese proyecto. Es también uno de los pocos libros en los que el Emperador aparece en persona.",
+        "Se disfruta mucho más con cierta base: mejor tras leer los primeros libros de la saga."
+      ],
       "donde_empezar": "Para lectores veteranos.",
       "tags": [
         "emperador",
@@ -221,11 +266,17 @@
       "facciones": [
         "space-marines",
         "adeptus-custodes",
+        "sons-of-horus",
         "chaos-space-marines",
         "adeptus-mechanicus"
       ],
       "nivel": "veterano",
       "sinopsis": "Terra es el tablero. Las flotas del Caos se aproximan al Sol. El primer tomo del asedio final.",
+      "resumen": [
+        "Primer libro de The Siege of Terra, el final de la Herejía de Horus. Después de años de guerra, la flota de Horus llega al sistema solar, y Rogal Dorn, primarca de los Imperial Fists, debe defender el hogar de la humanidad.",
+        "Antes de llegar a Terra, los traidores tienen que atravesar planetas fortificados, lunas y flotas enteras. Es una novela de estrategia a gran escala, con muchos personajes conocidos de la saga.",
+        "No es una buena primera lectura: está pensada para quien ya conoce la Herejía y quiere ver su desenlace."
+      ],
       "donde_empezar": "Inicio de la sub-saga del Sitio de Terra.",
       "tags": [
         "asedio",
@@ -246,7 +297,12 @@
         "inquisicion"
       ],
       "nivel": "novato",
-      "sinopsis": "Gregor Eisenhorn es un inquisidor de los buenos: persigue herejes sin perder la humanidad. Una de las puertas de entrada más queridas a 40K.",
+      "sinopsis": "Gregor Eisenhorn, inquisidor del Ordo Xenos, sigue el rastro de una conspiración de mundo en mundo. Una de las puertas de entrada más queridas a 40K.",
+      "resumen": [
+        "Gregor Eisenhorn es un inquisidor del Ordo Xenos, encargado de cazar amenazas alienígenas. Lo que empieza como la persecución de un criminal se convierte en una investigación que le lleva de un mundo a otro tras la pista de una conspiración.",
+        "Es una novela policiaca y de espionaje: interrogatorios, intrigas en la nobleza, persecuciones y un pequeño grupo de ayudantes muy bien construidos. Muestra la cara más cotidiana del Imperio, lejos de los grandes campos de batalla.",
+        "Probablemente la mejor puerta de entrada a 40K: se entiende sin saber nada y explica el universo poco a poco."
+      ],
       "donde_empezar": "Punto de entrada natural a 40K.",
       "tags": [
         "inquisición",
@@ -264,11 +320,15 @@
       "saga": "Eisenhorn",
       "orden_en_saga": 2,
       "facciones": [
-        "inquisicion",
-        "adepta-sororitas"
+        "inquisicion"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Eisenhorn se enfrenta a un demonio antiguo y debe elegir entre su deber y su conciencia.",
+      "sinopsis": "Un atentado en Thracian Primaris lanza a Eisenhorn tras unos cultos que tratan con demonios... y bajo la lupa de sus propios colegas.",
+      "resumen": [
+        "Décadas después de Xenos, Eisenhorn asiste en Thracian Primaris al desfile que celebra el final de una larga campaña militar. Un atentado brutal convierte la fiesta en una masacre y le lanza a una nueva investigación.",
+        "El rastro lleva a cultos que tratan con demonios, y Eisenhorn empieza a preguntarse hasta dónde está dispuesto a llegar para vencer al enemigo. Ese dilema, usar las armas del Caos contra el Caos, es el corazón de la novela.",
+        "Conviene leer antes Xenos: retoma sus personajes y sus consecuencias."
+      ],
       "donde_empezar": "Continúa a Xenos.",
       "tags": [
         "inquisición",
@@ -289,7 +349,12 @@
         "inquisicion"
       ],
       "nivel": "veterano",
-      "sinopsis": "Cierre de la trilogía. Eisenhorn es ahora él mismo un hereje a ojos de sus compañeros.",
+      "sinopsis": "Cierre de la trilogía. Eisenhorn persigue a un viejo enemigo, y la caza le obliga a tomar decisiones cada vez más oscuras.",
+      "resumen": [
+        "Cierre de la trilogía. Eisenhorn persigue a un viejo enemigo, y la caza le obliga a tomar decisiones cada vez más oscuras.",
+        "Es el libro más sombrío de la serie: un inquisidor que empezó como un puritano se ve tentado por los mismos métodos que antes perseguía.",
+        "Léelo después de Xenos y Malleus. El universo de Eisenhorn continúa en la trilogía de Ravenor y en The Magos."
+      ],
       "donde_empezar": "Continúa a Malleus.",
       "tags": [
         "inquisición",
@@ -310,7 +375,12 @@
         "astra-militarum"
       ],
       "nivel": "novato",
-      "sinopsis": "El coronel-comisario Ibram Gaunt manda un regimiento que ya no existe oficialmente: los Fantasmas de Tanith.",
+      "sinopsis": "El comisario-coronel Ibram Gaunt dirige a los Fantasmas de Tanith, un regimiento cuyo planeta natal fue destruido el día de su fundación.",
+      "resumen": [
+        "El Primero y Único de Tanith es un regimiento de la Guardia Imperial sin hogar: su planeta fue destruido el mismo día de su fundación, y los supervivientes, los «Fantasmas», siguen a su comisario-coronel, Ibram Gaunt, de guerra en guerra.",
+        "La novela mezcla combates de infantería con una intriga dentro del propio mando imperial. Muestra la guerra desde abajo, con soldados corrientes frente a un universo enorme.",
+        "Es el primer libro de una de las sagas más largas de Black Library y se entiende sin conocimientos previos."
+      ],
       "donde_empezar": "Ideal para entrar en el Astra Militarum.",
       "tags": [
         "hermandad",
@@ -331,7 +401,11 @@
         "astra-militarum"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Los Fantasmas de Tanith se enfrentan a batallas que los marcarán para siempre.",
+      "sinopsis": "Historias enlazadas que presentan, uno a uno, a los soldados del regimiento de Gaunt.",
+      "resumen": [
+        "Más que una novela, es una serie de historias enlazadas: cada capítulo se centra en uno de los Fantasmas y cuenta cómo llegó a ser quien es, con la marcha del regimiento como hilo conductor.",
+        "Es el libro ideal para encariñarse con el reparto: Corbec, Rawne, Larkin, Mkoll, Bragg... y el propio Gaunt. Se lee bien justo después de First and Only."
+      ],
       "donde_empezar": "Continúa a First and Only.",
       "tags": [
         "hermandad",
@@ -353,6 +427,11 @@
       ],
       "nivel": "intermedio",
       "sinopsis": "Los Fantasmas llegan a Vervunhive, una colmena asediada. Uno de los asedios más épicos de la saga.",
+      "resumen": [
+        "Los Fantasmas llegan a Vervunhive, una inmensa ciudad colmena del mundo de Verghast, justo cuando estalla una guerra entre colmenas. Lo que debía ser una misión de apoyo se convierte en un asedio desesperado.",
+        "Es una novela de asedio a gran escala, con civiles atrapados, soldados de otros regimientos y personajes nuevos que ganarán mucho peso en la saga.",
+        "Muchos lectores la consideran la mejor de los primeros libros. Mejor leer antes First and Only."
+      ],
       "donde_empezar": "Continúa a Ghostmaker.",
       "tags": [
         "asedio",
@@ -371,10 +450,15 @@
       "orden_en_saga": 1,
       "facciones": [
         "astra-militarum",
-        "tiranidos"
+        "tau-empire"
       ],
       "nivel": "novato",
-      "sinopsis": "Ciaphas Cain es el héroe más cobarde del Imperio: sobrevive a todo porque intenta huir de todo. La serie más divertida de Black Library.",
+      "sinopsis": "Ciaphas Cain, «héroe del Imperio», es en realidad un cobarde que solo quiere sobrevivir. En Gravalax le toca lidiar con una crisis entre el Imperio y los t'au.",
+      "resumen": [
+        "Ciaphas Cain es un comisario de la Guardia Imperial famoso por su valor... aunque, según sus propias memorias, todo es un malentendido: es un cobarde que solo quiere sobrevivir y al que la suerte siempre coloca en el papel de héroe. Le acompaña Jurgen, su fiel ayudante, célebre por su olor.",
+        "En este primer libro, Cain y su nuevo regimiento de Valhalla, formado al fusionar dos unidades diezmadas, son enviados a Gravalax, un mundo que coquetea con unirse al Imperio T'au. Lo que parece una crisis diplomática esconde algo más peligroso.",
+        "Es la serie más divertida de 40K: está escrita en primera persona, con notas al pie de la inquisidora Amberley Vail, que edita las memorias. Ideal para empezar."
+      ],
       "donde_empezar": "Tono ligero y humorístico.",
       "tags": [
         "humor",
@@ -390,14 +474,18 @@
       "autor": "Sandy Mitchell",
       "universo": "40k",
       "saga": "Ciaphas Cain",
-      "orden_en_saga": 2,
+      "orden_en_saga": 4,
       "facciones": [
         "astra-militarum",
         "orkos"
       ],
       "nivel": "novato",
-      "sinopsis": "Cain intenta llevar una vida tranquila en un mundo periférico... hasta que los orkos invaden.",
-      "donde_empezar": "Se puede leer casi por separado.",
+      "sinopsis": "Cain y su ayudante Jurgen se estrellan tras las líneas orkas en Perlia y tienen que salir de allí con los soldados que vayan encontrando.",
+      "resumen": [
+        "Tras la campaña de Keffia, Cain viaja a Perlia, un mundo invadido por los orkos del kaudillo Gargash Korbul. Antes de llegar a su destino, su transporte se estrella y él y Jurgen quedan atrapados tras las líneas enemigas.",
+        "Para sobrevivir, Cain tiene que reunir a soldados dispersos de las defensas locales y guiarlos a través de territorio orko: justo lo contrario de lo que le pide su instinto."
+      ],
+      "donde_empezar": "Es el cuarto libro, pero ocurre antes que el primero y se entiende por sí solo.",
       "tags": [
         "humor",
         "supervivencia",
@@ -415,10 +503,16 @@
       "orden_en_saga": 1,
       "facciones": [
         "adeptus-mechanicus",
-        "necrones"
+        "necrones",
+        "tiranidos"
       ],
       "nivel": "novato",
-      "sinopsis": "Cawl viaja al pasado lejano para buscar respuestas sobre los Necrones y los C'tan. Ciencia ficción con corazón y humor mecánico.",
+      "sinopsis": "El archimagos Belisarius Cawl, creador de los marines Primaris, viaja a un mundo arrasado en busca de un secreto que persigue desde hace siglos.",
+      "resumen": [
+        "Belisarius Cawl es el archimagos más famoso del Imperio: el genio que creó a los marines Primaris. En plena Era Indomitus parte hacia Sotha, el mundo natal arrasado del Capítulo Scythes of the Emperor, en busca de un secreto que lleva siglos persiguiendo.",
+        "Allí se cruzan los tiránidos, los necrones y los propios planes de Cawl, que siempre guarda alguna carta escondida. Es ciencia ficción con mucho Adeptus Mechanicus: tecnología antigua, rivalidades entre magos y máquinas.",
+        "Se disfruta más si sabes quién es Guilliman y qué es la Cruzada Indomitus, pero se sigue bien sin lecturas previas."
+      ],
       "donde_empezar": "Ideal para conocer el Mechanicus y los Necrones.",
       "tags": [
         "aventura",
@@ -440,7 +534,12 @@
         "alaitoc"
       ],
       "nivel": "intermedio",
-      "sinopsis": "La trilogía del Camino: tres Aeldari de un mundo astronave prueban las sendas de su cultura.",
+      "sinopsis": "Korlandril, un artista del Mundo Astronave de Alaitoc, abandona su vida para seguir la Senda del Guerrero.",
+      "resumen": [
+        "En el Mundo Astronave de Alaitoc, Korlandril, un artista, decide dejar su vida atrás para recorrer la Senda del Guerrero y unirse a los Escorpiones Asesinos, uno de los Templos Aspecto.",
+        "La novela explica desde dentro cómo viven los aeldari: las Sendas, el peligro de obsesionarse con una sola y la relación de Korlandril con sus amigos Thirianna y Aradryan, protagonistas de los otros dos libros de la trilogía.",
+        "Es el primer volumen de Path of the Eldar, que sigue con Path of the Seer y Path of the Outcast. Muy recomendable para entender a los aeldari."
+      ],
       "donde_empezar": "Primera novela de la trilogía.",
       "tags": [
         "cultura",
@@ -453,16 +552,21 @@
     {
       "slug": "path-of-the-dark-eldar",
       "titulo": "Path of the Dark Eldar",
-      "autor": "Gav Thorpe",
+      "autor": "Andy Chambers",
       "universo": "40k",
       "saga": "Path of the Dark Eldar",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
         "drukhari"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Commorragh, la ciudad de los mil portales. Tres Oscuros exploran sus cábala, sus excesos y sus secretos.",
-      "donde_empezar": "Trilogía autocontenida.",
+      "sinopsis": "Una conspiración contra Asdrubael Vect, el tirano de Commorragh, contada desde dentro de la ciudad más cruel de la galaxia.",
+      "resumen": [
+        "Commorragh, la ciudad oculta de los drukhari en la Telaraña, está gobernada por Asdrubael Vect, un tirano que lleva milenios sobreviviendo a todas las conspiraciones. El arconte Yllithian cree haber encontrado por fin la manera de derrocarle.",
+        "La trilogía sigue a varios personajes de esa sociedad cruel (arcontes, íncubos, hemónculos y brujas de los coliseos) y muestra cómo funciona un pueblo que necesita el sufrimiento ajeno para sobrevivir.",
+        "Es el contrapunto oscuro de la trilogía Path of the Eldar, de Gav Thorpe."
+      ],
+      "donde_empezar": "Ómnibus con la trilogía completa: Path of the Renegade, Path of the Incubus y Path of the Archon.",
       "tags": [
         "cultura",
         "oscuridad",
@@ -476,7 +580,7 @@
       "titulo": "The Devastation of Baal",
       "autor": "Guy Haley",
       "universo": "40k",
-      "saga": "Space Marine Battles",
+      "saga": "Space Marine Conquests",
       "orden_en_saga": 1,
       "facciones": [
         "space-marines",
@@ -484,8 +588,12 @@
         "tiranidos"
       ],
       "nivel": "intermedio",
-      "sinopsis": "La Flota Enjambre Leviathan alcanza Baal, el mundo natal de los Blood Angels. Una de las batallas más desgarradoras de 40K.",
-      "donde_empezar": "Puente entre 40K clásico y moderno.",
+      "sinopsis": "La flota enjambre Leviathan avanza hacia Baal, el mundo natal de los Blood Angels, y Dante reúne a su Capítulo para defenderlo.",
+      "resumen": [
+        "La flota enjambre Leviathan, una de las mayores invasiones tiránidas de la historia, avanza hacia Baal, el mundo natal de los Blood Angels. El comandante Dante regresa para reunir a su Capítulo y a todos sus sucesores en una defensa desesperada.",
+        "Decenas de miles de marines contra trillones de criaturas: una novela de asedio enorme, con casi todos los personajes célebres de los Blood Angels y su lucha interna contra la Sed Roja y la Rabia Negra."
+      ],
+      "donde_empezar": "Abre la serie Space Marine Conquests. Se entiende sin lecturas previas.",
       "tags": [
         "asedio",
         "tragedia",
@@ -496,16 +604,22 @@
     },
     {
       "slug": "lords-of-silence",
-      "titulo": "Lords of Silence",
+      "titulo": "The Lords of Silence",
       "autor": "Chris Wraight",
       "universo": "40k",
       "saga": "Novelas independientes",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
-        "chaos-space-marines"
+        "chaos-space-marines",
+        "death-guard"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Una banda de Marines del Caos recibe una misión rutinaria: investigar un mundo humano. Lo que encuentran no tiene nada de rutinario.",
+      "sinopsis": "Una partida de guerra de la Death Guard queda aislada en lo más profundo del espacio imperial durante la Decimotercera Cruzada Negra.",
+      "resumen": [
+        "Una novela protagonizada por la Death Guard en plena Decimotercera Cruzada Negra. Vorx, un antiguo maestro de asedio de la Legión, y la tripulación de su nave, la Solace, son desviados de su rumbo hasta lo más profundo del espacio imperial.",
+        "Rodeados de enemigos y sin apoyo, Vorx y sus guerreros intentan cumplir su misión mientras la plaga y las intrigas internas de la Legión hacen su trabajo. Muestra a los marines de Nurgle desde dentro, más trágicos que monstruosos.",
+        "Funciona como novela independiente. Ideal si te atraen la Death Guard o los marines del Caos."
+      ],
       "donde_empezar": "Novela autocontenida.",
       "tags": [
         "caos",
@@ -518,15 +632,20 @@
     {
       "slug": "warboss",
       "titulo": "Warboss",
-      "autor": "Guy Haley",
+      "autor": "Mike Brooks",
       "universo": "40k",
       "saga": "Novelas independientes",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
         "orkos"
       ],
       "nivel": "intermedio",
-      "sinopsis": "La historia de un Warboss orko que quiere pelear en la batalla más grande de la historia. Humor, violencia y cultura orka.",
+      "sinopsis": "Seis clanes orkos, sin nadie que los mantenga unidos, se preparan para pelear por el puesto de kaudillo.",
+      "resumen": [
+        "Los seis clanes de un gran ¡Waaagh! ya no tienen un líder que los mantenga unidos, y los jefes más grandes y brutos de cada uno se preparan para pelear por el puesto de kaudillo. Pero los dioses orkos, Gork y Mork, tienen sus propios planes.",
+        "Es una historia de sucesión al estilo orko: peleas, traiciones y lugartenientes que compiten por el favor del jefe, con una profecía sobre una misteriosa puerta bajo una ciudad humana.",
+        "Muy divertida y fácil de leer. Si te gusta, Mike Brooks también escribió Brutal Kunnin, otra novela de orkos."
+      ],
       "donde_empezar": "Perfecta para una tarde.",
       "tags": [
         "humor",
@@ -539,17 +658,21 @@
     {
       "slug": "farsight-crisis-of-faith",
       "titulo": "Farsight: Crisis of Faith",
-      "autor": "Josh Reynolds",
+      "autor": "Phil Kelly",
       "universo": "40k",
-      "saga": "Novelas independientes",
+      "saga": "Farsight",
       "orden_en_saga": 1,
       "facciones": [
         "tau-empire",
         "farsight-enclaves"
       ],
       "nivel": "novato",
-      "sinopsis": "El comandante Farsight y sus enclaves disidentes: la historia de cómo los T'au más críticos rompieron con la doctrina oficial.",
-      "donde_empezar": "Ideal para entender el cisma t'au.",
+      "sinopsis": "El comandante Farsight, el mayor héroe militar t'au, dirige una cruzada para recuperar colonias conquistadas por el Imperio.",
+      "resumen": [
+        "O'Shovah, el comandante Farsight, es el mayor héroe militar del Imperio T'au. Recién llegado de su victoria en Arkunasha, dirige una cruzada para recuperar colonias t'au conquistadas por el Imperio de la Humanidad.",
+        "La novela muestra la sociedad t'au por dentro: sus castas, el Bien Supremo y la tensión entre un guerrero brillante y quienes deciden por él. Es el primer paso de la historia que llevará a Farsight a fundar sus propios Enclaves."
+      ],
+      "donde_empezar": "Primera parte de la serie, que sigue con Empire of Lies y Blade of Truth.",
       "tags": [
         "disidencia",
         "política",
@@ -564,14 +687,18 @@
       "autor": "Josh Reynolds",
       "universo": "aos",
       "saga": "Novelas independientes",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
         "stormcast-eternals",
-        "nighthaunt",
-        "soulblight-gravelords"
+        "nighthaunt"
       ],
       "nivel": "novato",
-      "sinopsis": "La guerra por las almas estalla: los Stormcast Eternals se enfrentan a las legiones de Nagash en Shyish. La puerta de entrada oficial a AoS.",
+      "sinopsis": "Los Stormcast Eternals defienden Glymmsforge, una ciudad de Sigmar en el reino de la Muerte, frente a las huestes de Nagash.",
+      "resumen": [
+        "Glymmsforge es una ciudad de Sigmar levantada en Shyish, el reino de la Muerte, sobre los Diez Mil Sepulcros. Sus defensores, los Stormcast Eternals de la hueste Anvils of the Heldenhammer, saben que Nagash, el dios de los muertos, no perdona a quien le roba almas.",
+        "La novela sigue al Lord-Arcanum Balthas Arum y a la Liberator-Prime Calys Eltain, encargada de custodiar una tumba secreta bajo la ciudad, mientras las huestes de Nagash se ciernen sobre Glymmsforge.",
+        "Acompañó al lanzamiento de la segunda edición de Age of Sigmar y sigue siendo una buena puerta de entrada al universo."
+      ],
       "donde_empezar": "La novela introductoria perfecta a AoS.",
       "tags": [
         "guerra-por-almas",
@@ -587,14 +714,18 @@
       "autor": "David Guymer",
       "universo": "aos",
       "saga": "Novelas independientes",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
-        "stormcast-eternals",
-        "skaven"
+        "skaven",
+        "daughters-of-khaine"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Gotrek Gurnisson, el mataslayer del Mundo Que Fue, despierta en un reino que no reconoce. Conecta Fantasy con AoS.",
-      "donde_empezar": "Para quien ha leído Gotrek & Felix.",
+      "sinopsis": "Gotrek Gurnisson, el matador enano del Mundo que Fue, reaparece en los Reinos Mortales. El puente entre Warhammer Fantasy y Age of Sigmar.",
+      "resumen": [
+        "Gotrek Gurnisson, el matador enano de Warhammer Fantasy, ha sobrevivido al fin de su mundo y vaga por los Reinos Mortales, tan cascarrabias como siempre. Cuando un asalto skaven termina con el robo de una runa muy valiosa, se ve arrastrado a una nueva aventura.",
+        "Le acompaña, o más bien le vigila, Maleneth, una asesina aelfa devota de Khaine que tiene sus propios motivos para no perderle de vista. Acción y humor a partes iguales."
+      ],
+      "donde_empezar": "Se publicó primero como audiodrama; la novela impresa se titula Realmslayer: Legend of the Doomseeker. Ideal si ya conoces a Gotrek.",
       "tags": [
         "aventura",
         "skaven",
@@ -604,43 +735,50 @@
       "portada": null
     },
     {
-      "slug": "mortal-gods",
-      "titulo": "Mortal Gods",
+      "slug": "dominion",
+      "titulo": "Dominion",
       "autor": "Darius Hinks",
       "universo": "aos",
       "saga": "Novelas independientes",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
         "cities-of-sigmar",
-        "slaves-to-darkness"
+        "kruleboyz"
       ],
       "nivel": "novato",
-      "sinopsis": "Una ciudad de Sigmar asediada por los Slaves to Darkness. Una historia de gente corriente haciendo lo imposible.",
-      "donde_empezar": "Autocontenida y fácil de seguir.",
+      "sinopsis": "Niksar, un mercenario de la ciudad de Excelsis, se apunta a una cruzada hacia las tierras salvajes de Ghur en busca de una vida nueva.",
+      "resumen": [
+        "Excelsis es una ciudad humana que sobrevive a duras penas en Ghur, el reino de las Bestias. Niksar, un mercenario que huyó allí de niño con su hermana Zagora después de que los pielesverdes masacraran a su familia, se une a una de las cruzadas que parten a fundar nuevos asentamientos en tierras salvajes.",
+        "En la espesura le espera un enemigo nuevo: los Kruleboyz, orruks que prefieren la niebla, el engaño y las trampas a la fuerza bruta. Es una historia de gente corriente, no de héroes inmortales.",
+        "Fue la novela de lanzamiento de la tercera edición de Age of Sigmar. Muy buena para conocer las Ciudades de Sigmar y a los Kruleboyz."
+      ],
+      "donde_empezar": "Autocontenida: no necesitas haber leído nada antes.",
       "tags": [
-        "asedio",
+        "cruzada",
         "humanos",
-        "resistencia"
+        "ghur"
       ],
       "paginas_estimadas": 380,
       "portada": null
     },
     {
-      "slug": "realmsgate-anthology",
-      "titulo": "Realmsgate",
+      "slug": "gods-and-mortals",
+      "titulo": "Gods and Mortals",
       "autor": "Varios autores",
       "universo": "aos",
       "saga": "Antologías",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
-        "stormcast-eternals",
-        "cities-of-sigmar",
-        "skaven",
-        "sylvaneth"
+        "stormcast-eternals"
       ],
       "nivel": "novato",
-      "sinopsis": "Antología de relatos cortos que exploran distintos rincones de los Reinos Mortales. Perfecta para probar el tono de AoS.",
-      "donde_empezar": "Lecturas autocontenidas.",
+      "sinopsis": "Dieciocho relatos sobre dioses, héroes y gente corriente de los Reinos Mortales.",
+      "resumen": [
+        "Antología de 2019 con dieciocho relatos de nueve autores, entre ellos Josh Reynolds, David Guymer, Guy Haley, C L Werner y Robbie MacNiven. Ocho historias se escribieron para este libro; el resto ya se había publicado antes.",
+        "Cada relato visita un rincón distinto de los reinos: cazadores Stormcast como Neave Blacktalon, el fanfarrón Hamilcar Bear-Eater y mortales que se cruzan con fuerzas mucho mayores que ellos.",
+        "Ideal para probar el tono de Age of Sigmar en dosis cortas y descubrir qué facciones te interesan."
+      ],
+      "donde_empezar": "Relatos independientes: puedes leerlos en cualquier orden.",
       "tags": [
         "antología",
         "intro",
@@ -651,26 +789,30 @@
     },
     {
       "slug": "the-realmgate-wars",
-      "titulo": "The Realmgate Wars",
+      "titulo": "The Realmgate Wars: Volume 1",
       "autor": "Varios autores",
       "universo": "aos",
-      "saga": "Antologías",
+      "saga": "The Realmgate Wars",
       "orden_en_saga": 1,
       "facciones": [
         "stormcast-eternals",
-        "cities-of-sigmar",
-        "slaves-to-darkness",
-        "blades-of-khorne"
+        "blades-of-khorne",
+        "sylvaneth"
       ],
       "nivel": "intermedio",
-      "sinopsis": "Trilogía que narra las guerras por el control de los Realmgates. Tres novelas que se leen juntas.",
-      "donde_empezar": "Trilogía autocontenida.",
+      "sinopsis": "Ómnibus con las primeras historias de la Era de Sigmar: la llegada de los Stormcast a los reinos y la guerra por los Realmgates.",
+      "resumen": [
+        "Recopila las historias que contaron el comienzo de la Era de Sigmar, desde The Gates of Azyr, de Chris Wraight, hasta Pantheon, de Guy Haley. Los primeros Stormcast Eternals descienden sobre los reinos para arrebatar al Caos los Realmgates, los portales que los unen.",
+        "Hay un poco de todo: la guerra contra las huestes de Khorne en Aqshy, la búsqueda del martillo Ghal Maraz y la de Alarielle, la diosa de la vida. Es la historia del primer gran conflicto de Age of Sigmar.",
+        "Su estilo es muy épico y algo irregular, porque cada historia es de un autor distinto (Chris Wraight, Nick Kyme, Guy Haley, Josh Reynolds, Darius Hinks y C L Werner)."
+      ],
+      "donde_empezar": "Mejor cuando ya conoces lo básico de Age of Sigmar. Continúa en The Realmgate Wars: Volume 2.",
       "tags": [
         "guerra",
         "realmgate",
         "escala"
       ],
-      "paginas_estimadas": 1200,
+      "paginas_estimadas": 900,
       "portada": null
     },
     {
@@ -686,6 +828,11 @@
       ],
       "nivel": "novato",
       "sinopsis": "Gotrek ha jurado morir de forma heroica; Felix ha jurado acompañarlo y escribirlo. Una de las sagas más queridas de Warhammer.",
+      "resumen": [
+        "Gotrek Gurnisson es un enano matador: ha jurado buscar una muerte gloriosa para expiar una vergüenza de la que nunca habla. Felix Jaeger, un poeta humano, le juró en una noche de borrachera que le acompañaría y escribiría la crónica de esa muerte.",
+        "Trollslayer reúne aventuras enlazadas por el Imperio y sus alrededores, en el Mundo que Fue de Warhammer Fantasy: monstruos, cultistas, nigromantes y, por supuesto, skaven. Mezcla acción, terror y mucho humor negro.",
+        "No hace falta saber nada de Warhammer. Además, ayuda a entender de dónde viene el Gotrek que aparece después en Age of Sigmar."
+      ],
       "donde_empezar": "Primera novela de la saga, imprescindible.",
       "tags": [
         "aventura",
@@ -707,7 +854,12 @@
         "skaven"
       ],
       "nivel": "intermedio",
-      "sinopsis": "El dúo se enfrenta a los Skaven bajo una ciudad que no debería existir. Define a la raza skaven.",
+      "sinopsis": "Gotrek y Felix llegan a Nuln, una de las grandes ciudades del Imperio, y descubren lo que se mueve bajo sus calles.",
+      "resumen": [
+        "Gotrek y Felix llegan a Nuln, una de las grandes ciudades del Imperio, y descubren que bajo sus calles se mueve algo: los skaven, los hombres-rata, traman un plan que podría poner en peligro la ciudad entera.",
+        "La novela también se asoma al lado skaven: clanes que se traicionan entre sí, armas de piedra de disformidad y una cobardía casi cómica.",
+        "Léelo después de Trollslayer."
+      ],
       "donde_empezar": "Continúa a Trollslayer.",
       "tags": [
         "skaven",
@@ -718,39 +870,46 @@
       "portada": null
     },
     {
-      "slug": "warhammer-crime-the-iron-star",
-      "titulo": "Warhammer Crime: The Iron Star",
-      "autor": "Varios autores",
+      "slug": "bloodlines",
+      "titulo": "Bloodlines",
+      "autor": "Chris Wraight",
       "universo": "40k",
       "saga": "Warhammer Crime",
-      "orden_en_saga": 1,
-      "facciones": [
-        "astra-militarum",
-        "inquisicion"
-      ],
+      "orden_en_saga": null,
+      "facciones": [],
       "nivel": "novato",
-      "sinopsis": "La ciudad de Mordant es el escenario de crímenes que solo un detective imperial puede resolver. Policíaco en 40K.",
-      "donde_empezar": "Primer libro de la saga.",
+      "sinopsis": "Novela negra en 40K: el veterano probator Agusto Zidarov investiga la desaparición del heredero de una familia poderosa en la ciudad de Varangantua.",
+      "resumen": [
+        "Varangantua es una ciudad inmensa y opresiva del mundo de Alecto, donde bandas, cárteles y familias ricas se reparten el poder. Agusto Zidarov, un probator (investigador de las fuerzas del orden) veterano y cansado, recibe el encargo de averiguar qué ha sido del hijo mimado de una de las familias más poderosas.",
+        "Lo que parece un caso sencillo le arrastra a una red de mentiras entre cárteles y acuerdos turbios entre bandas y agentes de la ley. Aquí no hay Space Marines ni grandes batallas: es novela negra pura, con el Imperio visto desde la calle.",
+        "Abre la línea de novelas Warhammer Crime y se entiende sin conocer nada de 40K. Perfecta si te gustan los thrillers policiacos."
+      ],
+      "donde_empezar": "Primera novela de la línea Warhammer Crime. No hace falta saber nada de 40K.",
       "tags": [
         "policíaco",
         "misterio",
-        "mundos-colmena"
+        "novela-negra"
       ],
       "paginas_estimadas": 380,
       "portada": null
     },
     {
-      "slug": "space-marine-battles-anthology",
-      "titulo": "Space Marine Battles",
-      "autor": "Varios autores",
+      "slug": "legends-of-the-space-marines",
+      "titulo": "Legends of the Space Marines",
+      "autor": "Varios autores (editada por Christian Dunn)",
       "universo": "40k",
       "saga": "Antologías",
-      "orden_en_saga": 1,
+      "orden_en_saga": null,
       "facciones": [
         "space-marines"
       ],
       "nivel": "novato",
-      "sinopsis": "Relatos cortos sobre los capítulos de los Marines Espaciales. Ideal para conocer a cada capítulo antes de decidir cuál pintar.",
+      "sinopsis": "Antología de relatos protagonizados por Space Marines de distintos Capítulos.",
+      "resumen": [
+        "Antología publicada en 2010 y editada por Christian Dunn, con relatos de autores de Black Library como Nick Kyme, Aaron Dembski-Bowden o Mitchel Scanlon, protagonizados por Space Marines de distintos Capítulos.",
+        "El formato corto permite ver cómo combaten y piensan los marines sin comprometerse con una saga larga, y descubrir autores que luego tienen novelas propias.",
+        "Útil si estás decidiendo qué Capítulo pintar o leer, o si buscas lecturas cortas entre novelas."
+      ],
       "donde_empezar": "Relatos autocontenidos.",
       "tags": [
         "antología",
@@ -774,6 +933,11 @@
       ],
       "nivel": "intermedio",
       "sinopsis": "Primera antología oficial de la saga. Relatos que rellenan los huecos entre las novelas principales.",
+      "resumen": [
+        "Primera antología de relatos de la Herejía de Horus, editada por Nick Kyme y Lindsey Priestley. Reúne historias de varios autores de la saga que muestran momentos y lugares que las novelas no cubren.",
+        "Hay relatos sobre los Custodios, sobre el Emperador antes de la Gran Cruzada y sobre distintas Legiones, con tonos y estilos muy variados.",
+        "Se disfruta más después de las primeras novelas de la saga, porque amplía personajes y sucesos que ya conoces."
+      ],
       "donde_empezar": "Leer tras las primeras novelas.",
       "tags": [
         "antología",

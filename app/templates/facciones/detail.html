@@ -46,7 +46,10 @@
 <section class="section" id="como-empezar">
   <h2 class="section-title">Cómo empezar con {{ fac.nombre }}</h2>
   <div class="grid grid-2">
-    <div class="panel"><h3>Libros recomendados</h3><ul>{% for l in fac.empezar.libros %}<li>{{ l }}</li>{% endfor %}</ul></div>
+    <div class="panel"><h3>Libros recomendados</h3><ul>{% for l in fac.empezar.libros %}<li>{{ l }}</li>{% endfor %}</ul>
+      {% if libros %}<p class="guide-books"><strong>Con resumen en esta guía:</strong></p>
+        <ul>{% for b in libros %}<li><a href="{{ url_for('libros.detail', slug=b.slug) }}">{{ b.titulo }}</a> — {{ b.autor }}</li>{% endfor %}</ul>{% endif %}
+    </div>
     <div class="panel"><h3>Producto de inicio</h3><p>{{ fac.empezar.producto }}</p>
       {% if fac.empezar.presupuesto %}
         <p class="budget">Presupuesto orientativo: <strong>{{ fac.empezar.presupuesto.min }}–{{ fac.empezar.presupuesto.max }} {{ fac.empezar.presupuesto.moneda }}</strong></p>

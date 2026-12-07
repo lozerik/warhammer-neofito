@@ -139,3 +139,53 @@ def test_fuentes_de_cada_faccion_son_de_su_universo():
 def test_universos_tienen_historia_y_fuentes():
     malos = {u["id"]: p for u in load("universes.json")["universes"] if (p := _problemas_de_lore(u))}
     assert not malos, malos
+
+
+# ---------------------------------------------------------------- libros
+def _libros():
+    return load("books.json")["libros"]
+
+
+def test_todos_los_libros_tienen_resumen_sin_spoilers():
+    """Sinopsis de una o dos frases (tarjetas y meta descripción) y resumen de 2-3 párrafos."""
+    malos = []
+    for b in _libros():
+        resumen = b.get("resumen", [])
+        if not 2 <= len(resumen) <= 3 or not all(isinstance(p, str) and p.strip() for p in resumen):
+            malos.append((b["slug"], "resumen: hacen falta 2-3 párrafos"))
+        elif sum(len(p) for p in resumen) < 250:
+            malos.append((b["slug"], "resumen: demasiado corto"))
+        if not 0 < len(b.get("sinopsis", "")) <= 200:
+            malos.append((b["slug"], "sinopsis: vacía o de más de 200 caracteres"))
+    assert not malos, malos
+
+
+def test_no_quedan_libros_inventados():
+    """Estos títulos no existen; se sustituyeron por Dominion, Gods and Mortals, Bloodlines y
+    Legends of the Space Marines."""
+    inventados = {"mortal-gods", "realmsgate-anthology", "warhammer-crime-the-iron-star",
+                  "space-marine-battles-anthology"}
+    assert not inventados & {b["slug"] for b in _libros()}
+
+
+def test_autores_corregidos():
+    autores = {b["slug"]: b["autor"] for b in _libros()}
+    esperados = {"false-gods": "Graham McNeill", "betrayer": "Aaron Dembski-Bowden",
+                 "warboss": "Mike Brooks", "farsight-crisis-of-faith": "Phil Kelly",
+                 "path-of-the-dark-eldar": "Andy Chambers", "realmslayer": "David Guymer"}
+    assert {s: autores.get(s) for s in esperados} == esperados
+
+
+def test_numeros_de_saga_coherentes():
+    """Sin números repetidos dentro de una saga, y sin número en novelas sueltas ni antologías."""
+    vistos, malos = set(), []
+    for b in _libros():
+        n = b.get("orden_en_saga")
+        if b["saga"] in ("Novelas independientes", "Antologías"):
+            if n is not None:
+                malos.append((b["slug"], "no debería llevar número"))
+        elif n is not None:
+            if (b["saga"], n) in vistos:
+                malos.append((b["slug"], f"número {n} repetido en {b['saga']}"))
+            vistos.add((b["saga"], n))
+    assert not malos, malos
