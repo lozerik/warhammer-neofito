@@ -9,7 +9,7 @@ from werkzeug.middleware.proxy_fix import ProxyFix
 
 from .data_loader import get_universes, preload_all
 from .extensions import db
-from .utils import slugify, t
+from .utils import slugify
 
 _BASE = Path(__file__).resolve().parent.parent
 
@@ -79,7 +79,7 @@ def create_app(config_name=None):
             "universes_nav": get_universes(),
         }
 
-    app.jinja_env.globals.update(t=t, slugify=slugify)
+    app.jinja_env.globals.update(slugify=slugify)
 
     from .cli import register_cli
     register_cli(app)
