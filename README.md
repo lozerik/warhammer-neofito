@@ -23,6 +23,19 @@ Abre http://127.0.0.1:5000
 |---|---|
 | `SECRET_KEY` | Firma la sesión (protección CSRF del formulario de contacto). Obligatoria en producción. |
 | `APP_ENV` | `development` (por defecto), `testing` o `production`. |
+| `CONTACT_MAX_PER_HOUR` | Mensajes de contacto aceptados por IP y hora (por defecto 5). |
+| `TRUST_PROXY` | Pon `1` si la web va detrás de un proxy inverso, para que el límite use la IP real del visitante. |
+
+## Mensajes de contacto
+
+Los mensajes del formulario se guardan en `instance/neofito.sqlite3`. Para leerlos:
+
+```powershell
+flask mensajes             # todos, del más reciente al más antiguo
+flask mensajes --ultimos 5  # solo los 5 últimos
+```
+
+Para frenar el spam hay un campo trampa (honeypot) y un límite de envíos por IP y hora. La IP no se guarda en claro: se guarda una huella (HMAC con `SECRET_KEY`) que se borra al cabo de una hora.
 
 ## Tests
 

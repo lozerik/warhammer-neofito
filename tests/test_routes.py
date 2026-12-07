@@ -2,7 +2,8 @@ import json
 import re
 from pathlib import Path
 
-from app.models import ContactMessage
+from app.extensions import db
+from app.models import ContactAttempt, ContactMessage
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 
@@ -118,6 +119,62 @@ def test_contacto_email_invalido(app, client):
     assert _mensajes(app) == 0
 
 
+
+def _enviar(client, nombre="Ana"):
+    data = {"csrf_token": _token(client), "nombre": nombre, "email": "ana@example.com",
+            "mensaje": f"Hola, soy {nombre}"}
+    return client.post("/contacto", data=data)
+
+
+def test_contacto_limita_envios_por_ip_y_hora(app, client):
+    app.config["CONTACT_MAX_PER_HOUR"] = 2
+    assert _enviar(client, "Uno").status_code == 200
+    assert _enviar(client, "Dos").status_code == 200
+    r = _enviar(client, "Tres")
+    assert r.status_code == 429
+    assert "demasiados mensajes" in r.get_data(as_text=True)
+    assert _mensajes(app) == 2
+
+
+def test_contacto_limite_es_por_ip(app, client):
+    app.config["CONTACT_MAX_PER_HOUR"] = 1
+    assert _enviar(client).status_code == 200
+    data = {"csrf_token": _token(client), "nombre": "Otra", "email": "otra@example.com", "mensaje": "Hola"}
+    r = client.post("/contacto", data=data, environ_base={"REMOTE_ADDR": "10.0.0.2"})
+    assert r.status_code == 200
+    assert _mensajes(app) == 2
+
+
+def test_contacto_no_guarda_la_ip_en_claro(app, client):
+    _enviar(client)
+    with app.app_context():
+        intento = ContactAttempt.query.one()
+    assert "127.0.0.1" not in intento.ip_hash
+    assert len(intento.ip_hash) == 64
+
+
+# ---------------------------------------------------------------- comando flask mensajes
+def test_comando_mensajes_sin_mensajes(app):
+    result = app.test_cli_runner().invoke(args=["mensajes"])
+    assert result.exit_code == 0
+    assert "No hay mensajes guardados." in result.output
+
+
+def test_comando_mensajes_lista_del_mas_reciente_al_mas_antiguo(app):
+    with app.app_context():
+        for nombre in ("Primero", "Segundo"):
+            db.session.add(ContactMessage(nombre=nombre, email="x@example.com", mensaje="Línea 1\nLínea 2"))
+            db.session.commit()
+    runner = app.test_cli_runner()
+    salida = runner.invoke(args=["mensajes"]).output
+    assert salida.index("Segundo") < salida.index("Primero")
+    assert "    Línea 2" in salida
+    assert "Mostrando 2 de 2 mensajes." in salida
+
+    salida = runner.invoke(args=["mensajes", "--ultimos", "1"]).output
+    assert "Segundo" in salida and "Primero" not in salida
+
+
 # ---------------------------------------------------------------- universos
 def test_estadisticas_de_universos_se_calculan(app):
     from app.data_loader import get_universes
@@ -134,3 +191,16 @@ def test_pagina_de_universo_muestra_cifras_y_alias(client):
     html = client.get("/universos/warhammer-40000").get_data(as_text=True)
     assert "Facciones de Warhammer 40K" in html
     assert "facciones jugables" in html
+
+
+def test_create_app_crea_las_tablas_en_un_proceso_limpio():
+    """En un intérprete nuevo (sin importar app.models antes) deben existir las tablas.
+    Los demás tests no lo detectan porque importan los modelos antes de crear la app."""
+    import subprocess
+    import sys
+
+    codigo = ("from app import create_app; from app.extensions import db; a = create_app('testing'); "
+              "ctx = a.app_context(); ctx.push(); print(sorted(db.inspect(db.engine).get_table_names()))")
+    raiz = Path(__file__).resolve().parent.parent
+    salida = subprocess.run([sys.executable, "-c", codigo], cwd=raiz, capture_output=True, text=True, check=True)
+    assert "contact_messages" in salida.stdout and "contact_attempts" in salida.stdout

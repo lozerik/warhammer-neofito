@@ -5,6 +5,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 from flask import Flask, render_template
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 from .data_loader import get_universes, preload_all
 from .extensions import db
@@ -34,8 +35,15 @@ def create_app(config_name=None):
     if config_name == "production" and not os.environ.get("SECRET_KEY"):
         raise RuntimeError("En producción hay que definir SECRET_KEY en el entorno o en .env")
 
+    if app.config["TRUST_PROXY"]:
+        app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)
+
     (_BASE / "instance").mkdir(exist_ok=True)
     db.init_app(app)
+
+    # Los modelos deben estar importados ANTES de create_all(); si no, SQLAlchemy
+    # no los conoce y no crea ninguna tabla (la BD se quedaba vacía).
+    from . import models  # noqa: F401
 
     # IMPORTANTE: preload_all debe estar DENTRO del contexto de la app
     with app.app_context():
@@ -72,5 +80,8 @@ def create_app(config_name=None):
         }
 
     app.jinja_env.globals.update(t=t, slugify=slugify)
+
+    from .cli import register_cli
+    register_cli(app)
 
     return app
