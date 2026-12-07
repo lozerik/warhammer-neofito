@@ -6,9 +6,10 @@
   <meta name="theme-color" content="#0c0c10">
   {% block meta %}{% endblock %}
   <title>{% block title %}Guía del Neófito de Warhammer{% endblock %}</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  {# Fuentes alojadas en local (RGPD): ninguna petición a Google Fonts. #}
+  <link rel="preload" href="{{ url_for('static', filename='fonts/inter-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ url_for('static', filename='fonts/cinzel-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/fonts.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/extras.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/immersive.css') }}">

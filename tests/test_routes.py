@@ -204,3 +204,18 @@ def test_create_app_crea_las_tablas_en_un_proceso_limpio():
     raiz = Path(__file__).resolve().parent.parent
     salida = subprocess.run([sys.executable, "-c", codigo], cwd=raiz, capture_output=True, text=True, check=True)
     assert "contact_messages" in salida.stdout and "contact_attempts" in salida.stdout
+
+
+# ---------------------------------------------------------------- privacidad
+def test_no_se_cargan_fuentes_de_google(client):
+    html = client.get("/").get_data(as_text=True)
+    assert "googleapis" not in html and "gstatic" not in html
+    assert "css/fonts.css" in html
+
+
+def test_fuentes_locales_se_sirven(client):
+    css = client.get("/static/css/fonts.css").get_data(as_text=True)
+    for archivo in set(re.findall(r"url\('\.\./fonts/([^']+)'\)", css)):
+        r = client.get(f"/static/fonts/{archivo}")
+        assert r.status_code == 200 and r.data[:4] == b"wOF2", archivo
+        r.close()

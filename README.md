@@ -54,4 +54,5 @@ Los tests usan la configuración `testing`, con una base de datos en memoria: no
 | `app/data_loader.py` | Carga de los JSON con caché, filtros y cálculo del quiz |
 | `app/facets.py` | Contadores del buscador por facetas |
 | `data/*.json` | Todo el contenido de la guía |
+| `static/fonts/` | Fuentes Cinzel e Inter alojadas en local (licencia SIL OFL 1.1), sin llamadas a Google Fonts |
 | `instance/` | SQLite con los mensajes del formulario de contacto (no se sube a git) |
