@@ -12,6 +12,38 @@ def _fac_slugs():
     return {f["slug"] for f in load("factions.json")["facciones"]}
 
 
+def _facciones():
+    return load("factions.json")["facciones"]
+
+
+# ---------------------------------------------------------------- integridad básica
+# (sustituye al antiguo script check_data.py)
+def test_todos_los_json_se_cargan():
+    for path in sorted(DATA.glob("*.json")):
+        assert isinstance(load(path.name), dict), path.name
+
+
+def test_hay_libros_y_rutas_de_lectura():
+    assert load("books.json")["libros"]
+    assert load("reading-routes.json")["rutas"]
+
+
+def test_hay_facciones_matrices_de_ambos_universos():
+    matrices = [f for f in _facciones() if not f.get("parent")]
+    assert any(f.get("universo") == "40k" for f in matrices)
+    assert any(f.get("universo") == "aos" for f in matrices)
+
+
+def test_campos_obligatorios_de_facciones():
+    """Las matrices necesitan sus datos de juego; las subfacciones los heredan."""
+    faltan = []
+    for f in _facciones():
+        campos = ("slug", "nombre", "lore") if f.get("parent") else (
+            "slug", "nombre", "universo", "grupo", "lore", "dificultad", "color")
+        faltan += [(f.get("slug"), c) for c in campos if not f.get(c)]
+    assert not faltan
+
+
 def test_universes():
     ids = [u["id"] for u in load("universes.json")["universes"]]
     assert {"40k", "aos"} <= set(ids)

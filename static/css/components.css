@@ -166,16 +166,5 @@
 .result-motto{font-family:var(--font-display);font-style:italic;color:var(--accent);font-size:1.1rem;margin-bottom:var(--space-4)}
 .result-lore{max-width:680px}
 .result-card--alt{border-style:dashed;border-color:var(--border-strong);padding:var(--space-4)}
-.adventure{max-width:720px;margin-inline:auto}
-.adventure-step{padding:var(--space-5);background:var(--bg-2);border:1px solid var(--border);border-radius:var(--radius-m)}
-.adventure-step[hidden]{display:none}
-.adventure-step h2{margin-bottom:var(--space-4)}
-.option-card{padding:var(--space-4);background:var(--bg-1);border:1px solid var(--border);border-radius:var(--radius-m);text-align:left;display:flex;flex-direction:column;gap:var(--space-2);transition:all var(--t-med);color:var(--fg-0);width:100%}
-.option-card:hover{border-color:var(--accent);transform:translateY(-2px)}
-.option-card strong{color:var(--accent);font-family:var(--font-display);text-transform:uppercase;letter-spacing:.04em}
-.option-card span{color:var(--fg-1);font-size:.9rem}
-.adventure-result{padding:var(--space-6);background:radial-gradient(ellipse at center,rgba(200,162,74,.1),transparent 70%),var(--bg-2);border:2px solid var(--accent);border-radius:var(--radius-l);text-align:center}
-.adventure-result[hidden]{display:none}
-.adventure-result h2{color:var(--accent)}
 .concept-list{list-style:none;padding:0;margin-top:var(--space-5);display:flex;flex-wrap:wrap;gap:var(--space-3)}
 .concept-list li{padding:var(--space-2) var(--space-4);background:var(--bg-2);border:1px solid var(--border-strong);border-radius:999px;font-size:.85rem;color:var(--fg-1)}

@@ -42,4 +42,3 @@ Los tests usan la configuración `testing`, con una base de datos en memoria: no
 | `app/facets.py` | Contadores del buscador por facetas |
 | `data/*.json` | Todo el contenido de la guía |
 | `instance/` | SQLite con los mensajes del formulario de contacto (no se sube a git) |
-| `scripts/` | Scripts de migración de datos ya aplicados (histórico) |
