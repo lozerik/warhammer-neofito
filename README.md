@@ -6,7 +6,7 @@ Proyecto fan no oficial. Warhammer es propiedad de Games Workshop Ltd.
 
 ## Licencia
 
-El código está bajo licencia MIT, los textos de la guía (`data/*.json`) bajo CC BY-NC-SA 4.0 y las fuentes bajo SIL OFL 1.1. Los detalles y el aviso completo sobre las marcas de Games Workshop están en [LICENSE](LICENSE).
+El código está bajo licencia MIT, los textos de la guía (`data/*.json`) bajo CC BY-NC-SA 4.0, las fuentes bajo SIL OFL 1.1 y jsPDF bajo MIT. Los detalles y el aviso completo sobre las marcas de Games Workshop están en [LICENSE](LICENSE).
 
 ## Puesta en marcha
 
@@ -69,4 +69,5 @@ Las fuentes están en inglés porque no hay equivalentes oficiales en español. 
 | `static/fonts/` | Fuentes Cinzel e Inter alojadas en local (licencia SIL OFL 1.1), sin llamadas a Google Fonts |
 | `static/fonts/pdf/` | Las mismas fuentes en TTF estático, para incrustarlas en el PDF del plan de "Cómo empezar" (jsPDF no admite woff2) |
 | `static/js/plan-pdf.js` | PDF temático del plan: pergamino, fecha imperial en 40K o juramento de Azyrheim en AoS, y sello de lacre |
+| `static/js/vendor/` | jsPDF 2.5.1 (MIT) alojado en local, sin CDN; se carga solo al pulsar «Descargar PDF». Copia del paquete npm sin el comentario `sourceMappingURL` |
 | `instance/` | SQLite con los mensajes del formulario de contacto (no se sube a git) |

@@ -30,13 +30,13 @@
     </div>
   </div>
 
-  {# Fuentes TTF que se incrustan en el PDF; solo se descargan al pulsar "Descargar PDF". #}
-  <div class="sg-result" id="sgResult" data-fuentes-pdf="{{ url_for('static', filename='fonts/pdf/') }}" hidden></div>
+  {# jsPDF y las fuentes TTF del PDF se sirven desde la propia web y solo se descargan al pulsar "Descargar PDF". #}
+  <div class="sg-result" id="sgResult" data-fuentes-pdf="{{ url_for('static', filename='fonts/pdf/') }}"
+       data-jspdf="{{ url_for('static', filename='js/vendor/jspdf.umd.min.js') }}" hidden></div>
 </section>
 {% endblock %}
 
 {% block scripts %}
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
 <script src="{{ url_for('static', filename='js/plan-pdf.js') }}" defer></script>
 <script src="{{ url_for('static', filename='js/starter.js') }}" defer></script>
 {% endblock %}

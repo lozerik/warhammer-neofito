@@ -274,6 +274,8 @@ def test_empezar_carga_el_pdf_tematico(client):
     html = client.get("/empezar/").get_data(as_text=True)
     assert "js/plan-pdf.js" in html
     assert 'data-fuentes-pdf="/static/fonts/pdf/"' in html
+    assert 'data-jspdf="/static/js/vendor/jspdf.umd.min.js"' in html
+    assert "cdnjs" not in html
     nombres = json.loads(re.search(r'id="sgNombres">(.*?)</script>', html, re.S).group(1))
     assert nombres["inquisicion"] and nombres["stormcast-eternals"]
 
@@ -287,6 +289,29 @@ def test_fuentes_del_pdf_se_sirven_como_ttf(client):
         r = client.get(f"/static/fonts/pdf/{archivo}")
         assert r.status_code == 200 and r.data[:4] == b"\x00\x01\x00\x00", archivo
         r.close()
+
+
+def test_jspdf_se_sirve_desde_la_propia_web(client):
+    r = client.get("/static/js/vendor/jspdf.umd.min.js")
+    assert r.status_code == 200 and b"Version 2.5.1" in r.data[:300]
+    assert b"sourceMappingURL" not in r.data  # el .map no se incluye: evita un 404 en las devtools
+    r.close()
+    licencia = client.get("/static/js/vendor/jspdf-LICENSE.txt")
+    assert b"Permission is hereby granted" in licencia.data
+    licencia.close()
+
+
+def test_ninguna_pagina_carga_scripts_ni_estilos_de_terceros(client):
+    """Privacidad: scripts, hojas de estilo y precargas salen de la propia web
+    (los iframes de vídeo, que el usuario activa a mano, no cuentan)."""
+    externos = []
+    for url in _urls_sitemap(client):
+        html = client.get(url.replace("http://localhost", "")).get_data(as_text=True)
+        for etiqueta in re.findall(r"<(?:script|link)\b[^>]*>", html):
+            carga = "src=" in etiqueta or re.search(r'rel="(?:stylesheet|preload|modulepreload)"', etiqueta)
+            if carga and re.search(r'(?:src|href)="(?:https?:)?//', etiqueta):
+                externos.append((url, etiqueta))
+    assert not externos
 
 
 # ---------------------------------------------------------------- SEO

@@ -2,7 +2,7 @@
  * starter.js — Asistente ramificado "Cómo empezar".
  * Lee el árbol de data/starter-guide.json (embebid en #sgData), recorre nodos con
  * ramificaciones (ROUTE:tabla y set), genera un plan personalizado, lo guarda en
- * localStorage y permite exportarlo a PDF temático (plan-pdf.js + jsPDF), texto o impresión.
+ * localStorage y permite exportarlo a PDF temático (plan-pdf.js + jsPDF local), texto o impresión.
  */
 (function () {
   'use strict';
@@ -217,7 +217,7 @@
     document.getElementById('sgPrint').addEventListener('click', () => window.print());
     document.getElementById('sgPdf').addEventListener('click', async (ev) => {
       const boton = ev.currentTarget;
-      if (!window.jspdf || !window.jspdf.jsPDF || !window.PlanPDF) {
+      if (!window.PlanPDF) {
         alert('No se pudo cargar el generador de PDF. Usa "Descargar .txt" o "Imprimir".');
         return;
       }
@@ -225,7 +225,9 @@
       boton.disabled = true;
       boton.textContent = 'Sellando el pergamino…';
       try {
-        await window.PlanPDF.descargar(r, { nombres: NOMBRES, rutaFuentes: resultBox.dataset.fuentesPdf });
+        await window.PlanPDF.descargar(r, {
+          nombres: NOMBRES, rutaFuentes: resultBox.dataset.fuentesPdf, rutaJsPDF: resultBox.dataset.jspdf,
+        });
       } catch (e) {
         alert('No se pudo generar el PDF. Usa "Descargar .txt" o "Imprimir".');
       } finally {

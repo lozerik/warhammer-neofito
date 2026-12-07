@@ -11,6 +11,8 @@
  *
  * Expone window.PlanPDF = { crear, descargar }. crear() no toca el DOM, así que
  * también puede ejecutarse fuera del navegador para revisar el diseño.
+ * descargar() trae jsPDF (alojado en static/js/vendor/) y las fuentes solo cuando
+ * alguien pide el PDF: quien no lo descarga no paga esos ~530 KB.
  */
 (function (global) {
   'use strict';
@@ -389,16 +391,30 @@
     return fuentesEnCurso;
   }
 
+  let jspdfEnCurso = null;
+  function cargarJsPDF(src) {
+    if (global.jspdf && global.jspdf.jsPDF) return Promise.resolve(global.jspdf.jsPDF);
+    if (!jspdfEnCurso) {
+      jspdfEnCurso = new Promise((resolver, fallar) => {
+        const script = global.document.createElement('script');
+        script.src = src;
+        script.async = true;
+        script.onload = () => (global.jspdf && global.jspdf.jsPDF
+          ? resolver(global.jspdf.jsPDF) : fallar(new Error('jsPDF no se inicializó')));
+        script.onerror = () => fallar(new Error('No se pudo cargar ' + src));
+        global.document.head.appendChild(script);
+      }).catch(err => { jspdfEnCurso = null; throw err; });
+    }
+    return jspdfEnCurso;
+  }
+
   async function descargar(r, op) {
     op = op || {};
-    const JsPDF = global.jspdf && global.jspdf.jsPDF;
-    if (!JsPDF) throw new Error('jsPDF no está disponible');
-    let fuentes = null;
-    try {
-      fuentes = await cargarFuentes(op.rutaFuentes || '/static/fonts/pdf/');
-    } catch (e) {
-      fuentes = null;  // sin conexión con las fuentes: se usa la tipografía básica de jsPDF
-    }
+    const [JsPDF, fuentes] = await Promise.all([
+      cargarJsPDF(op.rutaJsPDF || '/static/js/vendor/jspdf.umd.min.js'),
+      // Sin las fuentes el PDF sale igual, con la tipografía básica de jsPDF.
+      cargarFuentes(op.rutaFuentes || '/static/fonts/pdf/').catch(() => null),
+    ]);
     const doc = crear(JsPDF, r, { nombres: op.nombres, fuentes, origen: global.location ? global.location.origin : '' });
     doc.save((TEMAS[r.uni] || TEMAS['40k']).archivo);
   }

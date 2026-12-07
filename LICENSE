@@ -13,8 +13,12 @@ Este repositorio combina material con licencias distintas:
    comerciales y compartiendo el resultado con esta misma licencia.
    Texto legal: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es
 
-3. Fuentes tipográficas de static/fonts/ (Cinzel e Inter): SIL Open Font
-   License 1.1, de sus respectivos autores. Ver static/fonts/OFL-*.txt.
+3. Fuentes tipográficas de static/fonts/ (Cinzel e Inter, también sus copias
+   TTF de static/fonts/pdf/): SIL Open Font License 1.1, de sus respectivos
+   autores. Ver static/fonts/OFL-*.txt.
+
+4. jsPDF 2.5.1 (static/js/vendor/jspdf.umd.min.js), de James Hall, yWorks GmbH
+   y colaboradores: licencia MIT. Ver static/js/vendor/jspdf-LICENSE.txt.
 
 
 Aviso sobre Games Workshop
